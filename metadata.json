@@ -1,0 +1,8 @@
+{
+  "name": "Stark",
+  "description": "A high-performance fitness tracking application featuring advanced analytics, Notion integration, and AI-driven workout insights.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
