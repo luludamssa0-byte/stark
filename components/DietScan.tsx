@@ -260,10 +260,10 @@ export const DietScan: React.FC = () => {
             </div>
           </section>
 
-          {/* BOTÃO "+" (FAB) - DESIGN PREMIUM E POSICIONAMENTO PARA DENTRO NO MOBILE */}
+          {/* BOTÃO "+" (FAB) - POSICIONAMENTO PARA DENTRO (INWARD) NO MOBILE */}
           <button 
             onClick={() => setView('camera')} 
-            className="fixed bottom-10 right-10 md:bottom-12 md:right-12 size-16 md:size-20 rounded-full bg-gradient-to-br from-primary to-[#9333ea] text-white shadow-[0_15px_35px_rgba(119,52,218,0.5)] flex items-center justify-center active:scale-90 hover:scale-110 transition-all z-[200] group border-2 border-white/20 cursor-pointer backdrop-blur-md"
+            className="fixed bottom-24 right-14 md:bottom-12 md:right-12 size-16 md:size-20 rounded-full bg-gradient-to-br from-primary to-[#9333ea] text-white shadow-[0_20px_50px_rgba(119,52,218,0.5)] flex items-center justify-center active:scale-90 hover:scale-110 transition-all z-[200] group border-2 border-white/20 cursor-pointer backdrop-blur-md"
             aria-label="Abrir Câmera"
           >
             <span className="material-symbols-outlined text-3xl md:text-4xl font-black group-hover:rotate-90 transition-transform duration-300">add</span>
