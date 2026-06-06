@@ -63,6 +63,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
         {/* Navigation Links */}
         <nav className="flex flex-col gap-2.5 flex-1 overflow-y-auto custom-scrollbar pr-1">
           <SidebarLink to="/" icon="grid_view" label={t('dashboard')} onClick={onClose} />
+          <SidebarLink to="/jarvis" icon="smart_toy" label="Jarvis" onClick={onClose} />
           <SidebarLink to="/diet" icon="restaurant" label={t('diet')} onClick={onClose} />
           <SidebarLink to="/logs" icon="fitness_center" label={t('workoutLogs')} onClick={onClose} />
           <SidebarLink to="/analytics-adv" icon="monitoring" label={t('advAnalytics')} onClick={onClose} />

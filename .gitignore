@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python / JARVIS
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.jarvis/
+jarvis_data/
+*.db
+*.db-wal
+*.db-shm

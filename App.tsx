@@ -7,6 +7,7 @@ import { WorkoutLogs } from './components/WorkoutLogs.tsx';
 import { Settings } from './components/Settings.tsx';
 import { AdvancedAnalytics } from './components/AdvancedAnalytics.tsx';
 import { DietScan } from './components/DietScan.tsx';
+import { Jarvis } from './components/Jarvis.tsx';
 import { LanguageProvider, useLanguage } from './LanguageContext.tsx';
 import { PermissionsProvider } from './PermissionsContext.tsx';
 import { WorkoutProvider, useWorkouts } from './WorkoutContext.tsx';
@@ -64,6 +65,7 @@ const AppContent: React.FC = () => {
         <main className="flex-1 pb-10">
           <Routes>
             <Route path="/" element={<Dashboard />} />
+            <Route path="/jarvis" element={<Jarvis />} />
             <Route path="/diet" element={<DietScan />} />
             <Route path="/logs" element={<WorkoutLogs />} />
             <Route path="/analytics-adv" element={<AdvancedAnalytics />} />
