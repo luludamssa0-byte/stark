@@ -1,0 +1,3434 @@
+{
+  "canal": "Nessa Cidade",
+  "versao_formato": 1,
+  "atualizado_em": "2026-12-15T19:34:59-03:00",
+  "config": {
+    "redes": [
+      "youtube",
+      "instagram",
+      "tiktok"
+    ],
+    "buffer_alvo": 3,
+    "max_posts_por_dia_por_rede": 1,
+    "limite_parado_horas": 24,
+    "fase_confianca_eps": 5,
+    "max_devolucoes_qualidade": 2,
+    "dias_monitorando": 7,
+    "fuso": "America/Sao_Paulo"
+  },
+  "episodios": [
+    {
+      "id": "EP01",
+      "numero": 1,
+      "titulo": "Áudio de zap vira chuva (EP1)",
+      "regra": "Nessa cidade, todo áudio de zap com mais de um minuto vira chuva.",
+      "status": "Arquivado",
+      "criado_em": "2026-12-05T00:00:00-03:00",
+      "atualizado_em": "2026-12-12T00:00:00-03:00",
+      "bloqueio": null,
+      "enredo": {
+        "fonte": "biblia/biblia-do-canal.md#3.2",
+        "frases": 15,
+        "palavras": 109
+      },
+      "visual": {},
+      "audio": {
+        "voz_final": "ElevenLabs Fabio Oliveira (gerada pela Lulu na conta dela)",
+        "loudness": "-14 LUFS",
+        "fonte": "biblia/biblia-do-canal.md#3.4"
+      },
+      "cenas": {},
+      "edicao": {
+        "duracao_s": 39.0,
+        "duracao_versao_fabio_s": 45.5,
+        "formato": "1080x1920",
+        "legenda": "karaokê, 21 blocos"
+      },
+      "resultado": {
+        "youtube": null,
+        "instagram": null,
+        "tiktok": null
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-12T00:00:00-03:00",
+          "agente": "lulu",
+          "de": null,
+          "para": "Arquivado",
+          "motivo": "registrado como referência ao montar a orquestra"
+        }
+      ],
+      "referencia": true,
+      "nota": "Episódio de referência. Feito antes da orquestra; nunca postado. É o padrão de qualidade (ver Bíblia, seção 3). Postar o EP1 é decisão da Lulu."
+    },
+    {
+      "id": "EP02",
+      "numero": 2,
+      "titulo": "Tô chegando empurra a rua",
+      "regra": "Nessa cidade, quem fala \"tô chegando\" empurra a rua um quarteirão pra frente.",
+      "status": "Para revisão",
+      "criado_em": "2026-12-13T20:07:05-03:00",
+      "atualizado_em": "2026-12-15T19:34:58-03:00",
+      "bloqueio": null,
+      "enredo": {
+        "regra": "Nessa cidade, quem fala \"tô chegando\" empurra a rua um quarteirão pra frente.",
+        "disparador": "Bia, amiga do Caio",
+        "narrador": "Caio (1ª pessoa)",
+        "gancho": "Nessa cidade, quem fala \"tô chegando\" empurra a rua um quarteirão pra frente.",
+        "apresentacao": [
+          "Eu sou o Caio, e a minha amiga Bia fala \"tô chegando\" desde 2019.",
+          "Quando ela digita, a calçada vira esteira."
+        ],
+        "desenvolvimento": [
+          "O táxi até a esquina sai em doze parcelas.",
+          "Minha mãe saiu pra padaria em março. Ainda tá a caminho.",
+          "A prefeitura imprime mapa novo de hora em hora."
+        ],
+        "virada": [
+          "Até que um dia a Bia chegou na hora.",
+          "Os vizinhos pararam pra ver."
+        ],
+        "climax": [
+          "Ela tinha mandado \"já cheguei\" antes de sair de casa."
+        ],
+        "desfecho": [
+          "Aí todas as ruas da cidade chegaram na casa dela.",
+          "Agora a gente mora no quintal da Bia."
+        ],
+        "cta": "E o seu \"tô chegando\", empurra quantos quarteirões? Comenta aí.",
+        "texto_na_tela": [
+          "Nessa cidade, quem fala \"tô chegando\" empurra a rua um quarteirão pra frente.",
+          "Eu sou o Caio, e a minha amiga Bia fala \"tô chegando\" desde 2019.",
+          "Quando ela digita, a calçada vira esteira.",
+          "O táxi até a esquina sai em doze parcelas.",
+          "Minha mãe saiu pra padaria em março. Ainda tá a caminho.",
+          "A prefeitura imprime mapa novo de hora em hora.",
+          "Até que um dia a Bia chegou na hora.",
+          "Os vizinhos pararam pra ver.",
+          "Ela tinha mandado \"já cheguei\" antes de sair de casa.",
+          "Aí todas as ruas da cidade chegaram na casa dela.",
+          "Agora a gente mora no quintal da Bia.",
+          "E o seu \"tô chegando\", empurra quantos quarteirões? Comenta aí."
+        ],
+        "tags_emocao_v3": [
+          "mysterious",
+          "sighs",
+          "dramatic",
+          "sarcastic",
+          "flatly",
+          "sarcastic",
+          "suspenseful",
+          "whispers",
+          "surprised",
+          "excited",
+          "laughs",
+          "friendly"
+        ],
+        "palavras": 115,
+        "duracao_alvo_s": 39.8,
+        "duracao_estimada_voz_fabio_s": 53.0,
+        "nota_duracao": "contas em código: 2,89 palavras/s (legenda do EP1) e 50,24 s/109 palavras (take ElevenLabs do EP1); abaixo de 59 s em ambos",
+        "ideia_banco": "pesquisa-2026-12-13",
+        "arquivos": {
+          "roteiro": "episodios/EP02/roteiro.json",
+          "prompt_v3": "episodios/EP02/audio/prompt_v3.txt"
+        },
+        "revisao_antecipada": "2026-12-13: correções da Qualidade e do YouTuber aplicadas (relatorios/revisao-antecipada-qualidade-2026-12-13.md e passe-antecipado-youtuber-2026-12-13.md)"
+      },
+      "visual": {
+        "formato": "vertical 1080x1920, 30 fps",
+        "cenas": [
+          {
+            "cena": 1,
+            "tempo_aprox": "0.0-6.3 s",
+            "frase": "Nessa cidade, quem fala \"tô chegando\" empurra a rua um quarteirão pra frente.",
+            "acao_e_cenario": "gancho: Bia digita \"tô chegando\" e a rua anda pra frente",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 2,
+            "tempo_aprox": "6.3-13.1 s",
+            "frase": "Eu sou o Caio, e a minha amiga Bia fala \"tô chegando\" desde 2019.",
+            "acao_e_cenario": "apresentação: Caio acena, Bia no celular atrás",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 3,
+            "tempo_aprox": "13.1-16.7 s",
+            "frase": "Quando ela digita, a calçada vira esteira.",
+            "acao_e_cenario": "a calçada vira esteira",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 4,
+            "tempo_aprox": "16.7-20.8 s",
+            "frase": "Taxista cobra por quarteirão e comprou uma ilha.",
+            "acao_e_cenario": "taxista cobra por quarteirão e comprou uma ilha",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 5,
+            "tempo_aprox": "20.8-26.2 s",
+            "frase": "Minha mãe saiu pra padaria em março. Ainda tá a caminho.",
+            "acao_e_cenario": "mãe saiu pra padaria em março",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 6,
+            "tempo_aprox": "26.2-30.7 s",
+            "frase": "A prefeitura imprime mapa novo de hora em hora.",
+            "acao_e_cenario": "prefeitura imprime mapa novo de hora em hora",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 7,
+            "tempo_aprox": "30.7-35.2 s",
+            "frase": "Até que um dia a Bia chegou na hora.",
+            "acao_e_cenario": "até que um dia a Bia chegou na hora",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 8,
+            "tempo_aprox": "35.2-38.3 s",
+            "frase": "A cidade inteira parou pra ver.",
+            "acao_e_cenario": "a cidade inteira parou pra ver",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 9,
+            "tempo_aprox": "38.3-43.3 s",
+            "frase": "Ela tinha mandado \"já cheguei\" antes de sair de casa.",
+            "acao_e_cenario": "ela tinha mandado \"já cheguei\" antes de sair de casa",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 10,
+            "tempo_aprox": "43.3-48.2 s",
+            "frase": "Aí todas as ruas da cidade chegaram na casa dela.",
+            "acao_e_cenario": "todas as ruas da cidade chegaram na casa dela",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 11,
+            "tempo_aprox": "48.2-52.3 s",
+            "frase": "Agora a gente mora no quintal da Bia.",
+            "acao_e_cenario": "agora a gente mora no quintal da Bia",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 12,
+            "tempo_aprox": "52.3-57.2 s",
+            "frase": "E na sua cidade, quem empurrava a rua? Comenta aí.",
+            "acao_e_cenario": "CTA",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          }
+        ],
+        "personagens": [
+          "bia",
+          "caio",
+          "mae",
+          "moco",
+          "morador",
+          "taxista"
+        ],
+        "fichas": "Fichas dos personagens em scripts/motor_ep.py (FICHAS): cor de camisa, calça, cabelo, pele e acessórios; Caio e avó iguais ao teste do EP1",
+        "estilo": "blocado original, sem marca do Roblox; luz de sol com sombra (Blender)",
+        "posicao_do_texto": "legenda karaokê entre 1300 e 1560 px de altura, longe do topo e da base ocupados pelas redes",
+        "decupagem_executavel": "episodios/EP02/cenas/cena_EP02.py",
+        "metodo_imagem_EP1": "presumido: o método do EP1 continua PENDENTE na Bíblia (sem o projeto.zip); usado o Blender do teste aprovado como padrão (D10)"
+      },
+      "audio": {
+        "voz": {
+          "servico": "ElevenLabs (pedido da Lulu pelo nome, D3)",
+          "voz": "Fabio Oliveira - Deep Portuguese",
+          "voice_id": "Dps47AVoFamqqkDShRDS",
+          "modelo": "eleven_v3",
+          "prompt": "episodios/EP02/audio/prompt_v3.txt",
+          "status": "NÃO GERADA: o download dos MP3 do ElevenLabs segue bloqueado na rede da nuvem (C8); nenhum crédito gasto",
+          "licenca": "observado: plano free da conta não tem licença comercial (Bíblia 3.4)"
+        },
+        "trilha": {
+          "arquivo": "episodios/EP02/audio/trilha.wav",
+          "origem": "gerada por código nesta orquestra (scripts/som_sintetico.py, semente 2, 110 bpm), sem amostra de terceiros",
+          "licenca": "própria, sem direitos de terceiros"
+        },
+        "efeitos": {
+          "pasta": "episodios/EP02/audio/efeitos",
+          "origem": "gerados por código (scripts/som_sintetico.py)",
+          "licenca": "própria"
+        },
+        "mix_alvo": "-14 LUFS, pico até -1,5 dBTP, trilha abaixa quando a voz fala (ducking)",
+        "marcas_de_tempo": "provisórias, estimadas pelo ritmo do EP1; as definitivas saem da voz real",
+        "nota": "trilha sintética ainda não ouvida por uma pessoa (presumido)",
+        "voz_gerada": "ElevenLabs, Fabio Oliveira, eleven_v3, 1 take em 14/12",
+        "generation_id": "6SBdYBvZzMu4bA6O6Mek",
+        "duracao_voz_s": 50.8,
+        "creditos_gastos": 753,
+        "tempos_por_palavra": "audio/voz_elevenlabs.json",
+        "montagem_no_tempo_da_voz": "cenas/EP02_montagem_tempo_da_voz.mp4",
+        "mp3": "audio/voz.mp3 baixado em 15/12 (take original, sem gerar de novo)"
+      },
+      "cenas": {
+        "arquivos": [
+          "episodios/EP02/cenas/c01.mp4",
+          "episodios/EP02/cenas/c02.mp4",
+          "episodios/EP02/cenas/c03.mp4",
+          "episodios/EP02/cenas/c04.mp4",
+          "episodios/EP02/cenas/c05.mp4",
+          "episodios/EP02/cenas/c06.mp4",
+          "episodios/EP02/cenas/c07.mp4",
+          "episodios/EP02/cenas/c08.mp4",
+          "episodios/EP02/cenas/c09.mp4",
+          "episodios/EP02/cenas/c10.mp4",
+          "episodios/EP02/cenas/c11.mp4",
+          "episodios/EP02/cenas/c12.mp4"
+        ],
+        "tempos": [
+          {
+            "cena": 1,
+            "dur_s": 6.34
+          },
+          {
+            "cena": 2,
+            "dur_s": 6.8
+          },
+          {
+            "cena": 3,
+            "dur_s": 3.58
+          },
+          {
+            "cena": 4,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 5,
+            "dur_s": 5.42
+          },
+          {
+            "cena": 6,
+            "dur_s": 4.5
+          },
+          {
+            "cena": 7,
+            "dur_s": 4.5
+          },
+          {
+            "cena": 8,
+            "dur_s": 3.12
+          },
+          {
+            "cena": 9,
+            "dur_s": 4.96
+          },
+          {
+            "cena": 10,
+            "dur_s": 4.96
+          },
+          {
+            "cena": 11,
+            "dur_s": 4.04
+          },
+          {
+            "cena": 12,
+            "dur_s": 4.96
+          }
+        ],
+        "metodo": "Blender (scripts/motor_ep.py), 1080x1920 30 fps, render a 15 quadros/s ampliado; sem voz, no tempo estimado pelo ritmo do EP1",
+        "previa": "episodios/EP02/cenas/EP02_previa_sem_voz.mp4",
+        "pendente": "retemporizar cada cena pela voz real quando o MP3 chegar (Edição)",
+        "qa": "quadros-chave conferidos a olho por cena; cenas com corte ou luz ruim refeitas (relatorios/cenas-a-refazer.txt)",
+        "total_estimado_s": 57.6
+      },
+      "edicao": {
+        "montagem": "scripts/montar_com_voz.py",
+        "loudness": "-14 LUFS, pico abaixo de -1 dBTP",
+        "legenda": "karaokê nos tempos reais da voz"
+      },
+      "resultado": {
+        "youtube": {
+          "arquivo": "episodios/EP02/final/EP02_youtube.mp4",
+          "sha256": "6c5a79f7d0308afb8e566095a7f3e1c2d54db09e530c8fe12c0e556dcc37eb47"
+        },
+        "instagram": {
+          "arquivo": "episodios/EP02/final/EP02_instagram.mp4",
+          "sha256": "b3a427414213920fb52a3002b7574b2bd4593693aa06476f9bc5830bbc396cb4"
+        },
+        "tiktok": {
+          "arquivo": "episodios/EP02/final/EP02_tiktok.mp4",
+          "sha256": "2562ad994980e3bab0f30231cc6b014e682d24cebbfdfbb65236701a5aa0c81a"
+        }
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-13T20:07:05-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-13T20:07:05-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-13T20:35:44-03:00",
+          "agente": "visual",
+          "de": "Enredo pronto",
+          "para": "Visual pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-15T19:34:34-03:00",
+          "agente": "orquestrador",
+          "de": "Visual pronto",
+          "para": "Visual pronto",
+          "motivo": "destravado: MP3 da voz baixado depois que o Lulu liberou o acesso (era: voz gerada no ElevenLabs e cenas no tempo da fala; falta só o arquivo MP3 aqui (download bloqueado na nuvem, ou o Lulu manda os 8 MP3 no chat))"
+        },
+        {
+          "quando": "2026-12-15T19:34:34-03:00",
+          "agente": "audio",
+          "de": "Visual pronto",
+          "para": "Áudio pronto",
+          "motivo": "voz ElevenLabs na pasta"
+        },
+        {
+          "quando": "2026-12-15T19:34:34-03:00",
+          "agente": "cenas",
+          "de": "Áudio pronto",
+          "para": "Cenas prontas",
+          "motivo": "cenas no tempo real da fala"
+        },
+        {
+          "quando": "2026-12-15T19:34:36-03:00",
+          "agente": "edicao",
+          "de": "Cenas prontas",
+          "para": "Edição pronta",
+          "motivo": "3 versões exportadas com voz"
+        },
+        {
+          "quando": "2026-12-15T19:34:58-03:00",
+          "agente": "orquestrador",
+          "de": "Edição pronta",
+          "para": "Para revisão",
+          "motivo": "3 versões com voz prontas para o Lulu revisar"
+        }
+      ]
+    },
+    {
+      "id": "EP03",
+      "numero": 3,
+      "titulo": "Promessa de Ano Novo mora na sua casa",
+      "regra": "Nessa cidade, toda promessa de Ano Novo ganha corpo e vai morar na sua casa até você cumprir.",
+      "status": "Para revisão",
+      "criado_em": "2026-12-13T20:07:05-03:00",
+      "atualizado_em": "2026-12-15T19:34:58-03:00",
+      "bloqueio": null,
+      "enredo": {
+        "regra": "Nessa cidade, toda promessa de Ano Novo ganha corpo e mora na sua casa até você cumprir.",
+        "disparador": "Marquinhos, vizinho do Caio",
+        "narrador": "Caio (1ª pessoa)",
+        "gancho": "Nessa cidade, toda promessa de Ano Novo ganha corpo e mora na sua casa até você cumprir.",
+        "apresentacao": [
+          "Eu sou o Caio, e o meu vizinho Marquinhos prometeu entrar na academia.",
+          "Desde janeiro, um haltere de dois metros dorme no sofá dele."
+        ],
+        "desenvolvimento": [
+          "As imobiliárias cobram aluguel por promessa.",
+          "Minha tia prometeu parar de fofocar. A promessa ocupa a cozinha.",
+          "O caminhão do lixo recolhe promessa vencida."
+        ],
+        "virada": [
+          "Até que um dia o Marquinhos foi pra academia.",
+          "O haltere fez as malas chorando.",
+          "A rua inteira foi aplaudir."
+        ],
+        "climax": [
+          "Ele só tirou foto no espelho e postou: \"segunda eu começo\"."
+        ],
+        "desfecho": [
+          "O haltere voltou trazendo a promessa nova. Agora o Marquinhos dorme no chão."
+        ],
+        "cta": "E aí, qual promessa tá dormindo no seu sofá? Comenta aí.",
+        "texto_na_tela": [
+          "Nessa cidade, toda promessa de Ano Novo ganha corpo e mora na sua casa até você cumprir.",
+          "Eu sou o Caio, e o meu vizinho Marquinhos prometeu entrar na academia.",
+          "Desde janeiro, um haltere de dois metros dorme no sofá dele.",
+          "As imobiliárias cobram aluguel por promessa.",
+          "Minha tia prometeu parar de fofocar. A promessa ocupa a cozinha.",
+          "O caminhão do lixo recolhe promessa vencida.",
+          "Até que um dia o Marquinhos foi pra academia.",
+          "O haltere fez as malas chorando.",
+          "A rua inteira foi aplaudir.",
+          "Ele só tirou foto no espelho e postou: \"segunda eu começo\".",
+          "O haltere voltou trazendo a promessa nova. Agora o Marquinhos dorme no chão.",
+          "E aí, qual promessa tá dormindo no seu sofá? Comenta aí."
+        ],
+        "tags_emocao_v3": [
+          "mysterious",
+          "curious",
+          "sighs",
+          "sarcastic",
+          "whispers",
+          "flatly",
+          "suspenseful",
+          "dramatic",
+          "excited",
+          "surprised",
+          "laughs",
+          "friendly"
+        ],
+        "palavras": 120,
+        "duracao_alvo_s": 41.5,
+        "duracao_estimada_voz_fabio_s": 55.3,
+        "nota_duracao": "contas em código: 2,89 palavras/s (legenda do EP1) e 50,24 s/109 palavras (take ElevenLabs do EP1); abaixo de 59 s em ambos",
+        "ideia_banco": "pesquisa-2026-12-13",
+        "arquivos": {
+          "roteiro": "episodios/EP03/roteiro.json",
+          "prompt_v3": "episodios/EP03/audio/prompt_v3.txt"
+        },
+        "revisao_antecipada": "2026-12-13: correções da Qualidade e do YouTuber aplicadas (relatorios/revisao-antecipada-qualidade-2026-12-13.md e passe-antecipado-youtuber-2026-12-13.md)"
+      },
+      "visual": {
+        "formato": "vertical 1080x1920, 30 fps",
+        "cenas": [
+          {
+            "cena": 1,
+            "tempo_aprox": "0.0-8.2 s",
+            "frase": "Nessa cidade, toda promessa de Ano Novo ganha corpo e mora na sua casa até você cumprir.",
+            "acao_e_cenario": "gancho: réveillon, a promessa ganha corpo e entra em casa",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 2,
+            "tempo_aprox": "8.2-13.6 s",
+            "frase": "Eu sou o Caio, e o Marquinhos prometeu entrar na academia.",
+            "acao_e_cenario": "apresentação: Marquinhos promete na virada",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 3,
+            "tempo_aprox": "13.6-19.0 s",
+            "frase": "Desde janeiro, um haltere de dois metros dorme no sofá dele.",
+            "acao_e_cenario": "haltere de dois metros dorme no sofá",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 4,
+            "tempo_aprox": "19.0-22.2 s",
+            "frase": "As imobiliárias cobram aluguel por promessa.",
+            "acao_e_cenario": "imobiliária cobra aluguel por promessa",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 5,
+            "tempo_aprox": "22.2-27.6 s",
+            "frase": "Minha tia prometeu parar de fofocar. A promessa ocupa a cozinha.",
+            "acao_e_cenario": "a promessa da tia ocupa a cozinha",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 6,
+            "tempo_aprox": "27.6-31.1 s",
+            "frase": "O caminhão do lixo recolhe promessa vencida.",
+            "acao_e_cenario": "caminhão do lixo recolhe promessa vencida",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 7,
+            "tempo_aprox": "31.1-35.6 s",
+            "frase": "Até que um dia o Marquinhos foi pra academia.",
+            "acao_e_cenario": "até que um dia o Marquinhos foi pra academia",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 8,
+            "tempo_aprox": "35.6-38.8 s",
+            "frase": "O haltere fez as malas chorando.",
+            "acao_e_cenario": "o haltere fez as malas chorando",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 9,
+            "tempo_aprox": "38.8-41.4 s",
+            "frase": "A rua inteira foi aplaudir.",
+            "acao_e_cenario": "a rua inteira foi aplaudir",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 10,
+            "tempo_aprox": "41.4-45.9 s",
+            "frase": "Ele tinha ido só pra tirar foto no espelho.",
+            "acao_e_cenario": "foi só tirar foto no espelho",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 11,
+            "tempo_aprox": "45.9-51.8 s",
+            "frase": "A foto ganhou corpo. Agora são dois Marquinhos, e só um paga.",
+            "acao_e_cenario": "dois Marquinhos, só um paga",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 12,
+            "tempo_aprox": "51.8-57.2 s",
+            "frase": "E aí, qual promessa tá dormindo no seu sofá? Comenta aí.",
+            "acao_e_cenario": "CTA",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          }
+        ],
+        "personagens": [
+          "caio",
+          "marquinhos",
+          "moco",
+          "morador",
+          "tia"
+        ],
+        "fichas": "Fichas dos personagens em scripts/motor_ep.py (FICHAS): cor de camisa, calça, cabelo, pele e acessórios; Caio e avó iguais ao teste do EP1",
+        "estilo": "blocado original, sem marca do Roblox; luz de sol com sombra (Blender)",
+        "posicao_do_texto": "legenda karaokê entre 1300 e 1560 px de altura, longe do topo e da base ocupados pelas redes",
+        "decupagem_executavel": "episodios/EP03/cenas/cena_EP03.py",
+        "metodo_imagem_EP1": "presumido: o método do EP1 continua PENDENTE na Bíblia (sem o projeto.zip); usado o Blender do teste aprovado como padrão (D10)"
+      },
+      "audio": {
+        "voz": {
+          "servico": "ElevenLabs (pedido da Lulu pelo nome, D3)",
+          "voz": "Fabio Oliveira - Deep Portuguese",
+          "voice_id": "Dps47AVoFamqqkDShRDS",
+          "modelo": "eleven_v3",
+          "prompt": "episodios/EP03/audio/prompt_v3.txt",
+          "status": "NÃO GERADA: o download dos MP3 do ElevenLabs segue bloqueado na rede da nuvem (C8); nenhum crédito gasto",
+          "licenca": "observado: plano free da conta não tem licença comercial (Bíblia 3.4)"
+        },
+        "trilha": {
+          "arquivo": "episodios/EP03/audio/trilha.wav",
+          "origem": "gerada por código nesta orquestra (scripts/som_sintetico.py, semente 3, 117 bpm), sem amostra de terceiros",
+          "licenca": "própria, sem direitos de terceiros"
+        },
+        "efeitos": {
+          "pasta": "episodios/EP03/audio/efeitos",
+          "origem": "gerados por código (scripts/som_sintetico.py)",
+          "licenca": "própria"
+        },
+        "mix_alvo": "-14 LUFS, pico até -1,5 dBTP, trilha abaixa quando a voz fala (ducking)",
+        "marcas_de_tempo": "provisórias, estimadas pelo ritmo do EP1; as definitivas saem da voz real",
+        "nota": "trilha sintética ainda não ouvida por uma pessoa (presumido)",
+        "voz_gerada": "ElevenLabs, Fabio Oliveira, eleven_v3, 1 take em 14/12",
+        "generation_id": "l7Ey8VJglJ5RUF0i4JdM",
+        "duracao_voz_s": 61.44,
+        "creditos_gastos": 806,
+        "tempos_por_palavra": "audio/voz_elevenlabs.json",
+        "montagem_no_tempo_da_voz": "cenas/EP03_montagem_tempo_da_voz.mp4",
+        "mp3": "audio/voz.mp3 baixado em 15/12 (take original, sem gerar de novo)"
+      },
+      "cenas": {
+        "arquivos": [
+          "episodios/EP03/cenas/c01.mp4",
+          "episodios/EP03/cenas/c02.mp4",
+          "episodios/EP03/cenas/c03.mp4",
+          "episodios/EP03/cenas/c04.mp4",
+          "episodios/EP03/cenas/c05.mp4",
+          "episodios/EP03/cenas/c06.mp4",
+          "episodios/EP03/cenas/c07.mp4",
+          "episodios/EP03/cenas/c08.mp4",
+          "episodios/EP03/cenas/c09.mp4",
+          "episodios/EP03/cenas/c10.mp4",
+          "episodios/EP03/cenas/c11.mp4",
+          "episodios/EP03/cenas/c12.mp4"
+        ],
+        "tempos": [
+          {
+            "cena": 1,
+            "dur_s": 8.09
+          },
+          {
+            "cena": 2,
+            "dur_s": 6.24
+          },
+          {
+            "cena": 3,
+            "dur_s": 5.32
+          },
+          {
+            "cena": 4,
+            "dur_s": 3.02
+          },
+          {
+            "cena": 5,
+            "dur_s": 5.32
+          },
+          {
+            "cena": 6,
+            "dur_s": 3.48
+          },
+          {
+            "cena": 7,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 8,
+            "dur_s": 3.02
+          },
+          {
+            "cena": 9,
+            "dur_s": 2.55
+          },
+          {
+            "cena": 10,
+            "dur_s": 5.32
+          },
+          {
+            "cena": 11,
+            "dur_s": 6.24
+          },
+          {
+            "cena": 12,
+            "dur_s": 5.32
+          }
+        ],
+        "total_estimado_s": 58.3,
+        "metodo": "Blender (scripts/motor_ep.py), 1080x1920 30 fps, render a 15 quadros/s ampliado; sem voz, no tempo estimado pelo ritmo do EP1",
+        "previa": "episodios/EP03/cenas/EP03_previa_sem_voz.mp4",
+        "pendente": "retemporizar cada cena pela voz real quando o MP3 chegar (Edição)",
+        "qa": "quadros-chave conferidos a olho por cena; cenas com corte ou luz ruim refeitas (relatorios/cenas-a-refazer.txt)"
+      },
+      "edicao": {
+        "montagem": "scripts/montar_com_voz.py",
+        "loudness": "-14 LUFS, pico abaixo de -1 dBTP",
+        "legenda": "karaokê nos tempos reais da voz"
+      },
+      "resultado": {
+        "youtube": {
+          "arquivo": "episodios/EP03/final/EP03_youtube.mp4",
+          "sha256": "725d5a8a35a9c31789e66a53364e4c47d36ccdfb8c291226de225c6ece836a7e"
+        },
+        "instagram": {
+          "arquivo": "episodios/EP03/final/EP03_instagram.mp4",
+          "sha256": "945e887c566afc81124694f033b475ffb861642afb2555552edec4132c967a5f"
+        },
+        "tiktok": {
+          "arquivo": "episodios/EP03/final/EP03_tiktok.mp4",
+          "sha256": "5a8e8eaa32d2bceff7bda94e15f6b5ff5b82a9eada3f52b04e4a04449b757970"
+        }
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-13T20:07:05-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-13T20:07:06-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-13T20:35:44-03:00",
+          "agente": "visual",
+          "de": "Enredo pronto",
+          "para": "Visual pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-15T19:34:36-03:00",
+          "agente": "orquestrador",
+          "de": "Visual pronto",
+          "para": "Visual pronto",
+          "motivo": "destravado: MP3 da voz baixado depois que o Lulu liberou o acesso (era: voz gerada no ElevenLabs e cenas no tempo da fala; falta só o arquivo MP3 aqui (download bloqueado na nuvem, ou o Lulu manda os 8 MP3 no chat))"
+        },
+        {
+          "quando": "2026-12-15T19:34:36-03:00",
+          "agente": "audio",
+          "de": "Visual pronto",
+          "para": "Áudio pronto",
+          "motivo": "voz ElevenLabs na pasta"
+        },
+        {
+          "quando": "2026-12-15T19:34:36-03:00",
+          "agente": "cenas",
+          "de": "Áudio pronto",
+          "para": "Cenas prontas",
+          "motivo": "cenas no tempo real da fala"
+        },
+        {
+          "quando": "2026-12-15T19:34:38-03:00",
+          "agente": "edicao",
+          "de": "Cenas prontas",
+          "para": "Edição pronta",
+          "motivo": "3 versões exportadas com voz"
+        },
+        {
+          "quando": "2026-12-15T19:34:58-03:00",
+          "agente": "orquestrador",
+          "de": "Edição pronta",
+          "para": "Para revisão",
+          "motivo": "3 versões com voz prontas para o Lulu revisar"
+        }
+      ]
+    },
+    {
+      "id": "EP04",
+      "numero": 4,
+      "titulo": "Fura-fila encolhe",
+      "regra": "Nessa cidade, quem fura fila encolhe um centímetro por pessoa que ficou pra trás.",
+      "status": "Para revisão",
+      "criado_em": "2026-12-13T20:07:06-03:00",
+      "atualizado_em": "2026-12-15T19:34:58-03:00",
+      "bloqueio": null,
+      "enredo": {
+        "regra": "Nessa cidade, quem fura fila encolhe um centímetro por pessoa que ficou pra trás.",
+        "disparador": "Seu Valdir",
+        "narrador": "Caio (1ª pessoa)",
+        "gancho": "Nessa cidade, quem fura fila encolhe um centímetro por pessoa que ficou pra trás.",
+        "apresentacao": [
+          "Eu sou o Caio, e o Seu Valdir fura fila desde sempre.",
+          "Ele já foi o mais alto do bairro. Hoje toma café num dedal."
+        ],
+        "desenvolvimento": [
+          "Na fila do banco, todo mundo anda olhando pro chão.",
+          "No Natal, furou a fila do pavê e caiu na travessa.",
+          "O posto de saúde comprou lupa só pra atender ele."
+        ],
+        "virada": [
+          "Até que um dia ele ficou do tamanho de uma formiga."
+        ],
+        "climax": [
+          "Ele entrou no formigueiro e furou a fila da rainha."
+        ],
+        "desfecho": [
+          "Agora ele é rei, e toda formiga do bairro fura a fila do açúcar lá de casa."
+        ],
+        "cta": "Na sua cidade, qual fila é a mais furada? Comenta aí.",
+        "texto_na_tela": [
+          "Nessa cidade, quem fura fila encolhe um centímetro por pessoa que ficou pra trás.",
+          "Eu sou o Caio, e o Seu Valdir fura fila desde sempre.",
+          "Ele já foi o mais alto do bairro. Hoje toma café num dedal.",
+          "Na fila do banco, todo mundo anda olhando pro chão.",
+          "No Natal, furou a fila do pavê e caiu na travessa.",
+          "O posto de saúde comprou lupa só pra atender ele.",
+          "Até que um dia ele ficou do tamanho de uma formiga.",
+          "Ele entrou no formigueiro e furou a fila da rainha.",
+          "Agora ele é rei, e toda formiga do bairro fura a fila do açúcar lá de casa.",
+          "Na sua cidade, qual fila é a mais furada? Comenta aí."
+        ],
+        "tags_emocao_v3": [
+          "mysterious",
+          "sighs",
+          "sarcastic",
+          "whispers",
+          "flatly",
+          "sarcastic",
+          "suspenseful",
+          "surprised",
+          "laughs",
+          "friendly"
+        ],
+        "palavras": 119,
+        "duracao_alvo_s": 41.2,
+        "duracao_estimada_voz_fabio_s": 54.8,
+        "nota_duracao": "contas em código: 2,89 palavras/s (legenda do EP1) e 50,24 s/109 palavras (take ElevenLabs do EP1); abaixo de 59 s em ambos",
+        "ideia_banco": "pesquisa-2026-12-13",
+        "arquivos": {
+          "roteiro": "episodios/EP04/roteiro.json",
+          "prompt_v3": "episodios/EP04/audio/prompt_v3.txt"
+        },
+        "revisao_antecipada": "2026-12-13: correções da Qualidade e do YouTuber aplicadas (relatorios/revisao-antecipada-qualidade-2026-12-13.md e passe-antecipado-youtuber-2026-12-13.md)"
+      },
+      "visual": {
+        "formato": "vertical 1080x1920, 30 fps",
+        "cenas": [
+          {
+            "cena": 1,
+            "tempo_aprox": "0.0-6.8 s",
+            "frase": "Nessa cidade, quem fura fila encolhe um centímetro por pessoa que ficou pra trás.",
+            "acao_e_cenario": "gancho: Valdir passa a fila e encolhe a cada pessoa",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 2,
+            "tempo_aprox": "6.8-12.7 s",
+            "frase": "Eu sou o Caio, e o Seu Valdir fura fila desde sempre.",
+            "acao_e_cenario": "apresentação: Caio na fila, Valdir pequeno passando na frente",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 3,
+            "tempo_aprox": "12.7-19.0 s",
+            "frase": "Ele já foi o mais alto do bairro. Hoje toma café num dedal.",
+            "acao_e_cenario": "o mais alto do bairro, hoje toma café num dedal",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 4,
+            "tempo_aprox": "19.0-24.0 s",
+            "frase": "Na fila do banco, todo mundo anda olhando pro chão.",
+            "acao_e_cenario": "fila do banco, todo mundo olhando pro chão",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 5,
+            "tempo_aprox": "24.0-29.4 s",
+            "frase": "No Natal, furou a fila do pavê e caiu na travessa.",
+            "acao_e_cenario": "no Natal, furou a fila do pavê e caiu na travessa",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 6,
+            "tempo_aprox": "29.4-34.4 s",
+            "frase": "O posto de saúde comprou lupa só pra atender ele.",
+            "acao_e_cenario": "posto de saúde com lupa",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 7,
+            "tempo_aprox": "34.4-39.8 s",
+            "frase": "Até que um dia ele ficou do tamanho de uma formiga.",
+            "acao_e_cenario": "ficou do tamanho de uma formiga",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 8,
+            "tempo_aprox": "39.8-44.7 s",
+            "frase": "Ele entrou no formigueiro e furou a fila da rainha.",
+            "acao_e_cenario": "entrou no formigueiro e furou a fila da rainha",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 9,
+            "tempo_aprox": "44.7-49.2 s",
+            "frase": "Agora ele é rei, e formiga nenhuma respeita fila.",
+            "acao_e_cenario": "agora ele é rei, e formiga nenhuma respeita fila",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 10,
+            "tempo_aprox": "49.2-55.6 s",
+            "frase": "Na sua cidade, quem já tava do tamanho de uma formiga? Comenta aí.",
+            "acao_e_cenario": "CTA",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          }
+        ],
+        "personagens": [
+          "caio",
+          "moco",
+          "morador",
+          "primo",
+          "tia",
+          "valdir"
+        ],
+        "fichas": "Fichas dos personagens em scripts/motor_ep.py (FICHAS): cor de camisa, calça, cabelo, pele e acessórios; Caio e avó iguais ao teste do EP1",
+        "estilo": "blocado original, sem marca do Roblox; luz de sol com sombra (Blender)",
+        "posicao_do_texto": "legenda karaokê entre 1300 e 1560 px de altura, longe do topo e da base ocupados pelas redes",
+        "decupagem_executavel": "episodios/EP04/cenas/cena_EP04.py",
+        "metodo_imagem_EP1": "presumido: o método do EP1 continua PENDENTE na Bíblia (sem o projeto.zip); usado o Blender do teste aprovado como padrão (D10)"
+      },
+      "audio": {
+        "voz": {
+          "servico": "ElevenLabs (pedido da Lulu pelo nome, D3)",
+          "voz": "Fabio Oliveira - Deep Portuguese",
+          "voice_id": "Dps47AVoFamqqkDShRDS",
+          "modelo": "eleven_v3",
+          "prompt": "episodios/EP04/audio/prompt_v3.txt",
+          "status": "NÃO GERADA: o download dos MP3 do ElevenLabs segue bloqueado na rede da nuvem (C8); nenhum crédito gasto",
+          "licenca": "observado: plano free da conta não tem licença comercial (Bíblia 3.4)"
+        },
+        "trilha": {
+          "arquivo": "episodios/EP04/audio/trilha.wav",
+          "origem": "gerada por código nesta orquestra (scripts/som_sintetico.py, semente 4, 124 bpm), sem amostra de terceiros",
+          "licenca": "própria, sem direitos de terceiros"
+        },
+        "efeitos": {
+          "pasta": "episodios/EP04/audio/efeitos",
+          "origem": "gerados por código (scripts/som_sintetico.py)",
+          "licenca": "própria"
+        },
+        "mix_alvo": "-14 LUFS, pico até -1,5 dBTP, trilha abaixa quando a voz fala (ducking)",
+        "marcas_de_tempo": "provisórias, estimadas pelo ritmo do EP1; as definitivas saem da voz real",
+        "nota": "trilha sintética ainda não ouvida por uma pessoa (presumido)",
+        "voz_gerada": "ElevenLabs, Fabio Oliveira, eleven_v3, 1 take em 14/12",
+        "generation_id": "Fr0ayV87xTi0OtCI1yfJ",
+        "duracao_voz_s": 51.28,
+        "creditos_gastos": 693,
+        "tempos_por_palavra": "audio/voz_elevenlabs.json",
+        "montagem_no_tempo_da_voz": "cenas/EP04_montagem_tempo_da_voz.mp4",
+        "mp3": "audio/voz.mp3 baixado em 15/12 (take original, sem gerar de novo)"
+      },
+      "cenas": {
+        "arquivos": [
+          "episodios/EP04/cenas/c01.mp4",
+          "episodios/EP04/cenas/c02.mp4",
+          "episodios/EP04/cenas/c03.mp4",
+          "episodios/EP04/cenas/c04.mp4",
+          "episodios/EP04/cenas/c05.mp4",
+          "episodios/EP04/cenas/c06.mp4",
+          "episodios/EP04/cenas/c07.mp4",
+          "episodios/EP04/cenas/c08.mp4",
+          "episodios/EP04/cenas/c09.mp4",
+          "episodios/EP04/cenas/c10.mp4"
+        ],
+        "tempos": [
+          {
+            "cena": 1,
+            "dur_s": 6.7
+          },
+          {
+            "cena": 2,
+            "dur_s": 5.78
+          },
+          {
+            "cena": 3,
+            "dur_s": 6.24
+          },
+          {
+            "cena": 4,
+            "dur_s": 4.86
+          },
+          {
+            "cena": 5,
+            "dur_s": 5.32
+          },
+          {
+            "cena": 6,
+            "dur_s": 4.86
+          },
+          {
+            "cena": 7,
+            "dur_s": 5.32
+          },
+          {
+            "cena": 8,
+            "dur_s": 4.86
+          },
+          {
+            "cena": 9,
+            "dur_s": 8.09
+          },
+          {
+            "cena": 10,
+            "dur_s": 5.32
+          }
+        ],
+        "total_estimado_s": 57.4,
+        "metodo": "Blender (scripts/motor_ep.py), 1080x1920 30 fps, render a 15 quadros/s ampliado; sem voz, no tempo estimado pelo ritmo do EP1",
+        "previa": "episodios/EP04/cenas/EP04_previa_sem_voz.mp4",
+        "pendente": "retemporizar cada cena pela voz real quando o MP3 chegar (Edição)",
+        "qa": "quadros-chave conferidos a olho por cena; cenas com corte ou luz ruim refeitas (relatorios/cenas-a-refazer.txt)"
+      },
+      "edicao": {
+        "montagem": "scripts/montar_com_voz.py",
+        "loudness": "-14 LUFS, pico abaixo de -1 dBTP",
+        "legenda": "karaokê nos tempos reais da voz"
+      },
+      "resultado": {
+        "youtube": {
+          "arquivo": "episodios/EP04/final/EP04_youtube.mp4",
+          "sha256": "a783c724fc5aedaeaae7c21e5e1641d954ef1d9567fba4ddefaf1811ef950fc4"
+        },
+        "instagram": {
+          "arquivo": "episodios/EP04/final/EP04_instagram.mp4",
+          "sha256": "f8ced029a48747c0c32ab80a4aacc312cf99c79348979022392aecdf55ba8df6"
+        },
+        "tiktok": {
+          "arquivo": "episodios/EP04/final/EP04_tiktok.mp4",
+          "sha256": "e5683ea30ca48104ac0f7c4d9279154134a595e2835028a7ee83415729ff89f8"
+        }
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-13T20:07:06-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-13T20:07:06-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-13T20:35:44-03:00",
+          "agente": "visual",
+          "de": "Enredo pronto",
+          "para": "Visual pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-15T19:34:38-03:00",
+          "agente": "orquestrador",
+          "de": "Visual pronto",
+          "para": "Visual pronto",
+          "motivo": "destravado: MP3 da voz baixado depois que o Lulu liberou o acesso (era: voz gerada no ElevenLabs e cenas no tempo da fala; falta só o arquivo MP3 aqui (download bloqueado na nuvem, ou o Lulu manda os 8 MP3 no chat))"
+        },
+        {
+          "quando": "2026-12-15T19:34:38-03:00",
+          "agente": "audio",
+          "de": "Visual pronto",
+          "para": "Áudio pronto",
+          "motivo": "voz ElevenLabs na pasta"
+        },
+        {
+          "quando": "2026-12-15T19:34:38-03:00",
+          "agente": "cenas",
+          "de": "Áudio pronto",
+          "para": "Cenas prontas",
+          "motivo": "cenas no tempo real da fala"
+        },
+        {
+          "quando": "2026-12-15T19:34:40-03:00",
+          "agente": "edicao",
+          "de": "Cenas prontas",
+          "para": "Edição pronta",
+          "motivo": "3 versões exportadas com voz"
+        },
+        {
+          "quando": "2026-12-15T19:34:58-03:00",
+          "agente": "orquestrador",
+          "de": "Edição pronta",
+          "para": "Para revisão",
+          "motivo": "3 versões com voz prontas para o Lulu revisar"
+        }
+      ]
+    },
+    {
+      "id": "EP05",
+      "numero": 5,
+      "titulo": "Entregador só toca no banho",
+      "regra": "Nessa cidade, o entregador só toca a campainha quando você entra no banho.",
+      "status": "Para revisão",
+      "criado_em": "2026-12-13T20:07:06-03:00",
+      "atualizado_em": "2026-12-15T19:34:58-03:00",
+      "bloqueio": null,
+      "enredo": {
+        "regra": "Nessa cidade, o entregador só toca a campainha quando você entra no banho.",
+        "disparador": "Seu Ademir, entregador",
+        "narrador": "Caio (1ª pessoa)",
+        "gancho": "Nessa cidade, o entregador só toca a campainha quando você entra no banho.",
+        "apresentacao": [
+          "Eu sou o Caio, e o Seu Ademir entrega tudo no meu bairro.",
+          "É só a água esquentar que ele aparece."
+        ],
+        "desenvolvimento": [
+          "Toalha agora vale mais que dólar.",
+          "Minha irmã tá esperando um celular e já tá enrugada igual uva-passa.",
+          "Na Black Friday, a companhia de água decretou emergência."
+        ],
+        "virada": [
+          "Até que um dia o chuveiro do bairro inteiro queimou.",
+          "Ninguém tomava banho, ninguém recebia nada.",
+          "O Seu Ademir ficou parado na esquina com cem caixas."
+        ],
+        "climax": [
+          "Aí ele mesmo foi tomar banho."
+        ],
+        "desfecho": [
+          "E todas as campainhas da cidade tocaram ao mesmo tempo."
+        ],
+        "cta": "Na sua casa, a encomenda chega em que hora errada? Comenta aí.",
+        "texto_na_tela": [
+          "Nessa cidade, o entregador só toca a campainha quando você entra no banho.",
+          "Eu sou o Caio, e o Seu Ademir entrega tudo no meu bairro.",
+          "É só a água esquentar que ele aparece.",
+          "Toalha agora vale mais que dólar.",
+          "Minha irmã tá esperando um celular e já tá enrugada igual uva-passa.",
+          "Na Black Friday, a companhia de água decretou emergência.",
+          "Até que um dia o chuveiro do bairro inteiro queimou.",
+          "Ninguém tomava banho, ninguém recebia nada.",
+          "O Seu Ademir ficou parado na esquina com cem caixas.",
+          "Aí ele mesmo foi tomar banho.",
+          "E todas as campainhas da cidade tocaram ao mesmo tempo.",
+          "Na sua casa, a encomenda chega em que hora errada? Comenta aí."
+        ],
+        "tags_emocao_v3": [
+          "mysterious",
+          "friendly",
+          "sighs",
+          "sarcastic",
+          "flatly",
+          "dramatic",
+          "suspenseful",
+          "tense",
+          "whispers",
+          "surprised",
+          "laughs",
+          "friendly"
+        ],
+        "palavras": 115,
+        "duracao_alvo_s": 39.8,
+        "duracao_estimada_voz_fabio_s": 53.0,
+        "nota_duracao": "contas em código: 2,89 palavras/s (legenda do EP1) e 50,24 s/109 palavras (take ElevenLabs do EP1); abaixo de 59 s em ambos",
+        "ideia_banco": "pesquisa-2026-12-13",
+        "arquivos": {
+          "roteiro": "episodios/EP05/roteiro.json",
+          "prompt_v3": "episodios/EP05/audio/prompt_v3.txt"
+        },
+        "revisao_antecipada": "2026-12-13: correções da Qualidade e do YouTuber aplicadas (relatorios/revisao-antecipada-qualidade-2026-12-13.md e passe-antecipado-youtuber-2026-12-13.md)"
+      },
+      "visual": {
+        "formato": "vertical 1080x1920, 30 fps",
+        "cenas": [
+          {
+            "cena": 1,
+            "tempo_aprox": "0.0-6.3 s",
+            "frase": "Nessa cidade, o entregador só toca a campainha quando você entra no banho.",
+            "acao_e_cenario": "gancho: entregador toca a campainha, o vapor sai da janela do banheiro",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 2,
+            "tempo_aprox": "6.3-12.7 s",
+            "frase": "Eu sou o Caio, e o Seu Ademir entrega tudo no meu bairro.",
+            "acao_e_cenario": "apresentação: Seu Ademir entrega tudo no bairro",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 3,
+            "tempo_aprox": "12.7-16.7 s",
+            "frase": "Foi só a água esquentar que ele aparece.",
+            "acao_e_cenario": "foi só a água esquentar",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 4,
+            "tempo_aprox": "16.7-19.8 s",
+            "frase": "Toalha agora vale mais que dólar.",
+            "acao_e_cenario": "toalha vale mais que dólar",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 5,
+            "tempo_aprox": "19.8-25.7 s",
+            "frase": "Minha irmã tá esperando um celular e já tá enrugada igual uva-passa.",
+            "acao_e_cenario": "irmã enrugada esperando celular",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 6,
+            "tempo_aprox": "25.7-30.2 s",
+            "frase": "Na Black Friday, a companhia de água decretou emergência.",
+            "acao_e_cenario": "Black Friday, companhia de água decreta emergência",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 7,
+            "tempo_aprox": "30.2-35.2 s",
+            "frase": "Até que um dia o chuveiro do bairro inteiro queimou.",
+            "acao_e_cenario": "o chuveiro do bairro inteiro queimou",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 8,
+            "tempo_aprox": "35.2-38.3 s",
+            "frase": "Ninguém tomava banho, ninguém recebia nada.",
+            "acao_e_cenario": "ninguém tomava banho, ninguém recebia nada",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 9,
+            "tempo_aprox": "38.3-43.3 s",
+            "frase": "O Seu Ademir ficou parado na esquina com cem caixas.",
+            "acao_e_cenario": "Seu Ademir parado na esquina com cem caixas",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 10,
+            "tempo_aprox": "43.3-46.4 s",
+            "frase": "Aí ele mesmo foi tomar banho.",
+            "acao_e_cenario": "ele mesmo foi tomar banho",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 11,
+            "tempo_aprox": "46.4-51.3 s",
+            "frase": "E todas as campainhas da cidade tocaram ao mesmo tempo.",
+            "acao_e_cenario": "todas as campainhas tocaram ao mesmo tempo",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 12,
+            "tempo_aprox": "51.3-57.7 s",
+            "frase": "E na sua cidade, qual regra o entregador tinha que seguir? Comenta aí.",
+            "acao_e_cenario": "CTA",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          }
+        ],
+        "personagens": [
+          "ademir",
+          "caio",
+          "irma",
+          "morador"
+        ],
+        "fichas": "Fichas dos personagens em scripts/motor_ep.py (FICHAS): cor de camisa, calça, cabelo, pele e acessórios; Caio e avó iguais ao teste do EP1",
+        "estilo": "blocado original, sem marca do Roblox; luz de sol com sombra (Blender)",
+        "posicao_do_texto": "legenda karaokê entre 1300 e 1560 px de altura, longe do topo e da base ocupados pelas redes",
+        "decupagem_executavel": "episodios/EP05/cenas/cena_EP05.py",
+        "metodo_imagem_EP1": "presumido: o método do EP1 continua PENDENTE na Bíblia (sem o projeto.zip); usado o Blender do teste aprovado como padrão (D10)"
+      },
+      "audio": {
+        "voz": {
+          "servico": "ElevenLabs (pedido da Lulu pelo nome, D3)",
+          "voz": "Fabio Oliveira - Deep Portuguese",
+          "voice_id": "Dps47AVoFamqqkDShRDS",
+          "modelo": "eleven_v3",
+          "prompt": "episodios/EP05/audio/prompt_v3.txt",
+          "status": "NÃO GERADA: o download dos MP3 do ElevenLabs segue bloqueado na rede da nuvem (C8); nenhum crédito gasto",
+          "licenca": "observado: plano free da conta não tem licença comercial (Bíblia 3.4)"
+        },
+        "trilha": {
+          "arquivo": "episodios/EP05/audio/trilha.wav",
+          "origem": "gerada por código nesta orquestra (scripts/som_sintetico.py, semente 5, 101 bpm), sem amostra de terceiros",
+          "licenca": "própria, sem direitos de terceiros"
+        },
+        "efeitos": {
+          "pasta": "episodios/EP05/audio/efeitos",
+          "origem": "gerados por código (scripts/som_sintetico.py)",
+          "licenca": "própria"
+        },
+        "mix_alvo": "-14 LUFS, pico até -1,5 dBTP, trilha abaixa quando a voz fala (ducking)",
+        "marcas_de_tempo": "provisórias, estimadas pelo ritmo do EP1; as definitivas saem da voz real",
+        "nota": "trilha sintética ainda não ouvida por uma pessoa (presumido)",
+        "voz_gerada": "ElevenLabs, Fabio Oliveira, eleven_v3, 1 take em 14/12",
+        "generation_id": "cqatzsioiJXlv3fkVmf1",
+        "duracao_voz_s": 52.4,
+        "creditos_gastos": 760,
+        "tempos_por_palavra": "audio/voz_elevenlabs.json",
+        "montagem_no_tempo_da_voz": "cenas/EP05_montagem_tempo_da_voz.mp4",
+        "mp3": "audio/voz.mp3 baixado em 15/12 (take original, sem gerar de novo)"
+      },
+      "cenas": {
+        "arquivos": [
+          "episodios/EP05/cenas/c01.mp4",
+          "episodios/EP05/cenas/c02.mp4",
+          "episodios/EP05/cenas/c03.mp4",
+          "episodios/EP05/cenas/c04.mp4",
+          "episodios/EP05/cenas/c05.mp4",
+          "episodios/EP05/cenas/c06.mp4",
+          "episodios/EP05/cenas/c07.mp4",
+          "episodios/EP05/cenas/c08.mp4",
+          "episodios/EP05/cenas/c09.mp4",
+          "episodios/EP05/cenas/c10.mp4",
+          "episodios/EP05/cenas/c11.mp4",
+          "episodios/EP05/cenas/c12.mp4"
+        ],
+        "tempos": [
+          {
+            "cena": 1,
+            "dur_s": 6.24
+          },
+          {
+            "cena": 2,
+            "dur_s": 6.24
+          },
+          {
+            "cena": 3,
+            "dur_s": 3.94
+          },
+          {
+            "cena": 4,
+            "dur_s": 3.02
+          },
+          {
+            "cena": 5,
+            "dur_s": 5.78
+          },
+          {
+            "cena": 6,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 7,
+            "dur_s": 4.86
+          },
+          {
+            "cena": 8,
+            "dur_s": 3.02
+          },
+          {
+            "cena": 9,
+            "dur_s": 4.86
+          },
+          {
+            "cena": 10,
+            "dur_s": 3.02
+          },
+          {
+            "cena": 11,
+            "dur_s": 4.86
+          },
+          {
+            "cena": 12,
+            "dur_s": 5.78
+          }
+        ],
+        "total_estimado_s": 56.0,
+        "metodo": "Blender (scripts/motor_ep.py), 1080x1920 30 fps, render a 15 quadros/s ampliado; sem voz, no tempo estimado pelo ritmo do EP1",
+        "previa": "episodios/EP05/cenas/EP05_previa_sem_voz.mp4",
+        "pendente": "retemporizar cada cena pela voz real quando o MP3 chegar (Edição)",
+        "qa": "quadros-chave conferidos a olho por cena; cenas com corte ou luz ruim refeitas (relatorios/cenas-a-refazer.txt)"
+      },
+      "edicao": {
+        "montagem": "scripts/montar_com_voz.py",
+        "loudness": "-14 LUFS, pico abaixo de -1 dBTP",
+        "legenda": "karaokê nos tempos reais da voz"
+      },
+      "resultado": {
+        "youtube": {
+          "arquivo": "episodios/EP05/final/EP05_youtube.mp4",
+          "sha256": "651bb37357eee9dc7fc0ec673fb4db8adda78dc45cfa0b69cebf51599febdaf6"
+        },
+        "instagram": {
+          "arquivo": "episodios/EP05/final/EP05_instagram.mp4",
+          "sha256": "951f717279f9235bd0cdb315fc9bc05e39ed7b319e50b1a57597b6d9131bff8b"
+        },
+        "tiktok": {
+          "arquivo": "episodios/EP05/final/EP05_tiktok.mp4",
+          "sha256": "51567678d0616189e30fbcb03c45936f5a0d1e56baae7baa897d9b8d2b7cf4b1"
+        }
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-13T20:07:06-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-13T20:07:07-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-13T20:35:44-03:00",
+          "agente": "visual",
+          "de": "Enredo pronto",
+          "para": "Visual pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-15T19:34:40-03:00",
+          "agente": "orquestrador",
+          "de": "Visual pronto",
+          "para": "Visual pronto",
+          "motivo": "destravado: MP3 da voz baixado depois que o Lulu liberou o acesso (era: voz gerada no ElevenLabs e cenas no tempo da fala; falta só o arquivo MP3 aqui (download bloqueado na nuvem, ou o Lulu manda os 8 MP3 no chat))"
+        },
+        {
+          "quando": "2026-12-15T19:34:40-03:00",
+          "agente": "audio",
+          "de": "Visual pronto",
+          "para": "Áudio pronto",
+          "motivo": "voz ElevenLabs na pasta"
+        },
+        {
+          "quando": "2026-12-15T19:34:40-03:00",
+          "agente": "cenas",
+          "de": "Áudio pronto",
+          "para": "Cenas prontas",
+          "motivo": "cenas no tempo real da fala"
+        },
+        {
+          "quando": "2026-12-15T19:34:42-03:00",
+          "agente": "edicao",
+          "de": "Cenas prontas",
+          "para": "Edição pronta",
+          "motivo": "3 versões exportadas com voz"
+        },
+        {
+          "quando": "2026-12-15T19:34:58-03:00",
+          "agente": "orquestrador",
+          "de": "Edição pronta",
+          "para": "Para revisão",
+          "motivo": "3 versões com voz prontas para o Lulu revisar"
+        }
+      ]
+    },
+    {
+      "id": "EP06",
+      "numero": 6,
+      "titulo": "Na volta a gente conversa",
+      "regra": "Nessa cidade, quando a mãe fala \"na volta a gente conversa\", o caminho de casa estica.",
+      "status": "Para revisão",
+      "criado_em": "2026-12-13T20:07:07-03:00",
+      "atualizado_em": "2026-12-15T19:34:58-03:00",
+      "bloqueio": null,
+      "enredo": {
+        "regra": "Nessa cidade, quando a mãe fala \"na volta a gente conversa\", o caminho de casa estica.",
+        "disparador": "Mãe do Caio",
+        "narrador": "Caio (1ª pessoa)",
+        "gancho": "Nessa cidade, quando a mãe fala \"na volta a gente conversa\", o caminho de casa estica.",
+        "apresentacao": [
+          "Eu sou o Caio, e a minha mãe falou isso no mercado.",
+          "Cinco minutos de caminho. Durou três dias."
+        ],
+        "desenvolvimento": [
+          "Abriram pousada na avenida só pra filho que fez arte.",
+          "A prefeitura colocou placa: próxima saída em quatrocentos quilômetros.",
+          "Meu primo fez arte no aniversário e chegou de barba."
+        ],
+        "virada": [
+          "Até que um dia eu quebrei o vaso preferido dela.",
+          "Esperei a frase. Ela não veio.",
+          "O vizinho fechou a janela devagarinho."
+        ],
+        "climax": [
+          "Ela só olhou pra mim e falou: \"tá bom\"."
+        ],
+        "desfecho": [
+          "Eu tô gravando isso do quilômetro nove mil."
+        ],
+        "cta": "Na sua casa, qual frase de mãe dá mais medo? Comenta aí.",
+        "texto_na_tela": [
+          "Nessa cidade, quando a mãe fala \"na volta a gente conversa\", o caminho de casa estica.",
+          "Eu sou o Caio, e a minha mãe falou isso no mercado.",
+          "Cinco minutos de caminho. Durou três dias.",
+          "Abriram pousada na avenida só pra filho que fez arte.",
+          "A prefeitura colocou placa: próxima saída em quatrocentos quilômetros.",
+          "Meu primo fez arte no aniversário e chegou de barba.",
+          "Até que um dia eu quebrei o vaso preferido dela.",
+          "Esperei a frase. Ela não veio.",
+          "O vizinho fechou a janela devagarinho.",
+          "Ela só olhou pra mim e falou: \"tá bom\".",
+          "Eu tô gravando isso do quilômetro nove mil.",
+          "Na sua casa, qual frase de mãe dá mais medo? Comenta aí."
+        ],
+        "tags_emocao_v3": [
+          "mysterious",
+          "nervous",
+          "sighs",
+          "sarcastic",
+          "flatly",
+          "whispers",
+          "suspenseful",
+          "nervous",
+          "tense",
+          "dramatic",
+          "laughs",
+          "friendly"
+        ],
+        "palavras": 115,
+        "duracao_alvo_s": 39.8,
+        "duracao_estimada_voz_fabio_s": 53.0,
+        "nota_duracao": "contas em código: 2,89 palavras/s (legenda do EP1) e 50,24 s/109 palavras (take ElevenLabs do EP1); abaixo de 59 s em ambos",
+        "ideia_banco": "pesquisa-2026-12-13",
+        "arquivos": {
+          "roteiro": "episodios/EP06/roteiro.json",
+          "prompt_v3": "episodios/EP06/audio/prompt_v3.txt"
+        },
+        "revisao_antecipada": "2026-12-13: correções da Qualidade e do YouTuber aplicadas (relatorios/revisao-antecipada-qualidade-2026-12-13.md e passe-antecipado-youtuber-2026-12-13.md)"
+      },
+      "visual": {
+        "formato": "vertical 1080x1920, 30 fps",
+        "cenas": [
+          {
+            "cena": 1,
+            "tempo_aprox": "0.0-7.7 s",
+            "frase": "Nessa cidade, quando a mãe fala \"na volta a gente conversa\", o caminho de casa estica.",
+            "acao_e_cenario": "gancho: o caminho de casa estica",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 2,
+            "tempo_aprox": "7.7-13.6 s",
+            "frase": "Eu sou o Caio, e a minha mãe falou isso no mercado.",
+            "acao_e_cenario": "apresentação: a mãe falou isso no mercado",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 3,
+            "tempo_aprox": "13.6-17.2 s",
+            "frase": "Cinco minutos de caminho. Durou três dias.",
+            "acao_e_cenario": "cinco minutos de caminho, durou três dias",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 4,
+            "tempo_aprox": "17.2-22.1 s",
+            "frase": "Abriram pousada na avenida só pra filho que fez arte.",
+            "acao_e_cenario": "pousada pra filho que fez arte",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 5,
+            "tempo_aprox": "22.1-26.6 s",
+            "frase": "A prefeitura colocou placa: próxima saída em quatrocentos quilômetros.",
+            "acao_e_cenario": "placa: próxima saída em 400 km",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 6,
+            "tempo_aprox": "26.6-31.6 s",
+            "frase": "Meu primo fez arte no aniversário e chegou de barba.",
+            "acao_e_cenario": "primo chegou de barba",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 7,
+            "tempo_aprox": "31.6-36.6 s",
+            "frase": "Até que um dia eu quebrei o vaso preferido dela.",
+            "acao_e_cenario": "quebrei o vaso preferido dela",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 8,
+            "tempo_aprox": "36.6-39.7 s",
+            "frase": "Esperei a frase. Ela não veio.",
+            "acao_e_cenario": "esperei a frase, ela não veio",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 9,
+            "tempo_aprox": "39.7-42.8 s",
+            "frase": "A cidade inteira prendeu a respiração.",
+            "acao_e_cenario": "a cidade inteira prendeu a respiração",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 10,
+            "tempo_aprox": "42.8-47.3 s",
+            "frase": "Ela só olhou pra mim e falou: \"tá bom\".",
+            "acao_e_cenario": "ela só falou: tá bom",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 11,
+            "tempo_aprox": "47.3-51.3 s",
+            "frase": "Eu tô gravando isso do quilômetro nove mil.",
+            "acao_e_cenario": "estou gravando do quilômetro nove mil",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 12,
+            "tempo_aprox": "51.3-57.2 s",
+            "frase": "Na sua casa, qual frase de mãe dá mais medo? Comenta aí.",
+            "acao_e_cenario": "CTA",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          }
+        ],
+        "personagens": [
+          "caio",
+          "caixa_mercado",
+          "mae",
+          "morador",
+          "primo"
+        ],
+        "fichas": "Fichas dos personagens em scripts/motor_ep.py (FICHAS): cor de camisa, calça, cabelo, pele e acessórios; Caio e avó iguais ao teste do EP1",
+        "estilo": "blocado original, sem marca do Roblox; luz de sol com sombra (Blender)",
+        "posicao_do_texto": "legenda karaokê entre 1300 e 1560 px de altura, longe do topo e da base ocupados pelas redes",
+        "decupagem_executavel": "episodios/EP06/cenas/cena_EP06.py",
+        "metodo_imagem_EP1": "presumido: o método do EP1 continua PENDENTE na Bíblia (sem o projeto.zip); usado o Blender do teste aprovado como padrão (D10)"
+      },
+      "audio": {
+        "voz": {
+          "servico": "ElevenLabs (pedido da Lulu pelo nome, D3)",
+          "voz": "Fabio Oliveira - Deep Portuguese",
+          "voice_id": "Dps47AVoFamqqkDShRDS",
+          "modelo": "eleven_v3",
+          "prompt": "episodios/EP06/audio/prompt_v3.txt",
+          "status": "NÃO GERADA: o download dos MP3 do ElevenLabs segue bloqueado na rede da nuvem (C8); nenhum crédito gasto",
+          "licenca": "observado: plano free da conta não tem licença comercial (Bíblia 3.4)"
+        },
+        "trilha": {
+          "arquivo": "episodios/EP06/audio/trilha.wav",
+          "origem": "gerada por código nesta orquestra (scripts/som_sintetico.py, semente 6, 108 bpm), sem amostra de terceiros",
+          "licenca": "própria, sem direitos de terceiros"
+        },
+        "efeitos": {
+          "pasta": "episodios/EP06/audio/efeitos",
+          "origem": "gerados por código (scripts/som_sintetico.py)",
+          "licenca": "própria"
+        },
+        "mix_alvo": "-14 LUFS, pico até -1,5 dBTP, trilha abaixa quando a voz fala (ducking)",
+        "marcas_de_tempo": "provisórias, estimadas pelo ritmo do EP1; as definitivas saem da voz real",
+        "nota": "trilha sintética ainda não ouvida por uma pessoa (presumido)",
+        "voz_gerada": "ElevenLabs, Fabio Oliveira, eleven_v3, 1 take em 14/12",
+        "generation_id": "iHUHo5RJOZpG0bEKkPyn",
+        "duracao_voz_s": 57.44,
+        "creditos_gastos": 745,
+        "tempos_por_palavra": "audio/voz_elevenlabs.json",
+        "montagem_no_tempo_da_voz": "cenas/EP06_montagem_tempo_da_voz.mp4",
+        "mp3": "audio/voz.mp3 baixado em 15/12 (take original, sem gerar de novo)"
+      },
+      "cenas": {
+        "arquivos": [
+          "episodios/EP06/cenas/c01.mp4",
+          "episodios/EP06/cenas/c02.mp4",
+          "episodios/EP06/cenas/c03.mp4",
+          "episodios/EP06/cenas/c04.mp4",
+          "episodios/EP06/cenas/c05.mp4",
+          "episodios/EP06/cenas/c06.mp4",
+          "episodios/EP06/cenas/c07.mp4",
+          "episodios/EP06/cenas/c08.mp4",
+          "episodios/EP06/cenas/c09.mp4",
+          "episodios/EP06/cenas/c10.mp4",
+          "episodios/EP06/cenas/c11.mp4",
+          "episodios/EP06/cenas/c12.mp4"
+        ],
+        "tempos": [
+          {
+            "cena": 1,
+            "dur_s": 7.62
+          },
+          {
+            "cena": 2,
+            "dur_s": 5.78
+          },
+          {
+            "cena": 3,
+            "dur_s": 3.48
+          },
+          {
+            "cena": 4,
+            "dur_s": 4.86
+          },
+          {
+            "cena": 5,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 6,
+            "dur_s": 4.86
+          },
+          {
+            "cena": 7,
+            "dur_s": 4.86
+          },
+          {
+            "cena": 8,
+            "dur_s": 3.02
+          },
+          {
+            "cena": 9,
+            "dur_s": 3.02
+          },
+          {
+            "cena": 10,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 11,
+            "dur_s": 3.94
+          },
+          {
+            "cena": 12,
+            "dur_s": 5.78
+          }
+        ],
+        "total_estimado_s": 56.0,
+        "metodo": "Blender (scripts/motor_ep.py), 1080x1920 30 fps, render a 15 quadros/s ampliado; sem voz, no tempo estimado pelo ritmo do EP1",
+        "previa": "episodios/EP06/cenas/EP06_previa_sem_voz.mp4",
+        "pendente": "retemporizar cada cena pela voz real quando o MP3 chegar (Edição)",
+        "qa": "quadros-chave conferidos a olho por cena; cenas com corte ou luz ruim refeitas (relatorios/cenas-a-refazer.txt)"
+      },
+      "edicao": {
+        "montagem": "scripts/montar_com_voz.py",
+        "loudness": "-14 LUFS, pico abaixo de -1 dBTP",
+        "legenda": "karaokê nos tempos reais da voz"
+      },
+      "resultado": {
+        "youtube": {
+          "arquivo": "episodios/EP06/final/EP06_youtube.mp4",
+          "sha256": "e57ef5627f8fdc4745da96c258f9256cf39657c1240772f19c2c4d3c8a89d035"
+        },
+        "instagram": {
+          "arquivo": "episodios/EP06/final/EP06_instagram.mp4",
+          "sha256": "f9d105ae68d41c6e18162349b2fd7b9d39b9b0d8987e6d1671be36630c1d4976"
+        },
+        "tiktok": {
+          "arquivo": "episodios/EP06/final/EP06_tiktok.mp4",
+          "sha256": "21bae054d196f31025410079cc5cb1ee3f378247991cfe5633109b4d9213e1dc"
+        }
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-13T20:07:07-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-13T20:07:08-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-13T20:35:44-03:00",
+          "agente": "visual",
+          "de": "Enredo pronto",
+          "para": "Visual pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-15T19:34:43-03:00",
+          "agente": "orquestrador",
+          "de": "Visual pronto",
+          "para": "Visual pronto",
+          "motivo": "destravado: MP3 da voz baixado depois que o Lulu liberou o acesso (era: voz gerada no ElevenLabs e cenas no tempo da fala; falta só o arquivo MP3 aqui (download bloqueado na nuvem, ou o Lulu manda os 8 MP3 no chat))"
+        },
+        {
+          "quando": "2026-12-15T19:34:43-03:00",
+          "agente": "audio",
+          "de": "Visual pronto",
+          "para": "Áudio pronto",
+          "motivo": "voz ElevenLabs na pasta"
+        },
+        {
+          "quando": "2026-12-15T19:34:43-03:00",
+          "agente": "cenas",
+          "de": "Áudio pronto",
+          "para": "Cenas prontas",
+          "motivo": "cenas no tempo real da fala"
+        },
+        {
+          "quando": "2026-12-15T19:34:45-03:00",
+          "agente": "edicao",
+          "de": "Cenas prontas",
+          "para": "Edição pronta",
+          "motivo": "3 versões exportadas com voz"
+        },
+        {
+          "quando": "2026-12-15T19:34:58-03:00",
+          "agente": "orquestrador",
+          "de": "Edição pronta",
+          "para": "Para revisão",
+          "motivo": "3 versões com voz prontas para o Lulu revisar"
+        }
+      ]
+    },
+    {
+      "id": "EP07",
+      "numero": 7,
+      "titulo": "O ônibus só vem quando você desiste",
+      "regra": "Nessa cidade, o ônibus só aparece quando você desiste e pede um carro de aplicativo.",
+      "status": "Para revisão",
+      "criado_em": "2026-12-13T20:07:08-03:00",
+      "atualizado_em": "2026-12-15T19:34:58-03:00",
+      "bloqueio": null,
+      "enredo": {
+        "regra": "Nessa cidade, o ônibus só aparece quando você desiste e pede um carro de aplicativo.",
+        "disparador": "Dona Cida",
+        "narrador": "Caio (1ª pessoa)",
+        "gancho": "Nessa cidade, o ônibus só aparece quando você desiste e pede um carro de aplicativo.",
+        "apresentacao": [
+          "Eu sou o Caio, e a Dona Cida espera o quarenta e sete desde que o ponto era de madeira."
+        ],
+        "desenvolvimento": [
+          "O aplicativo cobra taxa pra fazer o ônibus aparecer.",
+          "Meu tio pede carro todo dia só pra cancelar e pegar o busão.",
+          "A prefeitura contratou um moço só pra abrir o aplicativo no ponto."
+        ],
+        "virada": [
+          "Até que um dia o aplicativo saiu do ar.",
+          "Sem aplicativo, ninguém conseguia desistir."
+        ],
+        "climax": [
+          "A Dona Cida tirou da bolsa um orelhão e ligou pro táxi."
+        ],
+        "desfecho": [
+          "Chegaram trinta ônibus de uma vez. Nenhum parou."
+        ],
+        "cta": "E na sua cidade, qual linha nunca passa? Comenta aí.",
+        "texto_na_tela": [
+          "Nessa cidade, o ônibus só aparece quando você desiste e pede um carro de aplicativo.",
+          "Eu sou o Caio, e a Dona Cida espera o quarenta e sete desde que o ponto era de madeira.",
+          "O aplicativo cobra taxa pra fazer o ônibus aparecer.",
+          "Meu tio pede carro todo dia só pra cancelar e pegar o busão.",
+          "A prefeitura contratou um moço só pra abrir o aplicativo no ponto.",
+          "Até que um dia o aplicativo saiu do ar.",
+          "Sem aplicativo, ninguém conseguia desistir.",
+          "A Dona Cida tirou da bolsa um orelhão e ligou pro táxi.",
+          "Chegaram trinta ônibus de uma vez. Nenhum parou.",
+          "E na sua cidade, qual linha nunca passa? Comenta aí."
+        ],
+        "tags_emocao_v3": [
+          "mysterious",
+          "sighs",
+          "sarcastic",
+          "whispers",
+          "flatly",
+          "suspenseful",
+          "tense",
+          "surprised",
+          "laughs",
+          "friendly"
+        ],
+        "palavras": 113,
+        "duracao_alvo_s": 39.1,
+        "duracao_estimada_voz_fabio_s": 52.1,
+        "nota_duracao": "contas em código: 2,89 palavras/s (legenda do EP1) e 50,24 s/109 palavras (take ElevenLabs do EP1); abaixo de 59 s em ambos",
+        "ideia_banco": "pesquisa-2026-12-13",
+        "arquivos": {
+          "roteiro": "episodios/EP07/roteiro.json",
+          "prompt_v3": "episodios/EP07/audio/prompt_v3.txt"
+        },
+        "revisao_antecipada": "2026-12-13: correções da Qualidade e do YouTuber aplicadas (relatorios/revisao-antecipada-qualidade-2026-12-13.md e passe-antecipado-youtuber-2026-12-13.md)"
+      },
+      "visual": {
+        "formato": "vertical 1080x1920, 30 fps",
+        "cenas": [
+          {
+            "cena": 1,
+            "tempo_aprox": "0.0-7.3 s",
+            "frase": "Nessa cidade, o ônibus só aparece quando você desiste e pede um carro de aplicativo.",
+            "acao_e_cenario": "gancho: ela desiste, pede carro, o ônibus aparece",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 2,
+            "tempo_aprox": "7.3-16.8 s",
+            "frase": "Eu sou o Caio, e a Dona Cida espera o quarenta e sete desde que o ponto era de madeira.",
+            "acao_e_cenario": "apresentação: Dona Cida espera o 47 desde que o ponto era de madeira",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 3,
+            "tempo_aprox": "16.8-21.3 s",
+            "frase": "O aplicativo cobra taxa pra fazer o ônibus aparecer.",
+            "acao_e_cenario": "o aplicativo cobra taxa pra fazer o ônibus aparecer",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 4,
+            "tempo_aprox": "21.3-27.7 s",
+            "frase": "Meu tio pede carro todo dia só pra cancelar e pegar o busão.",
+            "acao_e_cenario": "o tio pede carro só pra cancelar e pegar o busão",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 5,
+            "tempo_aprox": "27.7-33.5 s",
+            "frase": "A prefeitura contratou um moço só pra abrir o aplicativo no ponto.",
+            "acao_e_cenario": "a prefeitura contratou um moço só pra abrir o aplicativo",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 6,
+            "tempo_aprox": "33.5-38.0 s",
+            "frase": "Até que um dia o aplicativo saiu do ar.",
+            "acao_e_cenario": "o aplicativo saiu do ar",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 7,
+            "tempo_aprox": "38.0-42.1 s",
+            "frase": "A cidade inteira no ponto, olhando pro nada.",
+            "acao_e_cenario": "a cidade inteira no ponto, olhando pro nada",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 8,
+            "tempo_aprox": "42.1-48.0 s",
+            "frase": "A Dona Cida tirou da bolsa um orelhão e ligou pro táxi.",
+            "acao_e_cenario": "Dona Cida tirou da bolsa um orelhão",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 9,
+            "tempo_aprox": "48.0-52.0 s",
+            "frase": "Chegaram trinta ônibus de uma vez. Nenhum parou.",
+            "acao_e_cenario": "chegaram trinta ônibus, nenhum parou",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 10,
+            "tempo_aprox": "52.0-57.0 s",
+            "frase": "E na sua cidade, qual linha nunca passa? Comenta aí.",
+            "acao_e_cenario": "CTA",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          }
+        ],
+        "personagens": [
+          "caio",
+          "cida",
+          "moco",
+          "morador",
+          "tio"
+        ],
+        "fichas": "Fichas dos personagens em scripts/motor_ep.py (FICHAS): cor de camisa, calça, cabelo, pele e acessórios; Caio e avó iguais ao teste do EP1",
+        "estilo": "blocado original, sem marca do Roblox; luz de sol com sombra (Blender)",
+        "posicao_do_texto": "legenda karaokê entre 1300 e 1560 px de altura, longe do topo e da base ocupados pelas redes",
+        "decupagem_executavel": "episodios/EP07/cenas/cena_EP07.py",
+        "metodo_imagem_EP1": "presumido: o método do EP1 continua PENDENTE na Bíblia (sem o projeto.zip); usado o Blender do teste aprovado como padrão (D10)"
+      },
+      "audio": {
+        "voz": {
+          "servico": "ElevenLabs (pedido da Lulu pelo nome, D3)",
+          "voz": "Fabio Oliveira - Deep Portuguese",
+          "voice_id": "Dps47AVoFamqqkDShRDS",
+          "modelo": "eleven_v3",
+          "prompt": "episodios/EP07/audio/prompt_v3.txt",
+          "status": "NÃO GERADA: o download dos MP3 do ElevenLabs segue bloqueado na rede da nuvem (C8); nenhum crédito gasto",
+          "licenca": "observado: plano free da conta não tem licença comercial (Bíblia 3.4)"
+        },
+        "trilha": {
+          "arquivo": "episodios/EP07/audio/trilha.wav",
+          "origem": "gerada por código nesta orquestra (scripts/som_sintetico.py, semente 7, 115 bpm), sem amostra de terceiros",
+          "licenca": "própria, sem direitos de terceiros"
+        },
+        "efeitos": {
+          "pasta": "episodios/EP07/audio/efeitos",
+          "origem": "gerados por código (scripts/som_sintetico.py)",
+          "licenca": "própria"
+        },
+        "mix_alvo": "-14 LUFS, pico até -1,5 dBTP, trilha abaixa quando a voz fala (ducking)",
+        "marcas_de_tempo": "provisórias, estimadas pelo ritmo do EP1; as definitivas saem da voz real",
+        "nota": "trilha sintética ainda não ouvida por uma pessoa (presumido)",
+        "voz_gerada": "ElevenLabs, Fabio Oliveira, eleven_v3, 1 take em 14/12",
+        "generation_id": "hTQoFnAM7Havj2ehJcgy",
+        "duracao_voz_s": 56.16,
+        "creditos_gastos": 702,
+        "tempos_por_palavra": "audio/voz_elevenlabs.json",
+        "montagem_no_tempo_da_voz": "cenas/EP07_montagem_tempo_da_voz.mp4",
+        "mp3": "audio/voz.mp3 baixado em 15/12 (take original, sem gerar de novo)"
+      },
+      "cenas": {
+        "arquivos": [
+          "episodios/EP07/cenas/c01.mp4",
+          "episodios/EP07/cenas/c02.mp4",
+          "episodios/EP07/cenas/c03.mp4",
+          "episodios/EP07/cenas/c04.mp4",
+          "episodios/EP07/cenas/c05.mp4",
+          "episodios/EP07/cenas/c06.mp4",
+          "episodios/EP07/cenas/c07.mp4",
+          "episodios/EP07/cenas/c08.mp4",
+          "episodios/EP07/cenas/c09.mp4",
+          "episodios/EP07/cenas/c10.mp4"
+        ],
+        "tempos": [
+          {
+            "cena": 1,
+            "dur_s": 7.16
+          },
+          {
+            "cena": 2,
+            "dur_s": 9.47
+          },
+          {
+            "cena": 3,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 4,
+            "dur_s": 6.24
+          },
+          {
+            "cena": 5,
+            "dur_s": 5.78
+          },
+          {
+            "cena": 6,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 7,
+            "dur_s": 2.55
+          },
+          {
+            "cena": 8,
+            "dur_s": 5.78
+          },
+          {
+            "cena": 9,
+            "dur_s": 3.94
+          },
+          {
+            "cena": 10,
+            "dur_s": 4.86
+          }
+        ],
+        "total_estimado_s": 54.6,
+        "metodo": "Blender (scripts/motor_ep.py), 1080x1920 30 fps, render a 15 quadros/s ampliado; sem voz, no tempo estimado pelo ritmo do EP1",
+        "previa": "episodios/EP07/cenas/EP07_previa_sem_voz.mp4",
+        "pendente": "retemporizar cada cena pela voz real quando o MP3 chegar (Edição)",
+        "qa": "quadros-chave conferidos a olho por cena; cenas com corte ou luz ruim refeitas (relatorios/cenas-a-refazer.txt)"
+      },
+      "edicao": {
+        "montagem": "scripts/montar_com_voz.py",
+        "loudness": "-14 LUFS, pico abaixo de -1 dBTP",
+        "legenda": "karaokê nos tempos reais da voz"
+      },
+      "resultado": {
+        "youtube": {
+          "arquivo": "episodios/EP07/final/EP07_youtube.mp4",
+          "sha256": "7f94e425b73af6437c781a38feaed5b4e151615ebf35d2b19734eeab5b5bbdae"
+        },
+        "instagram": {
+          "arquivo": "episodios/EP07/final/EP07_instagram.mp4",
+          "sha256": "ffd0c658d7ffd445cb4dcb978b6b2efe591d9b7de2b0876f409210d20ce3a48e"
+        },
+        "tiktok": {
+          "arquivo": "episodios/EP07/final/EP07_tiktok.mp4",
+          "sha256": "f3f195a9e0e33c14f2fdda8f5598158c437a125747fffe53f17bed3eaa247222"
+        }
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-13T20:07:08-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-13T20:07:08-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-13T20:35:45-03:00",
+          "agente": "visual",
+          "de": "Enredo pronto",
+          "para": "Visual pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-15T19:34:46-03:00",
+          "agente": "orquestrador",
+          "de": "Visual pronto",
+          "para": "Visual pronto",
+          "motivo": "destravado: MP3 da voz baixado depois que o Lulu liberou o acesso (era: voz gerada no ElevenLabs e cenas no tempo da fala; falta só o arquivo MP3 aqui (download bloqueado na nuvem, ou o Lulu manda os 8 MP3 no chat))"
+        },
+        {
+          "quando": "2026-12-15T19:34:46-03:00",
+          "agente": "audio",
+          "de": "Visual pronto",
+          "para": "Áudio pronto",
+          "motivo": "voz ElevenLabs na pasta"
+        },
+        {
+          "quando": "2026-12-15T19:34:46-03:00",
+          "agente": "cenas",
+          "de": "Áudio pronto",
+          "para": "Cenas prontas",
+          "motivo": "cenas no tempo real da fala"
+        },
+        {
+          "quando": "2026-12-15T19:34:48-03:00",
+          "agente": "edicao",
+          "de": "Cenas prontas",
+          "para": "Edição pronta",
+          "motivo": "3 versões exportadas com voz"
+        },
+        {
+          "quando": "2026-12-15T19:34:58-03:00",
+          "agente": "orquestrador",
+          "de": "Edição pronta",
+          "para": "Para revisão",
+          "motivo": "3 versões com voz prontas para o Lulu revisar"
+        }
+      ]
+    },
+    {
+      "id": "EP08",
+      "numero": 8,
+      "titulo": "O sol espera a carne do churrasco",
+      "regra": "Nessa cidade, o sol só se põe quando o tio do churrasco fala que a carne tá no ponto.",
+      "status": "Para revisão",
+      "criado_em": "2026-12-13T20:07:08-03:00",
+      "atualizado_em": "2026-12-15T19:34:58-03:00",
+      "bloqueio": null,
+      "enredo": {
+        "regra": "Nessa cidade, o sol só se põe quando o tio fala que a carne tá no ponto.",
+        "disparador": "Tio Juarez",
+        "narrador": "Caio (1ª pessoa)",
+        "gancho": "Nessa cidade, o sol só se põe quando o tio fala que a carne tá no ponto.",
+        "apresentacao": [
+          "Eu sou o Caio, e o Tio Juarez nunca acha que a carne tá no ponto.",
+          "O último domingo durou quarenta horas."
+        ],
+        "desenvolvimento": [
+          "O açougue vende fiado: paga quando escurecer.",
+          "Minha prima fez aniversário duas vezes no mesmo almoço.",
+          "O guarda-noturno da cidade nunca viu uma noite."
+        ],
+        "virada": [
+          "Até que um dia o Tio Juarez virou vegetariano.",
+          "Sem carne, sem ponto, sem noite.",
+          "Corri pra ver a grelha."
+        ],
+        "climax": [
+          "Ele tava assando abobrinha."
+        ],
+        "desfecho": [
+          "E abobrinha nunca fica no ponto. Faz três semanas que é domingo."
+        ],
+        "cta": "E na sua família, o churrasco acaba que horas? Comenta aí.",
+        "texto_na_tela": [
+          "Nessa cidade, o sol só se põe quando o tio fala que a carne tá no ponto.",
+          "Eu sou o Caio, e o Tio Juarez nunca acha que a carne tá no ponto.",
+          "O último domingo durou quarenta horas.",
+          "O açougue vende fiado: paga quando escurecer.",
+          "Minha prima fez aniversário duas vezes no mesmo almoço.",
+          "O guarda-noturno da cidade nunca viu uma noite.",
+          "Até que um dia o Tio Juarez virou vegetariano.",
+          "Sem carne, sem ponto, sem noite.",
+          "Corri pra ver a grelha.",
+          "Ele tava assando abobrinha.",
+          "E abobrinha nunca fica no ponto. Faz três semanas que é domingo.",
+          "E na sua família, o churrasco acaba que horas? Comenta aí."
+        ],
+        "tags_emocao_v3": [
+          "mysterious",
+          "sighs",
+          "flatly",
+          "sarcastic",
+          "whispers",
+          "flatly",
+          "suspenseful",
+          "tense",
+          "nervous",
+          "surprised",
+          "laughs",
+          "friendly"
+        ],
+        "palavras": 110,
+        "duracao_alvo_s": 38.1,
+        "duracao_estimada_voz_fabio_s": 50.7,
+        "nota_duracao": "contas em código: 2,89 palavras/s (legenda do EP1) e 50,24 s/109 palavras (take ElevenLabs do EP1); abaixo de 59 s em ambos",
+        "ideia_banco": "pesquisa-2026-12-13",
+        "arquivos": {
+          "roteiro": "episodios/EP08/roteiro.json",
+          "prompt_v3": "episodios/EP08/audio/prompt_v3.txt"
+        },
+        "revisao_antecipada": "2026-12-13: correções da Qualidade e do YouTuber aplicadas (relatorios/revisao-antecipada-qualidade-2026-12-13.md e passe-antecipado-youtuber-2026-12-13.md)"
+      },
+      "visual": {
+        "formato": "vertical 1080x1920, 30 fps",
+        "cenas": [
+          {
+            "cena": 1,
+            "tempo_aprox": "0.0-9.1 s",
+            "frase": "Nessa cidade, o sol só se põe quando o tio do churrasco fala que a carne tá no ponto.",
+            "acao_e_cenario": "gancho: sol parado esperando a carne",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 2,
+            "tempo_aprox": "9.1-16.8 s",
+            "frase": "Eu sou o Caio, e o Tio Juarez nunca acha que a carne tá no ponto.",
+            "acao_e_cenario": "apresentação: Tio Juarez nunca acha que tá no ponto",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 3,
+            "tempo_aprox": "16.8-19.9 s",
+            "frase": "O último domingo durou quarenta horas.",
+            "acao_e_cenario": "o último domingo durou quarenta horas",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 4,
+            "tempo_aprox": "19.9-24.9 s",
+            "frase": "A fábrica de protetor solar faz hora extra todo domingo.",
+            "acao_e_cenario": "fábrica de protetor solar faz hora extra",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 5,
+            "tempo_aprox": "24.9-29.4 s",
+            "frase": "Minha prima fez aniversário duas vezes no mesmo almoço.",
+            "acao_e_cenario": "prima fez aniversário duas vezes no mesmo almoço",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 6,
+            "tempo_aprox": "29.4-33.5 s",
+            "frase": "O guarda-noturno da cidade nunca viu uma noite.",
+            "acao_e_cenario": "guarda-noturno nunca viu uma noite",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 7,
+            "tempo_aprox": "33.5-38.0 s",
+            "frase": "Até que um dia o Tio Juarez virou vegetariano.",
+            "acao_e_cenario": "Tio Juarez virou vegetariano",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 8,
+            "tempo_aprox": "38.0-41.1 s",
+            "frase": "Sem carne, sem ponto, sem noite.",
+            "acao_e_cenario": "sem carne, sem ponto, sem noite",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 9,
+            "tempo_aprox": "41.1-43.7 s",
+            "frase": "Corri pra ver a grelha.",
+            "acao_e_cenario": "corri pra ver a grelha",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 10,
+            "tempo_aprox": "43.7-45.9 s",
+            "frase": "Ele tava assando abobrinha.",
+            "acao_e_cenario": "ele tava assando abobrinha",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 11,
+            "tempo_aprox": "45.9-51.8 s",
+            "frase": "E abobrinha nunca fica no ponto. Faz três semanas que é domingo.",
+            "acao_e_cenario": "abobrinha nunca fica no ponto, três semanas de domingo",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 12,
+            "tempo_aprox": "51.8-56.8 s",
+            "frase": "E na sua família, quem segurava o sol? Comenta aí.",
+            "acao_e_cenario": "CTA",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          }
+        ],
+        "personagens": [
+          "caio",
+          "juarez",
+          "moco",
+          "morador",
+          "prima",
+          "primo",
+          "tia"
+        ],
+        "fichas": "Fichas dos personagens em scripts/motor_ep.py (FICHAS): cor de camisa, calça, cabelo, pele e acessórios; Caio e avó iguais ao teste do EP1",
+        "estilo": "blocado original, sem marca do Roblox; luz de sol com sombra (Blender)",
+        "posicao_do_texto": "legenda karaokê entre 1300 e 1560 px de altura, longe do topo e da base ocupados pelas redes",
+        "decupagem_executavel": "episodios/EP08/cenas/cena_EP08.py",
+        "metodo_imagem_EP1": "presumido: o método do EP1 continua PENDENTE na Bíblia (sem o projeto.zip); usado o Blender do teste aprovado como padrão (D10)"
+      },
+      "audio": {
+        "voz": {
+          "servico": "ElevenLabs (pedido da Lulu pelo nome, D3)",
+          "voz": "Fabio Oliveira - Deep Portuguese",
+          "voice_id": "Dps47AVoFamqqkDShRDS",
+          "modelo": "eleven_v3",
+          "prompt": "episodios/EP08/audio/prompt_v3.txt",
+          "status": "NÃO GERADA: o download dos MP3 do ElevenLabs segue bloqueado na rede da nuvem (C8); nenhum crédito gasto",
+          "licenca": "observado: plano free da conta não tem licença comercial (Bíblia 3.4)"
+        },
+        "trilha": {
+          "arquivo": "episodios/EP08/audio/trilha.wav",
+          "origem": "gerada por código nesta orquestra (scripts/som_sintetico.py, semente 8, 122 bpm), sem amostra de terceiros",
+          "licenca": "própria, sem direitos de terceiros"
+        },
+        "efeitos": {
+          "pasta": "episodios/EP08/audio/efeitos",
+          "origem": "gerados por código (scripts/som_sintetico.py)",
+          "licenca": "própria"
+        },
+        "mix_alvo": "-14 LUFS, pico até -1,5 dBTP, trilha abaixa quando a voz fala (ducking)",
+        "marcas_de_tempo": "provisórias, estimadas pelo ritmo do EP1; as definitivas saem da voz real",
+        "nota": "trilha sintética ainda não ouvida por uma pessoa (presumido)",
+        "voz_gerada": "ElevenLabs, Fabio Oliveira, eleven_v3, 1 take em 14/12",
+        "generation_id": "xZ5TouYqgwRYSXkpE2tw",
+        "duracao_voz_s": 55.6,
+        "creditos_gastos": 709,
+        "tempos_por_palavra": "audio/voz_elevenlabs.json",
+        "montagem_no_tempo_da_voz": "cenas/EP08_montagem_tempo_da_voz.mp4",
+        "mp3": "audio/voz.mp3 baixado em 15/12 (take original, sem gerar de novo)"
+      },
+      "cenas": {
+        "arquivos": [
+          "episodios/EP08/cenas/c01.mp4",
+          "episodios/EP08/cenas/c02.mp4",
+          "episodios/EP08/cenas/c03.mp4",
+          "episodios/EP08/cenas/c04.mp4",
+          "episodios/EP08/cenas/c05.mp4",
+          "episodios/EP08/cenas/c06.mp4",
+          "episodios/EP08/cenas/c07.mp4",
+          "episodios/EP08/cenas/c08.mp4",
+          "episodios/EP08/cenas/c09.mp4",
+          "episodios/EP08/cenas/c10.mp4",
+          "episodios/EP08/cenas/c11.mp4",
+          "episodios/EP08/cenas/c12.mp4"
+        ],
+        "tempos": [
+          {
+            "cena": 1,
+            "dur_s": 8.09
+          },
+          {
+            "cena": 2,
+            "dur_s": 7.62
+          },
+          {
+            "cena": 3,
+            "dur_s": 3.02
+          },
+          {
+            "cena": 4,
+            "dur_s": 3.48
+          },
+          {
+            "cena": 5,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 6,
+            "dur_s": 3.94
+          },
+          {
+            "cena": 7,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 8,
+            "dur_s": 3.02
+          },
+          {
+            "cena": 9,
+            "dur_s": 2.55
+          },
+          {
+            "cena": 10,
+            "dur_s": 2.09
+          },
+          {
+            "cena": 11,
+            "dur_s": 5.78
+          },
+          {
+            "cena": 12,
+            "dur_s": 5.32
+          }
+        ],
+        "total_estimado_s": 53.7,
+        "metodo": "Blender (scripts/motor_ep.py), 1080x1920 30 fps, render a 15 quadros/s ampliado; sem voz, no tempo estimado pelo ritmo do EP1",
+        "previa": "episodios/EP08/cenas/EP08_previa_sem_voz.mp4",
+        "pendente": "retemporizar cada cena pela voz real quando o MP3 chegar (Edição)",
+        "qa": "quadros-chave conferidos a olho por cena; cenas com corte ou luz ruim refeitas (relatorios/cenas-a-refazer.txt)"
+      },
+      "edicao": {
+        "montagem": "scripts/montar_com_voz.py",
+        "loudness": "-14 LUFS, pico abaixo de -1 dBTP",
+        "legenda": "karaokê nos tempos reais da voz"
+      },
+      "resultado": {
+        "youtube": {
+          "arquivo": "episodios/EP08/final/EP08_youtube.mp4",
+          "sha256": "2d453af1d03be4707decd8c1f929fb800741fb52f66f1832b1f43cb555ca864a"
+        },
+        "instagram": {
+          "arquivo": "episodios/EP08/final/EP08_instagram.mp4",
+          "sha256": "7f2e8ce595974e4460262c1c1b46bcbcf67db794d53db6c4306e8b83ee42e802"
+        },
+        "tiktok": {
+          "arquivo": "episodios/EP08/final/EP08_tiktok.mp4",
+          "sha256": "d6aeb1033e4e47f2a01acb3d68b8970b11841bc3b1f011c1723a16ecd41203c9"
+        }
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-13T20:07:08-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-13T20:07:09-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-13T20:35:45-03:00",
+          "agente": "visual",
+          "de": "Enredo pronto",
+          "para": "Visual pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-15T19:34:48-03:00",
+          "agente": "orquestrador",
+          "de": "Visual pronto",
+          "para": "Visual pronto",
+          "motivo": "destravado: MP3 da voz baixado depois que o Lulu liberou o acesso (era: voz gerada no ElevenLabs e cenas no tempo da fala; falta só o arquivo MP3 aqui (download bloqueado na nuvem, ou o Lulu manda os 8 MP3 no chat))"
+        },
+        {
+          "quando": "2026-12-15T19:34:48-03:00",
+          "agente": "audio",
+          "de": "Visual pronto",
+          "para": "Áudio pronto",
+          "motivo": "voz ElevenLabs na pasta"
+        },
+        {
+          "quando": "2026-12-15T19:34:48-03:00",
+          "agente": "cenas",
+          "de": "Áudio pronto",
+          "para": "Cenas prontas",
+          "motivo": "cenas no tempo real da fala"
+        },
+        {
+          "quando": "2026-12-15T19:34:50-03:00",
+          "agente": "edicao",
+          "de": "Cenas prontas",
+          "para": "Edição pronta",
+          "motivo": "3 versões exportadas com voz"
+        },
+        {
+          "quando": "2026-12-15T19:34:58-03:00",
+          "agente": "orquestrador",
+          "de": "Edição pronta",
+          "para": "Para revisão",
+          "motivo": "3 versões com voz prontas para o Lulu revisar"
+        }
+      ]
+    },
+    {
+      "id": "EP09",
+      "numero": 9,
+      "titulo": "Presente barato grita o nome",
+      "regra": "Nessa cidade, presente de amigo secreto mais barato que o combinado grita o nome de quem comprou.",
+      "status": "Para revisão",
+      "criado_em": "2026-12-13T20:07:09-03:00",
+      "atualizado_em": "2026-12-15T19:34:59-03:00",
+      "bloqueio": null,
+      "enredo": {
+        "regra": "Nessa cidade, presente de amigo secreto mais barato que o combinado grita o nome de quem comprou.",
+        "disparador": "Primo Wesley",
+        "narrador": "Caio (1ª pessoa)",
+        "gancho": "Nessa cidade, presente de amigo secreto mais barato que o combinado grita o nome de quem comprou.",
+        "apresentacao": [
+          "Eu sou o Caio, e o meu primo Wesley compra presente na banca da rodoviária.",
+          "Todo Natal, a sala da minha tia parece estádio."
+        ],
+        "desenvolvimento": [
+          "As lojas de um e noventa e nove fecham em dezembro.",
+          "A firma colocou um juiz na confraternização.",
+          "O fórum abre plantão no dia vinte e quatro."
+        ],
+        "virada": [
+          "Até que esse ano o Wesley me tirou.",
+          "Abri o presente. Silêncio total."
+        ],
+        "climax": [
+          "Era caro de verdade. Ele comprou com o Pix que me devia."
+        ],
+        "desfecho": [
+          "Pra ele saiu de graça. Aí o presente gritou o meu nome, pra família inteira."
+        ],
+        "cta": "E no seu amigo secreto, qual presente ia gritar mais alto? Comenta aí.",
+        "texto_na_tela": [
+          "Nessa cidade, presente de amigo secreto mais barato que o combinado grita o nome de quem comprou.",
+          "Eu sou o Caio, e o meu primo Wesley compra presente na banca da rodoviária.",
+          "Todo Natal, a sala da minha tia parece estádio.",
+          "As lojas de um e noventa e nove fecham em dezembro.",
+          "A firma colocou um juiz na confraternização.",
+          "O fórum abre plantão no dia vinte e quatro.",
+          "Até que esse ano o Wesley me tirou.",
+          "Abri o presente. Silêncio total.",
+          "Era caro de verdade. Ele comprou com o Pix que me devia.",
+          "Pra ele saiu de graça. Aí o presente gritou o meu nome, pra família inteira.",
+          "E no seu amigo secreto, qual presente ia gritar mais alto? Comenta aí."
+        ],
+        "tags_emocao_v3": [
+          "mysterious",
+          "sighs",
+          "dramatic",
+          "sarcastic",
+          "flatly",
+          "whispers",
+          "suspenseful",
+          "nervous",
+          "surprised",
+          "laughs",
+          "friendly"
+        ],
+        "palavras": 121,
+        "duracao_alvo_s": 41.9,
+        "duracao_estimada_voz_fabio_s": 55.8,
+        "nota_duracao": "contas em código: 2,89 palavras/s (legenda do EP1) e 50,24 s/109 palavras (take ElevenLabs do EP1); abaixo de 59 s em ambos",
+        "ideia_banco": "pesquisa-2026-12-13",
+        "arquivos": {
+          "roteiro": "episodios/EP09/roteiro.json",
+          "prompt_v3": "episodios/EP09/audio/prompt_v3.txt"
+        },
+        "revisao_antecipada": "2026-12-13: correções da Qualidade e do YouTuber aplicadas (relatorios/revisao-antecipada-qualidade-2026-12-13.md e passe-antecipado-youtuber-2026-12-13.md)"
+      },
+      "visual": {
+        "formato": "vertical 1080x1920, 30 fps",
+        "cenas": [
+          {
+            "cena": 1,
+            "tempo_aprox": "0.0-8.2 s",
+            "frase": "Nessa cidade, presente de amigo secreto mais barato que o combinado grita o nome de quem comprou.",
+            "acao_e_cenario": "gancho: presente barato grita o nome de quem comprou",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 2,
+            "tempo_aprox": "8.2-15.4 s",
+            "frase": "Eu sou o Caio, e o meu primo Wesley compra presente na banca da rodoviária.",
+            "acao_e_cenario": "apresentação: Wesley compra presente na banca da rodoviária",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 3,
+            "tempo_aprox": "15.4-19.9 s",
+            "frase": "Todo Natal, a sala da minha tia parece estádio.",
+            "acao_e_cenario": "a sala da tia parece estádio",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 4,
+            "tempo_aprox": "19.9-25.4 s",
+            "frase": "As lojas de um e noventa e nove fecham em dezembro.",
+            "acao_e_cenario": "lojas de 1,99 fecham em dezembro",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 5,
+            "tempo_aprox": "25.4-28.9 s",
+            "frase": "A firma colocou um juiz na confraternização.",
+            "acao_e_cenario": "a firma colocou um juiz na confraternização",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 6,
+            "tempo_aprox": "28.9-33.4 s",
+            "frase": "O fórum abre plantão no dia vinte e quatro.",
+            "acao_e_cenario": "o fórum abre plantão no dia 24",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 7,
+            "tempo_aprox": "33.4-37.5 s",
+            "frase": "Até que esse ano o Wesley me tirou.",
+            "acao_e_cenario": "esse ano o Wesley me tirou",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 8,
+            "tempo_aprox": "37.5-40.1 s",
+            "frase": "Abri o presente. Silêncio total.",
+            "acao_e_cenario": "abri o presente, silêncio total",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 9,
+            "tempo_aprox": "40.1-46.0 s",
+            "frase": "Era caro de verdade. Ele comprou com o Pix que me devia.",
+            "acao_e_cenario": "era caro de verdade, comprou com o Pix que me devia",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 10,
+            "tempo_aprox": "46.0-51.0 s",
+            "frase": "Aí o presente gritou o meu nome. Pra família inteira.",
+            "acao_e_cenario": "o presente gritou o meu nome",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          },
+          {
+            "cena": 11,
+            "tempo_aprox": "51.0-57.3 s",
+            "frase": "E no seu amigo secreto, qual presente ia gritar mais alto? Comenta aí.",
+            "acao_e_cenario": "CTA",
+            "enquadramento": "vertical 1080x1920, câmera em movimento lento definido em código"
+          }
+        ],
+        "personagens": [
+          "avo",
+          "caio",
+          "juiz",
+          "morador",
+          "primo",
+          "tia",
+          "wesley"
+        ],
+        "fichas": "Fichas dos personagens em scripts/motor_ep.py (FICHAS): cor de camisa, calça, cabelo, pele e acessórios; Caio e avó iguais ao teste do EP1",
+        "estilo": "blocado original, sem marca do Roblox; luz de sol com sombra (Blender)",
+        "posicao_do_texto": "legenda karaokê entre 1300 e 1560 px de altura, longe do topo e da base ocupados pelas redes",
+        "decupagem_executavel": "episodios/EP09/cenas/cena_EP09.py",
+        "metodo_imagem_EP1": "presumido: o método do EP1 continua PENDENTE na Bíblia (sem o projeto.zip); usado o Blender do teste aprovado como padrão (D10)"
+      },
+      "audio": {
+        "voz": {
+          "servico": "ElevenLabs (pedido da Lulu pelo nome, D3)",
+          "voz": "Fabio Oliveira - Deep Portuguese",
+          "voice_id": "Dps47AVoFamqqkDShRDS",
+          "modelo": "eleven_v3",
+          "prompt": "episodios/EP09/audio/prompt_v3.txt",
+          "status": "NÃO GERADA: o download dos MP3 do ElevenLabs segue bloqueado na rede da nuvem (C8); nenhum crédito gasto",
+          "licenca": "observado: plano free da conta não tem licença comercial (Bíblia 3.4)"
+        },
+        "trilha": {
+          "arquivo": "episodios/EP09/audio/trilha.wav",
+          "origem": "gerada por código nesta orquestra (scripts/som_sintetico.py, semente 9, 99 bpm), sem amostra de terceiros",
+          "licenca": "própria, sem direitos de terceiros"
+        },
+        "efeitos": {
+          "pasta": "episodios/EP09/audio/efeitos",
+          "origem": "gerados por código (scripts/som_sintetico.py)",
+          "licenca": "própria"
+        },
+        "mix_alvo": "-14 LUFS, pico até -1,5 dBTP, trilha abaixa quando a voz fala (ducking)",
+        "marcas_de_tempo": "provisórias, estimadas pelo ritmo do EP1; as definitivas saem da voz real",
+        "nota": "trilha sintética ainda não ouvida por uma pessoa (presumido)",
+        "voz_gerada": "ElevenLabs, Fabio Oliveira, eleven_v3, 1 take em 14/12",
+        "generation_id": "Ei4B00qEN2eD6cklxsTb",
+        "duracao_voz_s": 54,
+        "creditos_gastos": 756,
+        "tempos_por_palavra": "audio/voz_elevenlabs.json",
+        "montagem_no_tempo_da_voz": "cenas/EP09_montagem_tempo_da_voz.mp4",
+        "mp3": "audio/voz.mp3 baixado em 15/12 (take original, sem gerar de novo)"
+      },
+      "cenas": {
+        "arquivos": [
+          "episodios/EP09/cenas/c01.mp4",
+          "episodios/EP09/cenas/c02.mp4",
+          "episodios/EP09/cenas/c03.mp4",
+          "episodios/EP09/cenas/c04.mp4",
+          "episodios/EP09/cenas/c05.mp4",
+          "episodios/EP09/cenas/c06.mp4",
+          "episodios/EP09/cenas/c07.mp4",
+          "episodios/EP09/cenas/c08.mp4",
+          "episodios/EP09/cenas/c09.mp4",
+          "episodios/EP09/cenas/c10.mp4",
+          "episodios/EP09/cenas/c11.mp4"
+        ],
+        "tempos": [
+          {
+            "cena": 1,
+            "dur_s": 8.09
+          },
+          {
+            "cena": 2,
+            "dur_s": 7.16
+          },
+          {
+            "cena": 3,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 4,
+            "dur_s": 5.32
+          },
+          {
+            "cena": 5,
+            "dur_s": 3.48
+          },
+          {
+            "cena": 6,
+            "dur_s": 4.4
+          },
+          {
+            "cena": 7,
+            "dur_s": 3.94
+          },
+          {
+            "cena": 8,
+            "dur_s": 2.55
+          },
+          {
+            "cena": 9,
+            "dur_s": 5.78
+          },
+          {
+            "cena": 10,
+            "dur_s": 7.16
+          },
+          {
+            "cena": 11,
+            "dur_s": 6.24
+          }
+        ],
+        "total_estimado_s": 58.5,
+        "metodo": "Blender (scripts/motor_ep.py), 1080x1920 30 fps, render a 15 quadros/s ampliado; sem voz, no tempo estimado pelo ritmo do EP1",
+        "previa": "episodios/EP09/cenas/EP09_previa_sem_voz.mp4",
+        "pendente": "retemporizar cada cena pela voz real quando o MP3 chegar (Edição)",
+        "qa": "quadros-chave conferidos a olho por cena; cenas com corte ou luz ruim refeitas (relatorios/cenas-a-refazer.txt)"
+      },
+      "edicao": {
+        "montagem": "scripts/montar_com_voz.py",
+        "loudness": "-14 LUFS, pico abaixo de -1 dBTP",
+        "legenda": "karaokê nos tempos reais da voz"
+      },
+      "resultado": {
+        "youtube": {
+          "arquivo": "episodios/EP09/final/EP09_youtube.mp4",
+          "sha256": "7ec283c9d01c5c8308c4d90872692b3057bee98e050245432f2e3ec0effefab2"
+        },
+        "instagram": {
+          "arquivo": "episodios/EP09/final/EP09_instagram.mp4",
+          "sha256": "0d3d78b3fa58e6e2de8db312716ed4b32a654b4ef42ce9dfb07941c53566f727"
+        },
+        "tiktok": {
+          "arquivo": "episodios/EP09/final/EP09_tiktok.mp4",
+          "sha256": "b248855e9ed81aa26cfea1b673bb4cce3dd99f3860b34d61c64de8176d4763a6"
+        }
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-13T20:07:09-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-13T20:07:09-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-13T20:35:45-03:00",
+          "agente": "visual",
+          "de": "Enredo pronto",
+          "para": "Visual pronto",
+          "motivo": ""
+        },
+        {
+          "quando": "2026-12-15T19:34:50-03:00",
+          "agente": "orquestrador",
+          "de": "Visual pronto",
+          "para": "Visual pronto",
+          "motivo": "destravado: MP3 da voz baixado depois que o Lulu liberou o acesso (era: voz gerada no ElevenLabs e cenas no tempo da fala; falta só o arquivo MP3 aqui (download bloqueado na nuvem, ou o Lulu manda os 8 MP3 no chat))"
+        },
+        {
+          "quando": "2026-12-15T19:34:51-03:00",
+          "agente": "audio",
+          "de": "Visual pronto",
+          "para": "Áudio pronto",
+          "motivo": "voz ElevenLabs na pasta"
+        },
+        {
+          "quando": "2026-12-15T19:34:51-03:00",
+          "agente": "cenas",
+          "de": "Áudio pronto",
+          "para": "Cenas prontas",
+          "motivo": "cenas no tempo real da fala"
+        },
+        {
+          "quando": "2026-12-15T19:34:53-03:00",
+          "agente": "edicao",
+          "de": "Cenas prontas",
+          "para": "Edição pronta",
+          "motivo": "3 versões exportadas com voz"
+        },
+        {
+          "quando": "2026-12-15T19:34:59-03:00",
+          "agente": "orquestrador",
+          "de": "Edição pronta",
+          "para": "Para revisão",
+          "motivo": "3 versões com voz prontas para o Lulu revisar"
+        }
+      ]
+    }
+  ],
+  "banco_de_ideias": [
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, quem fala \"que calor, hein?\" faz a temperatura subir um grau.",
+      "nota": 9.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, quem diz \"depois te faço o Pix\" fica com uma nuvenzinha em cima da cabeça até pagar.",
+      "nota": 9.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, toda promessa de Ano Novo ganha corpo e mora na sua casa até você cumprir.",
+      "nota": 9.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, o entregador só toca a campainha quando você entra no banho.",
+      "nota": 8.5,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, presente de amigo secreto abaixo do valor combinado grita o nome de quem comprou.",
+      "nota": 8.5,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, quem arrasta móvel de madrugada fica grudado no teto do vizinho de baixo.",
+      "nota": 8.5,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, mensagem do chefe depois das 18h vira um pombo batendo na janela.",
+      "nota": 8.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, o ônibus só aparece quando você desiste e pede um carro de aplicativo.",
+      "nota": 8.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, quem diz \"esse ano não vou pular Carnaval\" acorda fantasiado no bloco.",
+      "nota": 8.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, cada vez que a mãe lê a lista de material escolar aparece um item novo.",
+      "nota": 7.5,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, a fila que você escolhe fica mais lenta, por sorteio da prefeitura.",
+      "nota": 7.5,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "youtuber-metricas",
+      "regra": "Nessa cidade, aura virou dinheiro: quem passa vergonha perde saldo.",
+      "nota": 7.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, quando a mãe fala \"na volta a gente conversa\", o caminho de volta fica mais comprido.",
+      "nota": 9.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, cada \"nossa, que calor\" sobe um grau no termômetro.",
+      "nota": 9.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, o grito de gol do vizinho chega 5 segundos antes do gol.",
+      "nota": 8.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, quem fala \"tô chegando\" empurra a rua um quarteirão pra frente.",
+      "nota": 8.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:22-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, o ônibus só aparece quando você desiste e começa a andar.",
+      "nota": 8.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:23-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, boleto vencido cria perninhas e segue o dono.",
+      "nota": 8.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:23-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, todo pote de sorvete tem feijão, por lei.",
+      "nota": 7.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:23-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, o sol só se põe quando o tio do churrasco diz que a carne tá no ponto.",
+      "nota": 8.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:23-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, quem pergunta \"professor, isso cai na prova?\" faz a prova ganhar uma página.",
+      "nota": 7.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:23-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, quem fura fila encolhe um centímetro por pessoa que passou na frente.",
+      "nota": 8.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:23-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, cada \"vou ali e já volto\" de vendedor vira uma hora no relógio da cidade.",
+      "nota": 6.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    },
+    {
+      "quando": "2026-12-13T20:05:25-03:00",
+      "agente": "qualidade-comparacao",
+      "regra": "Nessa cidade, quem pede o Wi-Fi na casa dos outros tem que contar um segredo.",
+      "nota": 7.0,
+      "origem": "pesquisa-2026-12-13",
+      "usada_em": null
+    }
+  ]
+}

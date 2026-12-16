@@ -1,0 +1,9 @@
+{
+ "cena": 2,
+ "frase": "Eu sou o Caio, e a minha mãe falou isso no mercado.",
+ "dur_s": 5.78,
+ "quadros": 87,
+ "fps_render": 15,
+ "seg_por_quadro": 2.86,
+ "arquivo": "episodios/EP06/cenas/c02.mp4"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "EP04",
+ "titulo": "Fura-fila encolhe",
+ "regra": "Nessa cidade, quem fura fila encolhe um centímetro por pessoa que ficou pra trás.",
+ "disparador": "Seu Valdir",
+ "frases": [
+  [
+   "gancho",
+   "mysterious",
+   "Nessa cidade, quem fura fila encolhe um centímetro por pessoa que ficou pra trás."
+  ],
+  [
+   "apresentacao",
+   "sighs",
+   "Eu sou o Caio, e o Seu Valdir fura fila desde sempre."
+  ],
+  [
+   "apresentacao",
+   "sarcastic",
+   "Ele já foi o mais alto do bairro. Hoje toma café num dedal."
+  ],
+  [
+   "escalada",
+   "whispers",
+   "Na fila do banco, todo mundo anda olhando pro chão."
+  ],
+  [
+   "escalada",
+   "flatly",
+   "No Natal, furou a fila do pavê e caiu na travessa."
+  ],
+  [
+   "escalada",
+   "sarcastic",
+   "O posto de saúde comprou lupa só pra atender ele."
+  ],
+  [
+   "virada",
+   "suspenseful",
+   "Até que um dia ele ficou do tamanho de uma formiga."
+  ],
+  [
+   "climax",
+   "surprised",
+   "Ele entrou no formigueiro e furou a fila da rainha."
+  ],
+  [
+   "desfecho",
+   "laughs",
+   "Agora ele é rei, e toda formiga do bairro fura a fila do açúcar lá de casa."
+  ],
+  [
+   "cta",
+   "friendly",
+   "Na sua cidade, qual fila é a mais furada? Comenta aí."
+  ]
+ ],
+ "palavras": 119
+}

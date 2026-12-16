@@ -1,0 +1,9 @@
+{
+ "cena": 4,
+ "frase": "O táxi até a esquina sai em doze parcelas.",
+ "dur_s": 4.4,
+ "quadros": 66,
+ "fps_render": 15,
+ "seg_por_quadro": 3.01,
+ "arquivo": "episodios/EP02/cenas/c04.mp4"
+}

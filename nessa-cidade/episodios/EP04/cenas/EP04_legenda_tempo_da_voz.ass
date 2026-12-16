@@ -1,0 +1,132 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H00140F0F,&H64000000,0,0,0,0,100,100,0,0,1,8,2,2,90,90,470,1
+Style: W,Inter ExtraBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.23,0:00:00.65,K,,0,0,0,,{\c&H28DEFF&}Nessa{\c&HFFFFFF&} cidade,
+Dialogue: 1,0:00:00.65,0:00:01.63,K,,0,0,0,,Nessa {\c&H28DEFF&}cidade,{\c&HFFFFFF&}
+Dialogue: 1,0:00:01.63,0:00:01.88,K,,0,0,0,,{\c&H28DEFF&}quem{\c&HFFFFFF&} fura fila encolhe um
+Dialogue: 1,0:00:01.88,0:00:02.27,K,,0,0,0,,quem {\c&H28DEFF&}fura{\c&HFFFFFF&} fila encolhe um
+Dialogue: 1,0:00:02.27,0:00:02.93,K,,0,0,0,,quem fura {\c&H28DEFF&}fila{\c&HFFFFFF&} encolhe um
+Dialogue: 1,0:00:02.93,0:00:03.71,K,,0,0,0,,quem fura fila {\c&H28DEFF&}encolhe{\c&HFFFFFF&} um
+Dialogue: 1,0:00:03.71,0:00:03.84,K,,0,0,0,,quem fura fila encolhe {\c&H28DEFF&}um{\c&HFFFFFF&}
+Dialogue: 1,0:00:03.84,0:00:04.68,K,,0,0,0,,{\c&H28DEFF&}centímetro{\c&HFFFFFF&} por pessoa que ficou
+Dialogue: 1,0:00:04.68,0:00:04.87,K,,0,0,0,,centímetro {\c&H28DEFF&}por{\c&HFFFFFF&} pessoa que ficou
+Dialogue: 1,0:00:04.87,0:00:05.34,K,,0,0,0,,centímetro por {\c&H28DEFF&}pessoa{\c&HFFFFFF&} que ficou
+Dialogue: 1,0:00:05.34,0:00:05.56,K,,0,0,0,,centímetro por pessoa {\c&H28DEFF&}que{\c&HFFFFFF&} ficou
+Dialogue: 1,0:00:05.56,0:00:05.80,K,,0,0,0,,centímetro por pessoa que {\c&H28DEFF&}ficou{\c&HFFFFFF&}
+Dialogue: 1,0:00:05.80,0:00:06.00,K,,0,0,0,,{\c&H28DEFF&}pra{\c&HFFFFFF&} trás.
+Dialogue: 1,0:00:06.00,0:00:07.16,K,,0,0,0,,pra {\c&H28DEFF&}trás.{\c&HFFFFFF&}
+Dialogue: 1,0:00:08.16,0:00:08.30,K,,0,0,0,,{\c&H28DEFF&}Eu{\c&HFFFFFF&} sou o Caio,
+Dialogue: 1,0:00:08.30,0:00:08.52,K,,0,0,0,,Eu {\c&H28DEFF&}sou{\c&HFFFFFF&} o Caio,
+Dialogue: 1,0:00:08.52,0:00:08.67,K,,0,0,0,,Eu sou {\c&H28DEFF&}o{\c&HFFFFFF&} Caio,
+Dialogue: 1,0:00:08.67,0:00:09.40,K,,0,0,0,,Eu sou o {\c&H28DEFF&}Caio,{\c&HFFFFFF&}
+Dialogue: 1,0:00:09.40,0:00:09.72,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} o Seu Valdir fura
+Dialogue: 1,0:00:09.72,0:00:09.84,K,,0,0,0,,e {\c&H28DEFF&}o{\c&HFFFFFF&} Seu Valdir fura
+Dialogue: 1,0:00:09.84,0:00:10.20,K,,0,0,0,,e o {\c&H28DEFF&}Seu{\c&HFFFFFF&} Valdir fura
+Dialogue: 1,0:00:10.20,0:00:10.64,K,,0,0,0,,e o Seu {\c&H28DEFF&}Valdir{\c&HFFFFFF&} fura
+Dialogue: 1,0:00:10.64,0:00:10.96,K,,0,0,0,,e o Seu Valdir {\c&H28DEFF&}fura{\c&HFFFFFF&}
+Dialogue: 1,0:00:10.96,0:00:11.37,K,,0,0,0,,{\c&H28DEFF&}fila{\c&HFFFFFF&} desde sempre.
+Dialogue: 1,0:00:11.37,0:00:11.92,K,,0,0,0,,fila {\c&H28DEFF&}desde{\c&HFFFFFF&} sempre.
+Dialogue: 1,0:00:11.92,0:00:13.06,K,,0,0,0,,fila desde {\c&H28DEFF&}sempre.{\c&HFFFFFF&}
+Dialogue: 1,0:00:13.41,0:00:13.47,K,,0,0,0,,{\c&H28DEFF&}Ele{\c&HFFFFFF&} já foi o mais
+Dialogue: 1,0:00:13.47,0:00:13.58,K,,0,0,0,,Ele {\c&H28DEFF&}já{\c&HFFFFFF&} foi o mais
+Dialogue: 1,0:00:13.58,0:00:13.80,K,,0,0,0,,Ele já {\c&H28DEFF&}foi{\c&HFFFFFF&} o mais
+Dialogue: 1,0:00:13.80,0:00:13.90,K,,0,0,0,,Ele já foi {\c&H28DEFF&}o{\c&HFFFFFF&} mais
+Dialogue: 1,0:00:13.90,0:00:14.22,K,,0,0,0,,Ele já foi o {\c&H28DEFF&}mais{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.22,0:00:14.51,K,,0,0,0,,{\c&H28DEFF&}alto{\c&HFFFFFF&} do bairro.
+Dialogue: 1,0:00:14.51,0:00:14.64,K,,0,0,0,,alto {\c&H28DEFF&}do{\c&HFFFFFF&} bairro.
+Dialogue: 1,0:00:14.64,0:00:15.28,K,,0,0,0,,alto do {\c&H28DEFF&}bairro.{\c&HFFFFFF&}
+Dialogue: 1,0:00:15.28,0:00:16.05,K,,0,0,0,,{\c&H28DEFF&}Hoje{\c&HFFFFFF&} toma café num dedal.
+Dialogue: 1,0:00:16.05,0:00:16.40,K,,0,0,0,,Hoje {\c&H28DEFF&}toma{\c&HFFFFFF&} café num dedal.
+Dialogue: 1,0:00:16.40,0:00:16.76,K,,0,0,0,,Hoje toma {\c&H28DEFF&}café{\c&HFFFFFF&} num dedal.
+Dialogue: 1,0:00:16.76,0:00:16.98,K,,0,0,0,,Hoje toma café {\c&H28DEFF&}num{\c&HFFFFFF&} dedal.
+Dialogue: 1,0:00:16.98,0:00:18.42,K,,0,0,0,,Hoje toma café num {\c&H28DEFF&}dedal.{\c&HFFFFFF&}
+Dialogue: 1,0:00:18.75,0:00:18.87,K,,0,0,0,,{\c&H28DEFF&}Na{\c&HFFFFFF&} fila do banco,
+Dialogue: 1,0:00:18.87,0:00:19.16,K,,0,0,0,,Na {\c&H28DEFF&}fila{\c&HFFFFFF&} do banco,
+Dialogue: 1,0:00:19.16,0:00:19.30,K,,0,0,0,,Na fila {\c&H28DEFF&}do{\c&HFFFFFF&} banco,
+Dialogue: 1,0:00:19.30,0:00:20.14,K,,0,0,0,,Na fila do {\c&H28DEFF&}banco,{\c&HFFFFFF&}
+Dialogue: 1,0:00:20.14,0:00:20.38,K,,0,0,0,,{\c&H28DEFF&}todo{\c&HFFFFFF&} mundo anda olhando pro
+Dialogue: 1,0:00:20.38,0:00:20.70,K,,0,0,0,,todo {\c&H28DEFF&}mundo{\c&HFFFFFF&} anda olhando pro
+Dialogue: 1,0:00:20.70,0:00:20.91,K,,0,0,0,,todo mundo {\c&H28DEFF&}anda{\c&HFFFFFF&} olhando pro
+Dialogue: 1,0:00:20.91,0:00:21.33,K,,0,0,0,,todo mundo anda {\c&H28DEFF&}olhando{\c&HFFFFFF&} pro
+Dialogue: 1,0:00:21.33,0:00:21.50,K,,0,0,0,,todo mundo anda olhando {\c&H28DEFF&}pro{\c&HFFFFFF&}
+Dialogue: 1,0:00:21.50,0:00:22.25,K,,0,0,0,,{\c&H28DEFF&}chão.{\c&HFFFFFF&}
+Dialogue: 1,0:00:22.71,0:00:22.81,K,,0,0,0,,{\c&H28DEFF&}No{\c&HFFFFFF&} Natal,
+Dialogue: 1,0:00:22.81,0:00:23.33,K,,0,0,0,,No {\c&H28DEFF&}Natal,{\c&HFFFFFF&}
+Dialogue: 1,0:00:23.33,0:00:23.57,K,,0,0,0,,{\c&H28DEFF&}furou{\c&HFFFFFF&} a fila do pavê
+Dialogue: 1,0:00:23.57,0:00:23.67,K,,0,0,0,,furou {\c&H28DEFF&}a{\c&HFFFFFF&} fila do pavê
+Dialogue: 1,0:00:23.67,0:00:23.95,K,,0,0,0,,furou a {\c&H28DEFF&}fila{\c&HFFFFFF&} do pavê
+Dialogue: 1,0:00:23.95,0:00:24.11,K,,0,0,0,,furou a fila {\c&H28DEFF&}do{\c&HFFFFFF&} pavê
+Dialogue: 1,0:00:24.11,0:00:24.65,K,,0,0,0,,furou a fila do {\c&H28DEFF&}pavê{\c&HFFFFFF&}
+Dialogue: 1,0:00:24.65,0:00:24.85,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} caiu na travessa.
+Dialogue: 1,0:00:24.85,0:00:25.23,K,,0,0,0,,e {\c&H28DEFF&}caiu{\c&HFFFFFF&} na travessa.
+Dialogue: 1,0:00:25.23,0:00:25.35,K,,0,0,0,,e caiu {\c&H28DEFF&}na{\c&HFFFFFF&} travessa.
+Dialogue: 1,0:00:25.35,0:00:26.53,K,,0,0,0,,e caiu na {\c&H28DEFF&}travessa.{\c&HFFFFFF&}
+Dialogue: 1,0:00:27.12,0:00:27.20,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} posto de saúde comprou
+Dialogue: 1,0:00:27.20,0:00:27.56,K,,0,0,0,,O {\c&H28DEFF&}posto{\c&HFFFFFF&} de saúde comprou
+Dialogue: 1,0:00:27.56,0:00:27.70,K,,0,0,0,,O posto {\c&H28DEFF&}de{\c&HFFFFFF&} saúde comprou
+Dialogue: 1,0:00:27.70,0:00:28.22,K,,0,0,0,,O posto de {\c&H28DEFF&}saúde{\c&HFFFFFF&} comprou
+Dialogue: 1,0:00:28.22,0:00:28.61,K,,0,0,0,,O posto de saúde {\c&H28DEFF&}comprou{\c&HFFFFFF&}
+Dialogue: 1,0:00:28.61,0:00:29.13,K,,0,0,0,,{\c&H28DEFF&}lupa{\c&HFFFFFF&} só pra atender ele.
+Dialogue: 1,0:00:29.13,0:00:29.33,K,,0,0,0,,lupa {\c&H28DEFF&}só{\c&HFFFFFF&} pra atender ele.
+Dialogue: 1,0:00:29.33,0:00:29.53,K,,0,0,0,,lupa só {\c&H28DEFF&}pra{\c&HFFFFFF&} atender ele.
+Dialogue: 1,0:00:29.53,0:00:30.09,K,,0,0,0,,lupa só pra {\c&H28DEFF&}atender{\c&HFFFFFF&} ele.
+Dialogue: 1,0:00:30.09,0:00:30.97,K,,0,0,0,,lupa só pra atender {\c&H28DEFF&}ele.{\c&HFFFFFF&}
+Dialogue: 1,0:00:31.67,0:00:31.79,K,,0,0,0,,{\c&H28DEFF&}Até{\c&HFFFFFF&} que um dia ele
+Dialogue: 1,0:00:31.79,0:00:31.90,K,,0,0,0,,Até {\c&H28DEFF&}que{\c&HFFFFFF&} um dia ele
+Dialogue: 1,0:00:31.90,0:00:32.07,K,,0,0,0,,Até que {\c&H28DEFF&}um{\c&HFFFFFF&} dia ele
+Dialogue: 1,0:00:32.07,0:00:32.29,K,,0,0,0,,Até que um {\c&H28DEFF&}dia{\c&HFFFFFF&} ele
+Dialogue: 1,0:00:32.29,0:00:32.47,K,,0,0,0,,Até que um dia {\c&H28DEFF&}ele{\c&HFFFFFF&}
+Dialogue: 1,0:00:32.47,0:00:32.89,K,,0,0,0,,{\c&H28DEFF&}ficou{\c&HFFFFFF&} do tamanho de uma
+Dialogue: 1,0:00:32.89,0:00:33.12,K,,0,0,0,,ficou {\c&H28DEFF&}do{\c&HFFFFFF&} tamanho de uma
+Dialogue: 1,0:00:33.12,0:00:33.64,K,,0,0,0,,ficou do {\c&H28DEFF&}tamanho{\c&HFFFFFF&} de uma
+Dialogue: 1,0:00:33.64,0:00:33.75,K,,0,0,0,,ficou do tamanho {\c&H28DEFF&}de{\c&HFFFFFF&} uma
+Dialogue: 1,0:00:33.75,0:00:33.99,K,,0,0,0,,ficou do tamanho de {\c&H28DEFF&}uma{\c&HFFFFFF&}
+Dialogue: 1,0:00:33.99,0:00:35.41,K,,0,0,0,,{\c&H28DEFF&}formiga.{\c&HFFFFFF&}
+Dialogue: 1,0:00:35.83,0:00:35.91,K,,0,0,0,,{\c&H28DEFF&}Ele{\c&HFFFFFF&} entrou no formigueiro e
+Dialogue: 1,0:00:35.91,0:00:36.22,K,,0,0,0,,Ele {\c&H28DEFF&}entrou{\c&HFFFFFF&} no formigueiro e
+Dialogue: 1,0:00:36.22,0:00:36.38,K,,0,0,0,,Ele entrou {\c&H28DEFF&}no{\c&HFFFFFF&} formigueiro e
+Dialogue: 1,0:00:36.38,0:00:37.21,K,,0,0,0,,Ele entrou no {\c&H28DEFF&}formigueiro{\c&HFFFFFF&} e
+Dialogue: 1,0:00:37.21,0:00:37.53,K,,0,0,0,,Ele entrou no formigueiro {\c&H28DEFF&}e{\c&HFFFFFF&}
+Dialogue: 1,0:00:37.53,0:00:37.97,K,,0,0,0,,{\c&H28DEFF&}furou{\c&HFFFFFF&} a fila da rainha.
+Dialogue: 1,0:00:37.97,0:00:38.09,K,,0,0,0,,furou {\c&H28DEFF&}a{\c&HFFFFFF&} fila da rainha.
+Dialogue: 1,0:00:38.09,0:00:38.46,K,,0,0,0,,furou a {\c&H28DEFF&}fila{\c&HFFFFFF&} da rainha.
+Dialogue: 1,0:00:38.46,0:00:38.65,K,,0,0,0,,furou a fila {\c&H28DEFF&}da{\c&HFFFFFF&} rainha.
+Dialogue: 1,0:00:38.65,0:00:39.65,K,,0,0,0,,furou a fila da {\c&H28DEFF&}rainha.{\c&HFFFFFF&}
+Dialogue: 1,0:00:40.35,0:00:40.69,K,,0,0,0,,{\c&H28DEFF&}Agora{\c&HFFFFFF&} ele é rei,
+Dialogue: 1,0:00:40.69,0:00:40.85,K,,0,0,0,,Agora {\c&H28DEFF&}ele{\c&HFFFFFF&} é rei,
+Dialogue: 1,0:00:40.85,0:00:40.97,K,,0,0,0,,Agora ele {\c&H28DEFF&}é{\c&HFFFFFF&} rei,
+Dialogue: 1,0:00:40.97,0:00:41.61,K,,0,0,0,,Agora ele é {\c&H28DEFF&}rei,{\c&HFFFFFF&}
+Dialogue: 1,0:00:41.61,0:00:42.01,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} toda formiga do bairro
+Dialogue: 1,0:00:42.01,0:00:42.41,K,,0,0,0,,e {\c&H28DEFF&}toda{\c&HFFFFFF&} formiga do bairro
+Dialogue: 1,0:00:42.41,0:00:42.94,K,,0,0,0,,e toda {\c&H28DEFF&}formiga{\c&HFFFFFF&} do bairro
+Dialogue: 1,0:00:42.94,0:00:43.13,K,,0,0,0,,e toda formiga {\c&H28DEFF&}do{\c&HFFFFFF&} bairro
+Dialogue: 1,0:00:43.13,0:00:43.69,K,,0,0,0,,e toda formiga do {\c&H28DEFF&}bairro{\c&HFFFFFF&}
+Dialogue: 1,0:00:43.69,0:00:44.13,K,,0,0,0,,{\c&H28DEFF&}fura{\c&HFFFFFF&} a fila do açúcar
+Dialogue: 1,0:00:44.13,0:00:44.23,K,,0,0,0,,fura {\c&H28DEFF&}a{\c&HFFFFFF&} fila do açúcar
+Dialogue: 1,0:00:44.23,0:00:44.54,K,,0,0,0,,fura a {\c&H28DEFF&}fila{\c&HFFFFFF&} do açúcar
+Dialogue: 1,0:00:44.54,0:00:44.73,K,,0,0,0,,fura a fila {\c&H28DEFF&}do{\c&HFFFFFF&} açúcar
+Dialogue: 1,0:00:44.73,0:00:45.18,K,,0,0,0,,fura a fila do {\c&H28DEFF&}açúcar{\c&HFFFFFF&}
+Dialogue: 1,0:00:45.18,0:00:45.34,K,,0,0,0,,{\c&H28DEFF&}lá{\c&HFFFFFF&} de casa.
+Dialogue: 1,0:00:45.34,0:00:45.53,K,,0,0,0,,lá {\c&H28DEFF&}de{\c&HFFFFFF&} casa.
+Dialogue: 1,0:00:45.53,0:00:46.53,K,,0,0,0,,lá de {\c&H28DEFF&}casa.{\c&HFFFFFF&}
+Dialogue: 1,0:00:47.16,0:00:47.28,K,,0,0,0,,{\c&H28DEFF&}Na{\c&HFFFFFF&} sua cidade,
+Dialogue: 1,0:00:47.28,0:00:47.54,K,,0,0,0,,Na {\c&H28DEFF&}sua{\c&HFFFFFF&} cidade,
+Dialogue: 1,0:00:47.54,0:00:48.62,K,,0,0,0,,Na sua {\c&H28DEFF&}cidade,{\c&HFFFFFF&}
+Dialogue: 1,0:00:48.62,0:00:48.90,K,,0,0,0,,{\c&H28DEFF&}qual{\c&HFFFFFF&} fila é a mais
+Dialogue: 1,0:00:48.90,0:00:49.26,K,,0,0,0,,qual {\c&H28DEFF&}fila{\c&HFFFFFF&} é a mais
+Dialogue: 1,0:00:49.26,0:00:49.34,K,,0,0,0,,qual fila {\c&H28DEFF&}é{\c&HFFFFFF&} a mais
+Dialogue: 1,0:00:49.34,0:00:49.44,K,,0,0,0,,qual fila é {\c&H28DEFF&}a{\c&HFFFFFF&} mais
+Dialogue: 1,0:00:49.44,0:00:49.78,K,,0,0,0,,qual fila é a {\c&H28DEFF&}mais{\c&HFFFFFF&}
+Dialogue: 1,0:00:49.78,0:00:50.40,K,,0,0,0,,{\c&H28DEFF&}furada?{\c&HFFFFFF&} Comenta aí.
+Dialogue: 1,0:00:50.40,0:00:51.06,K,,0,0,0,,furada? {\c&H28DEFF&}Comenta{\c&HFFFFFF&} aí.
+Dialogue: 1,0:00:51.06,0:00:51.28,K,,0,0,0,,furada? Comenta {\c&H28DEFF&}aí.{\c&HFFFFFF&}

@@ -1,0 +1,9 @@
+{
+ "cena": 1,
+ "frase": "Nessa cidade, o entregador só toca a campainha quando você entra no banho.",
+ "dur_s": 6.24,
+ "quadros": 94,
+ "fps_render": 15,
+ "seg_por_quadro": 2.25,
+ "arquivo": "episodios/EP05/cenas/c01.mp4"
+}

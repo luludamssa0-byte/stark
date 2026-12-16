@@ -1,0 +1,807 @@
+{
+ "episodio": "EP03",
+ "servico": "ElevenLabs",
+ "voz": "Fabio Oliveira - Deep Portuguese",
+ "voice_id": "Dps47AVoFamqqkDShRDS",
+ "modelo": "eleven_v3",
+ "flow_id": "GRPUpkBpqRtSgFF2RZXR",
+ "generation_id": "l7Ey8VJglJ5RUF0i4JdM",
+ "historyItemId": "KeLA1mptZ6sJzwhCPPMZ",
+ "duracao_s": 61.44,
+ "creditos": 806,
+ "gerado_em": "2026-12-14 17:41-17:43 UTC",
+ "words": [
+  {
+   "text": "[mysterious]",
+   "type": "word",
+   "start": 0,
+   "end": 0.133
+  },
+  {
+   "text": "Nessa",
+   "type": "word",
+   "start": 0.147,
+   "end": 0.4
+  },
+  {
+   "text": "cidade,",
+   "type": "word",
+   "start": 0.48,
+   "end": 1.44
+  },
+  {
+   "text": "toda",
+   "type": "word",
+   "start": 1.488,
+   "end": 1.68
+  },
+  {
+   "text": "promessa",
+   "type": "word",
+   "start": 1.744,
+   "end": 2.24
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 2.293,
+   "end": 2.4
+  },
+  {
+   "text": "Ano",
+   "type": "word",
+   "start": 2.427,
+   "end": 2.56
+  },
+  {
+   "text": "Novo",
+   "type": "word",
+   "start": 2.64,
+   "end": 2.96
+  },
+  {
+   "text": "ganha",
+   "type": "word",
+   "start": 3,
+   "end": 3.28
+  },
+  {
+   "text": "corpo",
+   "type": "word",
+   "start": 3.347,
+   "end": 3.68
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 3.88,
+   "end": 4.08
+  },
+  {
+   "text": "mora",
+   "type": "word",
+   "start": 4.16,
+   "end": 4.48
+  },
+  {
+   "text": "na",
+   "type": "word",
+   "start": 4.533,
+   "end": 4.64
+  },
+  {
+   "text": "sua",
+   "type": "word",
+   "start": 4.72,
+   "end": 4.96
+  },
+  {
+   "text": "casa",
+   "type": "word",
+   "start": 5.04,
+   "end": 5.36
+  },
+  {
+   "text": "até",
+   "type": "word",
+   "start": 5.56,
+   "end": 6.16
+  },
+  {
+   "text": "você",
+   "type": "word",
+   "start": 6.224,
+   "end": 6.48
+  },
+  {
+   "text": "cumprir.",
+   "type": "word",
+   "start": 6.54,
+   "end": 7.6
+  },
+  {
+   "text": "[curious]",
+   "type": "word",
+   "start": 7.88,
+   "end": 8.22
+  },
+  {
+   "text": "Eu",
+   "type": "word",
+   "start": 8.227,
+   "end": 8.24
+  },
+  {
+   "text": "sou",
+   "type": "word",
+   "start": 8.3,
+   "end": 8.48
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 8.56,
+   "end": 8.64
+  },
+  {
+   "text": "Caio,",
+   "type": "word",
+   "start": 8.693,
+   "end": 9.04
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 9.28,
+   "end": 9.52
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 9.56,
+   "end": 9.6
+  },
+  {
+   "text": "meu",
+   "type": "word",
+   "start": 9.62,
+   "end": 9.68
+  },
+  {
+   "text": "vizinho",
+   "type": "word",
+   "start": 9.76,
+   "end": 10.16
+  },
+  {
+   "text": "Marquinhos",
+   "type": "word",
+   "start": 10.24,
+   "end": 10.88
+  },
+  {
+   "text": "prometeu",
+   "type": "word",
+   "start": 10.96,
+   "end": 11.6
+  },
+  {
+   "text": "entrar",
+   "type": "word",
+   "start": 11.657,
+   "end": 12
+  },
+  {
+   "text": "na",
+   "type": "word",
+   "start": 12.053,
+   "end": 12.16
+  },
+  {
+   "text": "academia.",
+   "type": "word",
+   "start": 12.231,
+   "end": 13.32
+  },
+  {
+   "text": "[sighs]",
+   "type": "word",
+   "start": 13.58,
+   "end": 14.24
+  },
+  {
+   "text": "Desde",
+   "type": "word",
+   "start": 14.293,
+   "end": 14.56
+  },
+  {
+   "text": "janeiro,",
+   "type": "word",
+   "start": 14.64,
+   "end": 15.52
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 15.547,
+   "end": 15.6
+  },
+  {
+   "text": "haltere",
+   "type": "word",
+   "start": 15.66,
+   "end": 16.16
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 16.213,
+   "end": 16.32
+  },
+  {
+   "text": "dois",
+   "type": "word",
+   "start": 16.4,
+   "end": 16.72
+  },
+  {
+   "text": "metros",
+   "type": "word",
+   "start": 16.811,
+   "end": 17.36
+  },
+  {
+   "text": "dorme",
+   "type": "word",
+   "start": 17.44,
+   "end": 17.84
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 17.867,
+   "end": 17.92
+  },
+  {
+   "text": "sofá",
+   "type": "word",
+   "start": 18,
+   "end": 18.32
+  },
+  {
+   "text": "dele.",
+   "type": "word",
+   "start": 18.4,
+   "end": 18.72
+  },
+  {
+   "text": "[sarcastic]",
+   "type": "word",
+   "start": 19.28,
+   "end": 19.904
+  },
+  {
+   "text": "As",
+   "type": "word",
+   "start": 19.909,
+   "end": 19.92
+  },
+  {
+   "text": "imobiliárias",
+   "type": "word",
+   "start": 19.973,
+   "end": 20.72
+  },
+  {
+   "text": "cobram",
+   "type": "word",
+   "start": 20.78,
+   "end": 21.04
+  },
+  {
+   "text": "aluguel",
+   "type": "word",
+   "start": 21.093,
+   "end": 21.52
+  },
+  {
+   "text": "por",
+   "type": "word",
+   "start": 21.56,
+   "end": 21.68
+  },
+  {
+   "text": "promessa.",
+   "type": "word",
+   "start": 21.728,
+   "end": 22.4
+  },
+  {
+   "text": "[whispers]",
+   "type": "word",
+   "start": 23.12,
+   "end": 23.9
+  },
+  {
+   "text": "Minha",
+   "type": "word",
+   "start": 23.905,
+   "end": 24.08
+  },
+  {
+   "text": "tia",
+   "type": "word",
+   "start": 24.16,
+   "end": 24.4
+  },
+  {
+   "text": "prometeu",
+   "type": "word",
+   "start": 24.448,
+   "end": 24.96
+  },
+  {
+   "text": "parar",
+   "type": "word",
+   "start": 25.04,
+   "end": 25.44
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 25.493,
+   "end": 25.6
+  },
+  {
+   "text": "fofocar.",
+   "type": "word",
+   "start": 25.68,
+   "end": 26.4
+  },
+  {
+   "text": "A",
+   "type": "word",
+   "start": 26.88,
+   "end": 27.36
+  },
+  {
+   "text": "promessa",
+   "type": "word",
+   "start": 27.408,
+   "end": 27.92
+  },
+  {
+   "text": "ocupa",
+   "type": "word",
+   "start": 27.973,
+   "end": 28.24
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 28.28,
+   "end": 28.32
+  },
+  {
+   "text": "cozinha.",
+   "type": "word",
+   "start": 28.4,
+   "end": 29.4
+  },
+  {
+   "text": "[flatly]",
+   "type": "word",
+   "start": 29.62,
+   "end": 29.9
+  },
+  {
+   "text": "O",
+   "type": "word",
+   "start": 29.91,
+   "end": 29.92
+  },
+  {
+   "text": "caminhão",
+   "type": "word",
+   "start": 29.98,
+   "end": 30.32
+  },
+  {
+   "text": "do",
+   "type": "word",
+   "start": 30.373,
+   "end": 30.48
+  },
+  {
+   "text": "lixo",
+   "type": "word",
+   "start": 30.587,
+   "end": 30.96
+  },
+  {
+   "text": "recolhe",
+   "type": "word",
+   "start": 31.04,
+   "end": 31.52
+  },
+  {
+   "text": "promessa",
+   "type": "word",
+   "start": 31.584,
+   "end": 32.16
+  },
+  {
+   "text": "vencida.",
+   "type": "word",
+   "start": 32.2,
+   "end": 32.88
+  },
+  {
+   "text": "[suspenseful]",
+   "type": "word",
+   "start": 33.56,
+   "end": 34.44
+  },
+  {
+   "text": "Até",
+   "type": "word",
+   "start": 34.453,
+   "end": 34.56
+  },
+  {
+   "text": "que",
+   "type": "word",
+   "start": 34.58,
+   "end": 34.64
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 34.693,
+   "end": 34.8
+  },
+  {
+   "text": "dia",
+   "type": "word",
+   "start": 34.86,
+   "end": 35.04
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 35.08,
+   "end": 35.12
+  },
+  {
+   "text": "Marquinhos",
+   "type": "word",
+   "start": 35.2,
+   "end": 35.92
+  },
+  {
+   "text": "foi",
+   "type": "word",
+   "start": 36,
+   "end": 36.24
+  },
+  {
+   "text": "pra",
+   "type": "word",
+   "start": 36.28,
+   "end": 36.4
+  },
+  {
+   "text": "academia.",
+   "type": "word",
+   "start": 36.471,
+   "end": 37.12
+  },
+  {
+   "text": "[dramatic]",
+   "type": "word",
+   "start": 37.64,
+   "end": 38.206
+  },
+  {
+   "text": "O",
+   "type": "word",
+   "start": 38.226,
+   "end": 38.246
+  },
+  {
+   "text": "haltere",
+   "type": "word",
+   "start": 38.306,
+   "end": 38.886
+  },
+  {
+   "text": "fez",
+   "type": "word",
+   "start": 38.939,
+   "end": 39.126
+  },
+  {
+   "text": "as",
+   "type": "word",
+   "start": 39.179,
+   "end": 39.286
+  },
+  {
+   "text": "malas",
+   "type": "word",
+   "start": 39.386,
+   "end": 39.846
+  },
+  {
+   "text": "chorando.",
+   "type": "word",
+   "start": 39.91,
+   "end": 41.006
+  },
+  {
+   "text": "[excited]",
+   "type": "word",
+   "start": 41.266,
+   "end": 41.586
+  },
+  {
+   "text": "A",
+   "type": "word",
+   "start": 41.596,
+   "end": 41.606
+  },
+  {
+   "text": "rua",
+   "type": "word",
+   "start": 41.646,
+   "end": 41.766
+  },
+  {
+   "text": "inteira",
+   "type": "word",
+   "start": 41.862,
+   "end": 42.406
+  },
+  {
+   "text": "foi",
+   "type": "word",
+   "start": 42.446,
+   "end": 42.566
+  },
+  {
+   "text": "aplaudir.",
+   "type": "word",
+   "start": 42.626,
+   "end": 43.286
+  },
+  {
+   "text": "[surprised]",
+   "type": "word",
+   "start": 43.686,
+   "end": 44.214
+  },
+  {
+   "text": "Ele",
+   "type": "word",
+   "start": 44.222,
+   "end": 44.246
+  },
+  {
+   "text": "só",
+   "type": "word",
+   "start": 44.326,
+   "end": 44.486
+  },
+  {
+   "text": "tirou",
+   "type": "word",
+   "start": 44.526,
+   "end": 44.726
+  },
+  {
+   "text": "foto",
+   "type": "word",
+   "start": 44.806,
+   "end": 45.126
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 45.153,
+   "end": 45.206
+  },
+  {
+   "text": "espelho",
+   "type": "word",
+   "start": 45.266,
+   "end": 45.686
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 45.726,
+   "end": 45.766
+  },
+  {
+   "text": "postou:",
+   "type": "word",
+   "start": 45.83,
+   "end": 46.326
+  },
+  {
+   "text": "\"segunda",
+   "type": "word",
+   "start": 46.646,
+   "end": 47.606
+  },
+  {
+   "text": "eu",
+   "type": "word",
+   "start": 47.686,
+   "end": 47.846
+  },
+  {
+   "text": "começo\".",
+   "type": "word",
+   "start": 47.926,
+   "end": 48.486
+  },
+  {
+   "text": "[laughs]",
+   "type": "word",
+   "start": 48.926,
+   "end": 49.372
+  },
+  {
+   "text": "O",
+   "type": "word",
+   "start": 49.611,
+   "end": 49.851
+  },
+  {
+   "text": "haltere",
+   "type": "word",
+   "start": 49.911,
+   "end": 50.411
+  },
+  {
+   "text": "voltou",
+   "type": "word",
+   "start": 50.475,
+   "end": 50.811
+  },
+  {
+   "text": "trazendo",
+   "type": "word",
+   "start": 50.891,
+   "end": 51.291
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 51.331,
+   "end": 51.371
+  },
+  {
+   "text": "promessa",
+   "type": "word",
+   "start": 51.419,
+   "end": 51.851
+  },
+  {
+   "text": "nova.",
+   "type": "word",
+   "start": 51.947,
+   "end": 52.491
+  },
+  {
+   "text": "Agora",
+   "type": "word",
+   "start": 52.784,
+   "end": 53.611
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 53.731,
+   "end": 53.851
+  },
+  {
+   "text": "Marquinhos",
+   "type": "word",
+   "start": 53.891,
+   "end": 54.491
+  },
+  {
+   "text": "dorme",
+   "type": "word",
+   "start": 54.555,
+   "end": 54.891
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 54.918,
+   "end": 54.971
+  },
+  {
+   "text": "chão.",
+   "type": "word",
+   "start": 55.024,
+   "end": 55.371
+  },
+  {
+   "text": "[friendly]",
+   "type": "word",
+   "start": 55.971,
+   "end": 56.624
+  },
+  {
+   "text": "E",
+   "type": "word",
+   "start": 56.638,
+   "end": 56.651
+  },
+  {
+   "text": "aí,",
+   "type": "word",
+   "start": 56.731,
+   "end": 56.971
+  },
+  {
+   "text": "qual",
+   "type": "word",
+   "start": 57.131,
+   "end": 57.771
+  },
+  {
+   "text": "promessa",
+   "type": "word",
+   "start": 57.835,
+   "end": 58.331
+  },
+  {
+   "text": "tá",
+   "type": "word",
+   "start": 58.384,
+   "end": 58.491
+  },
+  {
+   "text": "dormindo",
+   "type": "word",
+   "start": 58.555,
+   "end": 59.051
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 59.078,
+   "end": 59.131
+  },
+  {
+   "text": "seu",
+   "type": "word",
+   "start": 59.211,
+   "end": 59.451
+  },
+  {
+   "text": "sofá?",
+   "type": "word",
+   "start": 59.531,
+   "end": 60.411
+  },
+  {
+   "text": "Comenta",
+   "type": "word",
+   "start": 60.531,
+   "end": 61.131
+  },
+  {
+   "text": "aí.",
+   "type": "word",
+   "start": 61.171,
+   "end": 61.451
+  }
+ ]
+}

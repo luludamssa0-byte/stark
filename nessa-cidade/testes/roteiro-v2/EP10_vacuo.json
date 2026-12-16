@@ -1,0 +1,204 @@
+{
+ "id": "EP10-teste",
+ "versao_regua": "v2 2026-12-15",
+ "titulo": "Quem deixa no vácuo fica invisível",
+ "regra": "Nessa cidade, quem deixa no vácuo fica invisível.",
+ "disparador": "Bruno, amigo do Caio",
+ "referencias": {
+  "situacao": "PARCIAL. O gestor-de-conteudo pede 3 a 5 virais do nicho e 2 a 4 de fora com views, média do perfil e transcrição. Daqui da nuvem o YouTube está bloqueado na rede, então não consegui views por vídeo, média de perfil nem transcrição. Nada abaixo foi inventado; no PC, o /novo-episodio busca e completa isso antes de escrever.",
+  "nicho": [
+   {
+    "fonte": "https://bloxdevguides.com/guides/in-this-town-roblox-video/",
+    "o_que_e": "guia do formato 'In This Town' (publicado 25/11/2026, atualizado 06/12/2026)",
+    "views": "não informado por vídeo",
+    "tirado": "formato: regra em menos de 10 palavras mostrada num plano só; gags que crescem; deslize; mistério; revelação; frase final; plano final que volta ao começo. Cita o canal Gelo Stories como o mais conhecido do formato."
+   },
+   {
+    "fonte": "https://clippie.ai/in-this-town-videos",
+    "o_que_e": "ferramenta paga que vende modelo pronto do formato (Bíblia, seção 9)",
+    "views": "não informado",
+    "tirado": "prova de que o formato é procurado; o que nos diferencia é o tema brasileiro"
+   },
+   {
+    "fonte": "Bíblia seção 3: EP1 'áudio de zap vira chuva' (aprovado pela Lulu)",
+    "o_que_e": "nosso próprio episódio de referência",
+    "views": "não postado",
+    "tirado": "tópico: WhatsApp e família funcionam com esse público; a avó volta como figurante"
+   }
+  ],
+  "fora_do_nicho": [],
+  "falta": [
+   "views e média do perfil de 3 a 5 vídeos 'In This Town' reais",
+   "2 a 4 virais de outros nichos pelo formato de edição",
+   "transcrição de cada referência",
+   "rea-video ou folha de quadros da referência de edição"
+  ]
+ },
+ "remixes": [
+  {
+   "combinacao": "tópico WhatsApp/vácuo (EP1 e público) + formato mistério e revelação do 'In This Town' (estilo)",
+   "ideia": "Quem deixa no vácuo fica invisível, e a festa lota",
+   "primeira_fala": "Nessa cidade, quem deixa no vácuo fica invisível.",
+   "escolhido": true
+  },
+  {
+   "combinacao": "tópico Pix + formato antes e depois (edição)",
+   "ideia": "Pix de valor quebrado deixa a pessoa quebrada também",
+   "primeira_fala": "Nessa cidade, quem manda Pix de centavos encolhe.",
+   "escolhido": false
+  },
+  {
+   "combinacao": "tópico calor (pesquisa YouTuber: alerta vermelho do Inmet de 09 a 14/12/2026) + formato contagem que sobe na tela (edição)",
+   "ideia": "Cada 'que calor' falado sobe um grau na cidade",
+   "primeira_fala": "Nessa cidade, cada \"que calor\" sobe um grau.",
+   "escolhido": false
+  }
+ ],
+ "ganchos_candidatos": [
+  {
+   "texto": "Nessa cidade, quem deixa no vácuo fica invisível.",
+   "mecanismo": "regra impossível + identidade (todo mundo já deixou alguém no vácuo)",
+   "lacuna": 2,
+   "especifico": 2,
+   "verdade": 2,
+   "cabe": 2,
+   "voz": 2,
+   "puxada": 2,
+   "total": 12,
+   "escolhido": true
+  },
+  {
+   "texto": "Nessa cidade, visualizar e não responder te apaga.",
+   "mecanismo": "regra impossível",
+   "lacuna": 2,
+   "especifico": 1,
+   "verdade": 2,
+   "cabe": 2,
+   "voz": 1,
+   "puxada": 2,
+   "total": 10
+  },
+  {
+   "texto": "Nessa cidade, o vácuo é literal.",
+   "mecanismo": "curiosidade",
+   "lacuna": 1,
+   "especifico": 0,
+   "verdade": 2,
+   "cabe": 2,
+   "voz": 2,
+   "puxada": 1,
+   "total": 8
+  },
+  {
+   "texto": "Nessa cidade, o Bruno sumiu às duas da tarde. Foi o meu convite.",
+   "mecanismo": "história no meio da ação",
+   "lacuna": 2,
+   "especifico": 2,
+   "verdade": 2,
+   "cabe": 0,
+   "voz": 2,
+   "puxada": 2,
+   "total": 10
+  },
+  {
+   "texto": "Nessa cidade, ninguém vê quem não responde.",
+   "mecanismo": "contraste",
+   "lacuna": 1,
+   "especifico": 1,
+   "verdade": 2,
+   "cabe": 2,
+   "voz": 1,
+   "puxada": 1,
+   "total": 8
+  }
+ ],
+ "frases": [
+  [
+   "gancho",
+   "flatly",
+   "Nessa cidade, quem deixa no vácuo fica invisível."
+  ],
+  [
+   "conflito",
+   "sighs",
+   "O Bruno visualizou meu convite de aniversário às duas da tarde."
+  ],
+  [
+   "escalada",
+   "sarcastic",
+   "Desde então, o único sinal do Bruno é um celular flutuando."
+  ],
+  [
+   "escalada",
+   "whispers",
+   "Na foto de Natal da minha família, só aparece a minha avó."
+  ],
+  [
+   "virada",
+   "nervous",
+   "Às oito, abri a porta da festa. Ninguém."
+  ],
+  [
+   "virada",
+   "suspenseful",
+   "Mas o bolo começou a sumir. Mordida por mordida."
+  ],
+  [
+   "climax",
+   "surprised",
+   "Todo mundo tinha visualizado o convite."
+  ],
+  [
+   "desfecho",
+   "flatly",
+   "Aí o Bruno respondeu: \"tô do teu lado desde as duas\"."
+  ]
+ ],
+ "texto_tela": [
+  "VISUALIZOU E NÃO RESPONDEU",
+  "CAIO · 14:02 · visto",
+  "este é o Bruno",
+  "Natal 2026",
+  "20:00",
+  "",
+  "VISTO POR 38",
+  "o celular tava ali o vídeo todo"
+ ],
+ "beats": [
+  {
+   "fala": 1,
+   "imagem": "Primeiro quadro: Bruno olha o celular, os dois risquinhos ficam azuis e o corpo dele some em blocos; o celular fica parado no ar."
+  },
+  {
+   "fala": 2,
+   "imagem": "Close no celular do Caio: convite enviado, 'visto 14:02', sem resposta."
+  },
+  {
+   "fala": 3,
+   "imagem": "Rua: um celular flutuando atravessa a faixa; ninguém estranha. Plantar: o celular aparece ao fundo, perto do Caio, em todas as cenas daqui pra frente."
+  },
+  {
+   "fala": 4,
+   "imagem": "Porta-retrato de Natal: sofá cheio de espaços vazios, só a avó sorrindo, segurando o celular com o grupo da família."
+  },
+  {
+   "fala": 5,
+   "imagem": "Caio abre a porta, sala decorada, balões, ninguém. Celular flutuando ao lado dele."
+  },
+  {
+   "fala": 6,
+   "imagem": "O bolo perde pedaços sozinho, mordida por mordida, migalhas no ar."
+  },
+  {
+   "fala": 7,
+   "imagem": "Tela do convite: 'visto por 38'. Câmera gira: copos se mexendo sozinhos pela sala lotada de ninguém."
+  },
+  {
+   "fala": 8,
+   "imagem": "O celular flutuante ao lado do Caio vibra; aparece a mensagem; o Bruno surge, de chapéu de festa, colado nele. Corte seco para o primeiro quadro (loop)."
+  }
+ ],
+ "cta_tela": "Você responde na hora ou deixa no vácuo?",
+ "legenda_post": "Nessa cidade, deixar no vácuo tem consequência. Você responde na hora ou deixa pra depois?",
+ "por_que_funciona": "A regra cabe em 8 palavras e já aparece na imagem. O conflito (meu aniversário) chega na 2ª fala. A escalada piora a festa do Caio em vez de virar piada solta. O celular flutuando planta a resposta desde a 3ª fala, então o final paga o gancho e premia quem assiste de novo. O fim falado ecoa 'duas da tarde' e corta para o primeiro quadro."
+}

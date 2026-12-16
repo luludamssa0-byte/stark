@@ -1,0 +1,9 @@
+{
+ "cena": 5,
+ "frase": "A prefeitura colocou placa: próxima saída em quatrocentos quilômetros.",
+ "dur_s": 4.4,
+ "quadros": 66,
+ "fps_render": 15,
+ "seg_por_quadro": 1.51,
+ "arquivo": "episodios/EP06/cenas/c05.mp4"
+}

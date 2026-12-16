@@ -1,0 +1,69 @@
+{
+ "id": "EP03",
+ "titulo": "Promessa de Ano Novo mora na sua casa",
+ "regra": "Nessa cidade, toda promessa de Ano Novo ganha corpo e mora na sua casa até você cumprir.",
+ "disparador": "Marquinhos, vizinho do Caio",
+ "frases": [
+  [
+   "gancho",
+   "mysterious",
+   "Nessa cidade, toda promessa de Ano Novo ganha corpo e mora na sua casa até você cumprir."
+  ],
+  [
+   "apresentacao",
+   "curious",
+   "Eu sou o Caio, e o meu vizinho Marquinhos prometeu entrar na academia."
+  ],
+  [
+   "apresentacao",
+   "sighs",
+   "Desde janeiro, um haltere de dois metros dorme no sofá dele."
+  ],
+  [
+   "escalada",
+   "sarcastic",
+   "As imobiliárias cobram aluguel por promessa."
+  ],
+  [
+   "escalada",
+   "whispers",
+   "Minha tia prometeu parar de fofocar. A promessa ocupa a cozinha."
+  ],
+  [
+   "escalada",
+   "flatly",
+   "O caminhão do lixo recolhe promessa vencida."
+  ],
+  [
+   "virada",
+   "suspenseful",
+   "Até que um dia o Marquinhos foi pra academia."
+  ],
+  [
+   "virada",
+   "dramatic",
+   "O haltere fez as malas chorando."
+  ],
+  [
+   "virada",
+   "excited",
+   "A rua inteira foi aplaudir."
+  ],
+  [
+   "climax",
+   "surprised",
+   "Ele só tirou foto no espelho e postou: \"segunda eu começo\"."
+  ],
+  [
+   "desfecho",
+   "laughs",
+   "O haltere voltou trazendo a promessa nova. Agora o Marquinhos dorme no chão."
+  ],
+  [
+   "cta",
+   "friendly",
+   "E aí, qual promessa tá dormindo no seu sofá? Comenta aí."
+  ]
+ ],
+ "palavras": 120
+}

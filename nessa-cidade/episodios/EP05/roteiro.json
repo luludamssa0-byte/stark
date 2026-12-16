@@ -1,0 +1,69 @@
+{
+ "id": "EP05",
+ "titulo": "Entregador só toca no banho",
+ "regra": "Nessa cidade, o entregador só toca a campainha quando você entra no banho.",
+ "disparador": "Seu Ademir, entregador",
+ "frases": [
+  [
+   "gancho",
+   "mysterious",
+   "Nessa cidade, o entregador só toca a campainha quando você entra no banho."
+  ],
+  [
+   "apresentacao",
+   "friendly",
+   "Eu sou o Caio, e o Seu Ademir entrega tudo no meu bairro."
+  ],
+  [
+   "apresentacao",
+   "sighs",
+   "É só a água esquentar que ele aparece."
+  ],
+  [
+   "escalada",
+   "sarcastic",
+   "Toalha agora vale mais que dólar."
+  ],
+  [
+   "escalada",
+   "flatly",
+   "Minha irmã tá esperando um celular e já tá enrugada igual uva-passa."
+  ],
+  [
+   "escalada",
+   "dramatic",
+   "Na Black Friday, a companhia de água decretou emergência."
+  ],
+  [
+   "virada",
+   "suspenseful",
+   "Até que um dia o chuveiro do bairro inteiro queimou."
+  ],
+  [
+   "virada",
+   "tense",
+   "Ninguém tomava banho, ninguém recebia nada."
+  ],
+  [
+   "virada",
+   "whispers",
+   "O Seu Ademir ficou parado na esquina com cem caixas."
+  ],
+  [
+   "climax",
+   "surprised",
+   "Aí ele mesmo foi tomar banho."
+  ],
+  [
+   "desfecho",
+   "laughs",
+   "E todas as campainhas da cidade tocaram ao mesmo tempo."
+  ],
+  [
+   "cta",
+   "friendly",
+   "Na sua casa, a encomenda chega em que hora errada? Comenta aí."
+  ]
+ ],
+ "palavras": 115
+}

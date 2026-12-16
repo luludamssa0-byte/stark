@@ -1,0 +1,9 @@
+{
+ "cena": 6,
+ "frase": "A prefeitura imprime mapa novo de hora em hora.",
+ "dur_s": 4.4,
+ "quadros": 66,
+ "fps_render": 15,
+ "seg_por_quadro": 2.74,
+ "arquivo": "episodios/EP02/cenas/c06.mp4"
+}

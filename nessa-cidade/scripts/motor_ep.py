@@ -1,0 +1,571 @@
+"""Motor de episódio do Nessa Cidade (agente Cenas). Blender grátis, sem GPU.
+
+Cada episódio tem a própria decupagem em episodios/EPxx/cenas/cena_EPxx.py, com uma função CENAS() que devolve a
+lista de cenas. Cada cena é um dict:
+  {"n": 1, "frase": "...", "dur": 4.2, "montar": f(ctx), "posar": f(ctx, t, u)}
+  montar monta cenário, personagens e objetos; posar anima (t = segundos na cena, u = 0..1).
+Este arquivo guarda só peças reaproveitáveis (personagens das fichas, cenários, objetos, câmera); a cena de cada
+episódio é nova.
+
+Rodar da pasta nessa-cidade/:
+  ESCALA=66 PYTHONPATH=ferramentas/blender-py python3 scripts/motor_ep.py EP02 --amostras 8 --fps 15
+  (--so 3 renderiza só a cena 3; --quadro 3 --t 1.0 tira um quadro de teste da cena 3)
+Saída: episodios/EPxx/cenas/cNN.mp4 (1080x1920, 30 fps, sem som, sem legenda) + cNN.json (duração).
+"""
+import argparse, importlib.util, json, math, os, random, shutil, subprocess, sys, tempfile, time
+import bpy
+from mathutils import Vector, Euler
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, AQUI)
+import blender_cena as B  # noqa: E402
+
+W, H = 1080, 1920
+FONTE = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
+rad = math.radians
+
+
+# ---------------------------------------------------------------- base
+def base(ceu=(0.35, 0.55, 0.85), forca=1.2, sol=3.0, sol_rot=(50, 15, -35), noite=False):
+    global _FONTE
+    B.limpar(); B.MATS.clear(); _FONTE = None
+    sc = bpy.context.scene
+    sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"
+    sc.cycles.samples = int(os.environ.get("AMOSTRAS", "8")); sc.cycles.use_denoising = True
+    sc.cycles.max_bounces = 3; sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 1
+    sc.cycles.transmission_bounces = 0; sc.cycles.volume_bounces = 0; sc.cycles.transparent_max_bounces = 2
+    sc.render.use_persistent_data = True
+    sc.render.resolution_x, sc.render.resolution_y = W, H
+    sc.render.resolution_percentage = int(os.environ.get("ESCALA", "66"))
+    sc.view_settings.view_transform = "Standard"
+    w = bpy.data.worlds.new("ceu"); sc.world = w; w.use_nodes = True
+    bg = w.node_tree.nodes["Background"]
+    bg.inputs["Color"].default_value = (*ceu, 1); bg.inputs["Strength"].default_value = forca
+    s = bpy.data.lights.new("sol", "SUN"); s.energy = sol; s.angle = rad(8)
+    so = bpy.data.objects.new("sol", s); sc.collection.objects.link(so)
+    so.rotation_euler = Euler((rad(sol_rot[0]), rad(sol_rot[1]), rad(sol_rot[2])))
+    cd = bpy.data.cameras.new("cam"); cd.lens = 30; cd.sensor_fit = "VERTICAL"; cd.sensor_height = 36
+    cam = bpy.data.objects.new("cam", cd); sc.collection.objects.link(cam); sc.camera = cam
+    return {"cam": cam, "sol": so, "mundo": bg, "r": random.Random(7)}
+
+
+def camera(ctx, de, para, alvo, u, lente=None, alvo2=None):
+    c = ctx["cam"]
+    e = u * u * (3 - 2 * u)  # suave
+    p = Vector(de).lerp(Vector(para), e)
+    a = Vector(alvo) if alvo2 is None else Vector(alvo).lerp(Vector(alvo2), e)
+    c.location = p
+    c.rotation_euler = (a - p).to_track_quat("-Z", "Y").to_euler()
+    if lente:
+        c.data.lens = lente
+
+
+def tremor(ctx, forca=0.08, t=0.0):
+    c = ctx["cam"]
+    c.location.x += forca * math.sin(t * 37); c.location.z += forca * math.sin(t * 29 + 1)
+
+
+# ---------------------------------------------------------------- personagens (fichas da Bíblia, seção 4)
+FICHAS = {
+    "caio": dict(camisa=(60, 130, 230), calca=(40, 50, 80), cabelo=(50, 35, 25)),
+    "avo": dict(camisa=(200, 80, 140), calca=(90, 60, 110), cabelo_branco=True, oculos=True),
+    "bia": dict(camisa=(250, 160, 50), calca=(60, 60, 140), cabelo=(30, 20, 15), pele=(165, 110, 75), extras=["rabo"]),
+    "marquinhos": dict(camisa=(225, 55, 55), calca=(35, 35, 40), cabelo=(20, 15, 10), pele=(120, 82, 58), extras=["faixa"]),
+    "valdir": dict(camisa=(160, 150, 115), calca=(95, 85, 60), cabelo=(200, 200, 200), pele=(232, 192, 155), extras=["bigode"]),
+    "ademir": dict(camisa=(245, 200, 40), calca=(45, 45, 50), cabelo=(25, 20, 15), pele=(112, 76, 52), extras=["bone_amarelo"]),
+    "mae": dict(camisa=(110, 190, 160), calca=(70, 70, 95), cabelo=(95, 55, 30), pele=(225, 180, 140), extras=["cabelo_longo"]),
+    "cida": dict(camisa=(170, 120, 205), calca=(85, 60, 105), cabelo=(175, 175, 180), pele=(150, 100, 70), oculos=True,
+                 extras=["coque_cinza"]),
+    "juarez": dict(camisa=(215, 60, 50), calca=(205, 180, 140), cabelo=(40, 30, 25), pele=(215, 160, 120),
+                   extras=["bigode", "avental", "barriga"]),
+    "wesley": dict(camisa=(60, 170, 95), calca=(50, 60, 95), cabelo=(20, 15, 10), pele=(172, 116, 82), extras=["bone_preto"]),
+    "tia": dict(camisa=(235, 125, 60), calca=(105, 60, 40), cabelo=(45, 28, 20), pele=(230, 185, 150), extras=["coque"]),
+    "irma": dict(camisa=(250, 150, 195), calca=(60, 60, 105), cabelo=(45, 28, 20), extras=["rabo"]),
+    "primo": dict(camisa=(250, 220, 70), calca=(50, 80, 140), cabelo=(30, 20, 10), pele=(190, 130, 90)),
+    "prima": dict(camisa=(120, 210, 240), calca=(120, 70, 150), cabelo=(60, 35, 20), pele=(205, 150, 110), extras=["rabo"]),
+    "tio": dict(camisa=(90, 90, 100), calca=(40, 45, 60), cabelo=(30, 25, 20), pele=(205, 150, 110), extras=["bigode"]),
+    "caixa_mercado": dict(camisa=(230, 60, 60), calca=(40, 40, 50), cabelo=(60, 35, 20), extras=["rabo"]),
+    "juiz": dict(camisa=(25, 25, 30), calca=(25, 25, 30), cabelo=(210, 210, 210), pele=(225, 180, 140), oculos=True),
+    "taxista": dict(camisa=(250, 250, 250), calca=(40, 40, 50), cabelo=(25, 20, 15), pele=(140, 95, 65), extras=["bigode"]),
+    "moco": dict(camisa=(80, 160, 90), calca=(45, 50, 70), cabelo=(30, 22, 15), pele=(190, 135, 95), extras=["colete"]),
+}
+MORADORES = [(240, 120, 100), (110, 170, 230), (250, 200, 90), (160, 120, 220), (110, 200, 170), (240, 150, 190),
+             (120, 120, 130), (200, 90, 60)]
+PELES = [(255, 205, 160), (230, 180, 140), (190, 135, 95), (150, 100, 70), (112, 76, 52)]
+
+
+class Boneco:
+    def __init__(self, raiz, ombro, pesc, nome):
+        self.raiz, self.ombro, self.pesc, self.nome = raiz, ombro, pesc, nome
+        self.base = raiz.location.copy(); self.giro = raiz.rotation_euler.z
+        self.escala = 1.0
+        self.extra = {}
+
+    def mao(self, local=(0, -0.25, -0.95)):
+        return self.ombro.matrix_world @ Vector(local)
+
+
+_N = [0]
+
+
+def boneco(chave, pos, giro=0.0, boca="sorriso", escala=1.0, nome=None, **mud):
+    _N[0] += 1
+    nome = nome or f"{chave}{_N[0]}"
+    if chave == "morador":
+        r = random.Random(hash((pos[0], pos[1])) & 0xffff)
+        f = dict(camisa=r.choice(MORADORES), calca=r.choice(MORADORES[6:] + [(40, 50, 80)]),
+                 cabelo=r.choice([(30, 20, 15), (90, 55, 30), (200, 200, 200), (20, 15, 10)]), pele=r.choice(PELES))
+    else:
+        f = dict(FICHAS[chave])
+    f.update(mud)
+    extras = f.pop("extras", [])
+    raiz, ombro, pesc = B.personagem(nome, (pos[0], pos[1], pos[2] if len(pos) > 2 else 0.0), f["camisa"], f["calca"],
+                                     pele=f.get("pele", (255, 205, 160)), cabelo=f.get("cabelo", (60, 40, 30)),
+                                     giro=rad(giro), cabelo_branco=f.get("cabelo_branco", False),
+                                     oculos=f.get("oculos", False), boca=boca)
+    b = Boneco(raiz, ombro, pesc, nome)
+    cab = f.get("cabelo", (60, 40, 30))
+
+    def Hd(n, c, t, cor, **kw):
+        return B.caixa(f"{nome}_{n}", pesc.matrix_world @ Vector(c), t, cor, pesc, **kw)
+
+    def Tr(n, c, t, cor, **kw):
+        return B.caixa(f"{nome}_{n}", raiz.matrix_world @ Vector(c), t, cor, raiz, **kw)
+    for e in extras:
+        if e == "rabo":
+            Hd("rabo", (0, 0.55, 0.55), (0.3, 0.35, 0.6), cab)
+        elif e == "cabelo_longo":
+            Hd("longo", (0, 0.4, 0.25), (1.0, 0.2, 1.0), cab)
+        elif e == "coque":
+            Hd("coque", (0, 0.3, 1.08), (0.42, 0.42, 0.32), cab)
+        elif e == "coque_cinza":
+            Hd("coque", (0, 0.3, 1.08), (0.42, 0.42, 0.32), cab)
+        elif e == "bigode":
+            Hd("bigode", (0, -0.47, 0.36), (0.46, 0.05, 0.1), (70, 55, 45) if cab[0] < 150 else (220, 220, 220), bisel=0.01)
+        elif e == "faixa":
+            Hd("faixa", (0, 0, 0.78), (0.95, 0.95, 0.12), (250, 250, 250), bisel=0.01)
+        elif e in ("bone_amarelo", "bone_preto"):
+            c = (245, 200, 40) if e == "bone_amarelo" else (30, 30, 35)
+            Hd("bone", (0, 0.02, 0.98), (0.98, 0.98, 0.22), c)
+            Hd("aba", (0, -0.6, 0.9), (0.9, 0.45, 0.06), c, bisel=0.02)
+        elif e == "avental":
+            Tr("avental", (0, -0.27, 1.25), (0.8, 0.06, 1.3), (245, 245, 245), bisel=0.02)
+        elif e == "barriga":
+            Tr("barriga", (0, -0.3, 1.35), (0.85, 0.25, 0.6), f["camisa"], bisel=0.12)
+        elif e == "colete":
+            Tr("colete", (0, -0.27, 1.55), (1.02, 0.06, 0.9), (250, 120, 30), bisel=0.02)
+    if escala != 1.0:
+        raiz.scale = (escala, escala, escala); b.escala = escala
+    bpy.context.view_layer.update()
+    return b
+
+
+def braco(b, ang=0.0, lado=0.0):
+    """ang em graus: 0 = braço baixo, -90 = esticado pra frente, -170 = levantado."""
+    b.ombro.rotation_euler = (rad(ang), rad(lado), 0)
+
+
+def cabeca(b, giro=0.0, incl=0.0):
+    b.pesc.rotation_euler = (rad(incl), 0, rad(giro))
+
+
+def mover(b, x, y, z=None):
+    b.raiz.location.x, b.raiz.location.y = x, y
+    if z is not None:
+        b.raiz.location.z = z
+
+
+def andar(b, de, para, u, t, passo=7.0, altura=0.12):
+    p = Vector((*de, 0)).lerp(Vector((*para, 0)), u)
+    b.raiz.location = (p.x, p.y, b.base.z + abs(math.sin(t * passo)) * altura)
+    b.raiz.rotation_euler.y = 0.06 * math.sin(t * passo)
+
+
+def respira(b, t, f=1.0):
+    b.raiz.location.z = b.base.z + 0.03 * math.sin(t * 2.2 * f)
+
+
+def pula(b, t, alt=0.6, vel=6.0):
+    b.raiz.location.z = b.base.z + abs(math.sin(t * vel)) * alt
+
+
+def treme(b, t, f=0.05):
+    b.raiz.location.x = b.base.x + f * math.sin(t * 41)
+
+
+def acena(b, t):
+    braco(b, -160 + 20 * math.sin(t * 9), 15 * math.sin(t * 9))
+
+
+def celular(b, emit=1.5, cor=(120, 230, 150)):
+    braco(b, -80)
+    bpy.context.view_layer.update()
+    tel = B.caixa(f"{b.nome}_tel", b.mao((0, -0.25, -0.95)), (0.36, 0.07, 0.62), (30, 30, 35), b.ombro, bisel=0.03)
+    B.caixa(f"{b.nome}_tela", b.mao((0, -0.29, -0.95)), (0.3, 0.01, 0.52), cor, b.ombro, bisel=0, emit=emit)
+    return tel
+
+
+def na_mao(b, obj_fn, local=(0, -0.35, -1.0)):
+    """Prende um objeto na mão direita (filho do ombro)."""
+    bpy.context.view_layer.update()
+    o = obj_fn(b.mao(local))
+    pai = b.ombro
+    for x in (o if isinstance(o, (list, tuple)) else [o]):
+        bpy.context.view_layer.update()
+        mw = x.matrix_world.copy(); x.parent = pai; x.matrix_world = mw
+    return o
+
+
+def dur(frase, extra=0.25):
+    """Duração da cena: ritmo do take ElevenLabs do EP1 (50,24 s / 109 palavras), calculado em código."""
+    import re
+    return round(len(re.findall(r"[\wÀ-ú'-]+", frase)) * 50.24 / 109 + extra, 2)
+
+
+def agrupar(nome, prefixos):
+    g = grupo(nome)
+    for o in list(bpy.data.objects):
+        if o.parent is None and o != g and any(o.name.startswith(p) for p in prefixos):
+            filho(o, g)
+    return g
+
+
+def balao(nome, c, corpo, tam=0.45, larg=None, cor=(255, 255, 255), letra=(25, 25, 30), rot=(90, 0, 0)):
+    """Balão de fala/texto 3D virado para a câmera (-Y)."""
+    g = grupo(nome, c)
+    linhas = corpo.split("\n")
+    larg = larg or max(1.6, max(len(x) for x in linhas) * tam * 0.78 + 0.9)
+    alt = tam * (2.6 + 1.75 * (len(linhas) - 1))
+    filho(cx(nome + "f", c, (larg, 0.15, alt), cor, bisel=0.12, emit=0.15), g)
+    filho(cx(nome + "r", (c[0] - larg * 0.25, c[1], c[2] - alt / 2 - 0.05), (0.35, 0.14, 0.45), cor, bisel=0.05,
+             rot=(0, rad(35), 0)), g)
+    filho(texto(nome + "t", (c[0], c[1] - 0.1, c[2]), corpo, tam * 1.35, letra), g)
+    return g
+
+
+# ---------------------------------------------------------------- objetos simples
+def cx(nome, c, t, cor, **kw):
+    return B.caixa(nome, c, t, cor, **kw)
+
+
+def grupo(nome, loc=(0, 0, 0), rot=(0, 0, 0)):
+    return B.vazio(nome, loc, tuple(rad(a) for a in rot))
+
+
+def filho(o, pai):
+    bpy.context.view_layer.update()
+    mw = o.matrix_world.copy(); o.parent = pai; o.matrix_world = mw
+    return o
+
+
+def esfera(nome, c, r, cor, emit=0.0, rough=0.5, seg=24):
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=r, location=c, segments=seg, ring_count=seg // 2)
+    o = bpy.context.active_object; o.name = nome
+    o.data.materials.append(B.mat(cor, rough, emit))
+    bpy.ops.object.shade_smooth()
+    return o
+
+
+def cilindro(nome, c, r, h, cor, rot=(0, 0, 0), emit=0.0, rough=0.5):
+    bpy.ops.mesh.primitive_cylinder_add(radius=r, depth=h, location=c, rotation=tuple(rad(a) for a in rot), vertices=24)
+    o = bpy.context.active_object; o.name = nome
+    o.data.materials.append(B.mat(cor, rough, emit))
+    return o
+
+
+_FONTE = None
+
+
+def texto(nome, c, corpo, tam=0.5, cor=(20, 20, 25), rot=(90, 0, 0), emit=0.0, extr=0.03):
+    global _FONTE
+    if _FONTE is None:
+        _FONTE = bpy.data.fonts.load(FONTE)
+    bpy.ops.object.text_add(location=c, rotation=tuple(rad(a) for a in rot))
+    o = bpy.context.active_object; o.name = nome
+    o.data.body = corpo; o.data.font = _FONTE; o.data.size = tam
+    o.data.align_x = "CENTER"; o.data.align_y = "CENTER"; o.data.extrude = extr
+    o.data.materials.append(B.mat(cor, 0.5, emit))
+    return o
+
+
+def placa(nome, c, corpo, larg=3.0, alt=1.2, fundo=(30, 120, 70), letra=(250, 250, 250), poste=True, tam=0.38):
+    g = grupo(nome, c)
+    filho(cx(f"{nome}_f", (c[0], c[1], c[2]), (larg, 0.1, alt), fundo, bisel=0.04), g)
+    filho(texto(f"{nome}_t", (c[0], c[1] - 0.07, c[2]), corpo, tam, letra), g)
+    if poste:
+        filho(cx(f"{nome}_p", (c[0], c[1] + 0.08, c[2] / 2 - alt / 4), (0.15, 0.15, c[2] - alt / 2), (120, 120, 125)), g)
+    return g
+
+
+def pacote(nome, c, s=1.0, cor=(190, 145, 95)):
+    g = grupo(nome, c)
+    filho(cx(nome + "a", c, (0.9 * s, 0.7 * s, 0.6 * s), cor, bisel=0.03), g)
+    filho(cx(nome + "b", (c[0], c[1], c[2] + 0.001), (0.2 * s, 0.72 * s, 0.62 * s), (230, 210, 150), bisel=0.01), g)
+    return g
+
+
+def presente(nome, c, s=1.0, cor=(220, 50, 60), fita=(250, 215, 60)):
+    g = grupo(nome, c)
+    filho(cx(nome + "a", c, (s, s, s * 0.8), cor, bisel=0.04), g)
+    filho(cx(nome + "b", c, (s * 0.22, s * 1.02, s * 0.82), fita, bisel=0.01), g)
+    filho(cx(nome + "c", c, (s * 1.02, s * 0.22, s * 0.82), fita, bisel=0.01), g)
+    filho(cx(nome + "d", (c[0], c[1], c[2] + s * 0.5), (s * 0.4, s * 0.2, s * 0.2), fita, bisel=0.05), g)
+    return g
+
+
+def sofa(nome, c, cor=(150, 90, 70), larg=4.0):
+    g = grupo(nome, c)
+    x, y, z = c
+    filho(cx(nome + "a", (x, y, z + 0.45), (larg, 1.4, 0.6), cor, bisel=0.1), g)
+    filho(cx(nome + "b", (x, y + 0.6, z + 1.1), (larg, 0.35, 1.2), cor, bisel=0.1), g)
+    for s in (-1, 1):
+        filho(cx(nome + f"c{s}", (x + s * (larg / 2 - 0.2), y, z + 0.8), (0.4, 1.4, 0.8), cor, bisel=0.1), g)
+    return g
+
+
+def mesa(nome, c, larg=3.0, prof=1.6, cor=(170, 120, 80), toalha=None):
+    g = grupo(nome, c)
+    x, y, z = c
+    filho(cx(nome + "t", (x, y, z + 1.1), (larg, prof, 0.12), toalha or cor, bisel=0.03), g)
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            filho(cx(nome + f"p{sx}{sy}", (x + sx * (larg / 2 - 0.15), y + sy * (prof / 2 - 0.15), z + 0.55),
+                     (0.14, 0.14, 1.1), cor), g)
+    return g
+
+
+def haltere(nome, c, s=1.0, rot=(0, 0, 0)):
+    g = grupo(nome, c)
+    x, y, z = c
+    filho(cilindro(nome + "b", c, 0.08 * s, 2.0 * s, (170, 170, 175), rot=(0, 90, 0), rough=0.3), g)
+    for k in (-1, 1):
+        filho(cilindro(nome + f"p{k}", (x + k * 0.85 * s, y, z), 0.45 * s, 0.25 * s, (40, 40, 45), rot=(0, 90, 0)), g)
+        filho(cilindro(nome + f"q{k}", (x + k * 0.62 * s, y, z), 0.38 * s, 0.2 * s, (40, 40, 45), rot=(0, 90, 0)), g)
+    g.rotation_euler = tuple(rad(a) for a in rot)
+    return g
+
+
+def arvore(nome, c, s=1.0, cor=(60, 150, 70)):
+    g = grupo(nome, c)
+    x, y, z = c
+    filho(cx(nome + "t", (x, y, z + 0.6 * s), (0.4 * s, 0.4 * s, 1.2 * s), (110, 75, 45)), g)
+    filho(cx(nome + "c", (x, y, z + 2.0 * s), (1.8 * s, 1.8 * s, 1.8 * s), cor, bisel=0.15), g)
+    return g
+
+
+def pinheiro(nome, c, s=1.0):
+    g = grupo(nome, c)
+    x, y, z = c
+    filho(cx(nome + "t", (x, y, z + 0.3 * s), (0.4 * s, 0.4 * s, 0.6 * s), (110, 75, 45)), g)
+    for i, (w_, h_) in enumerate(((2.2, 0.9), (1.7, 0.8), (1.2, 0.7), (0.7, 0.6))):
+        filho(cx(nome + f"n{i}", (x, y, z + (0.9 + i * 0.75) * s), (w_ * s, w_ * s, h_ * s), (40, 130, 70), bisel=0.08), g)
+    filho(cx(nome + "e", (x, y, z + 3.8 * s), (0.4 * s, 0.15 * s, 0.4 * s), (250, 215, 60), emit=1.0), g)
+    r = random.Random(5)
+    for i in range(10):
+        a = r.uniform(0, 6.28); hh = r.uniform(0.9, 3.0); rr = (2.3 - hh * 0.55) / 2 * s
+        filho(esfera(nome + f"b{i}", (x + math.cos(a) * rr, y + math.sin(a) * rr - 0.05, z + hh * s), 0.12 * s,
+                     r.choice([(230, 50, 50), (250, 210, 60), (80, 140, 240)]), emit=0.6, seg=12), g)
+    return g
+
+
+def onibus(nome, c, cor=(240, 190, 40), giro=0.0, numero="47"):
+    """Ônibus blocado; frente para -Y com giro 0."""
+    g = grupo(nome, c)
+    x, y, z = c
+    filho(cx(nome + "c", (x, y, z + 1.9), (2.6, 10.0, 2.8), cor, bisel=0.15), g)
+    for i in range(5):
+        for s in (-1, 1):
+            filho(cx(nome + f"j{i}{s}", (x + s * 1.31, y - 3.6 + i * 1.8, z + 2.4), (0.05, 1.4, 1.0), (40, 60, 80),
+                     rough=0.1), g)
+    filho(cx(nome + "pb", (x, y - 5.01, z + 2.4), (2.2, 0.05, 1.3), (40, 60, 80), rough=0.1), g)
+    filho(cx(nome + "ld", (x, y - 5.02, z + 3.35), (1.6, 0.05, 0.4), (20, 20, 20)), g)
+    filho(texto(nome + "n", (x, y - 5.07, z + 3.35), numero, 0.35, (255, 160, 30), emit=2.0), g)
+    for sy in (-3.3, 3.3):
+        for s in (-1, 1):
+            filho(cilindro(nome + f"r{sy}{s}", (x + s * 1.3, y + sy, z + 0.55), 0.55, 0.4, (25, 25, 28), rot=(0, 90, 0)), g)
+    g.rotation_euler.z = rad(giro)
+    return g
+
+
+def carro(nome, c, cor=(220, 60, 60), giro=0.0, taxi=False):
+    g = grupo(nome, c)
+    x, y, z = c
+    filho(cx(nome + "c", (x, y, z + 0.75), (1.9, 3.8, 0.9), cor, bisel=0.12), g)
+    filho(cx(nome + "t", (x, y + 0.2, z + 1.45), (1.6, 2.0, 0.6), (60, 80, 100), rough=0.1), g)
+    if taxi:
+        filho(cx(nome + "tx", (x, y + 0.2, z + 1.9), (0.7, 0.3, 0.3), (250, 250, 250), emit=0.8), g)
+    for sy in (-1.2, 1.2):
+        for s in (-1, 1):
+            filho(cilindro(nome + f"r{sy}{s}", (x + s * 0.95, y + sy, z + 0.4), 0.4, 0.3, (25, 25, 28), rot=(0, 90, 0)), g)
+    g.rotation_euler.z = rad(giro)
+    return g
+
+
+def sol_bola(nome, c, r=2.0, cor=(255, 200, 60), emit=3.0):
+    return esfera(nome, c, r, cor, emit=emit, seg=32)
+
+
+def gotas(ctx, centro, n=80, larg=3.0, alt=5.5, cor=(170, 200, 255)):
+    lst = []
+    r = random.Random(3)
+    for i in range(n):
+        g = cx(f"gota{i}", (0, 0, -50), (0.025, 0.025, 0.4), cor, bisel=0, rough=0.1, emit=0.6)
+        g.visible_shadow = False
+        lst.append((g, r.uniform(-larg, larg), r.uniform(-larg / 3, larg / 3), r.random()))
+    ctx["gotas"] = (lst, centro, alt)
+    return lst
+
+
+def gotas_posar(ctx, t, vel=1.6):
+    lst, c, alt = ctx["gotas"]
+    for g, x, y, f in lst:
+        z = alt - ((t * vel + f) % 1.0) * alt
+        g.location = (c[0] + x, c[1] + y, c[2] + z)
+
+
+def particulas(ctx, nome, n, cor, tam=0.25, area=(6, 4, 8), centro=(0, 0, 0), emit=0.5):
+    lst = []
+    r = random.Random(11)
+    for i in range(n):
+        o = cx(f"{nome}{i}", (0, 0, -50), (tam, tam, tam), cor, bisel=0.02, emit=emit)
+        lst.append((o, r.uniform(-area[0] / 2, area[0] / 2), r.uniform(-area[1] / 2, area[1] / 2), r.random(),
+                    r.uniform(0, 6.28)))
+    ctx[nome] = (lst, centro, area)
+    return lst
+
+
+def particulas_cair(ctx, nome, t, vel=0.5):
+    lst, c, area = ctx[nome]
+    for o, x, y, f, a in lst:
+        z = area[2] - ((t * vel + f) % 1.0) * area[2]
+        o.location = (c[0] + x + 0.2 * math.sin(t * 2 + a), c[1] + y, c[2] + z)
+        o.rotation_euler = (t * 2 + a, t * 3 + a, 0)
+
+
+# ---------------------------------------------------------------- cenários
+def rua():
+    B.cenario()
+
+
+def chao(cor=(120, 190, 90), tam=80):
+    cx("chao", (0, 0, -0.05), (tam, tam, 0.1), cor, bisel=0, rough=0.9)
+
+
+def comodo(parede=(240, 225, 200), piso=(190, 150, 110), larg=14, prof=10, alt=6, janela=True, porta=True,
+           rodape=(150, 110, 80), luz=350):
+    """Cômodo sem teto e sem parede da frente (câmera em -Y). Fundo em y = prof/2."""
+    cx("piso", (0, 0, -0.05), (larg + 2, prof + 6, 0.1), piso, bisel=0, rough=0.7)
+    cx("fundo", (0, prof / 2, alt / 2), (larg, 0.3, alt), parede, bisel=0, rough=0.9)
+    for s in (-1, 1):
+        cx(f"lado{s}", (s * larg / 2, 0, alt / 2), (0.3, prof, alt), parede, bisel=0, rough=0.9)
+    cx("rodape", (0, prof / 2 - 0.16, 0.15), (larg, 0.05, 0.3), rodape, bisel=0)
+    bg = bpy.context.scene.world.node_tree.nodes["Background"].inputs["Strength"]
+    bg.default_value *= 0.55
+    if janela:
+        cx("jan", (3.2, prof / 2 - 0.17, 3.3), (2.6, 0.06, 2.0), (170, 215, 255), rough=0.1, emit=0.6)
+        cx("janm", (3.2, prof / 2 - 0.2, 3.3), (2.8, 0.04, 0.12), (250, 250, 250))
+        cx("janv", (3.2, prof / 2 - 0.2, 3.3), (0.12, 0.04, 2.2), (250, 250, 250))
+    if porta:
+        cx("porta", (-4.2, prof / 2 - 0.18, 1.6), (1.6, 0.08, 3.2), (140, 95, 60), bisel=0.03)
+        cx("macaneta", (-3.65, prof / 2 - 0.25, 1.6), (0.15, 0.1, 0.15), (230, 200, 80))
+    # luz de teto suave
+    lz = bpy.data.lights.new("teto", "AREA"); lz.energy = luz; lz.size = 8
+    o = bpy.data.objects.new("teto", lz); bpy.context.scene.collection.objects.link(o)
+    o.location = (0, -1, alt + 3)
+
+
+def quintal(muro=(225, 215, 195)):
+    chao((115, 185, 85))
+    cx("piso_q", (0, 0, 0.0), (12, 10, 0.12), (200, 170, 140), bisel=0, rough=0.8)
+    cx("muro", (0, 7, 1.2), (30, 0.4, 2.4), muro, bisel=0.05)
+    for i in range(-3, 4):
+        arvore(f"arv{i}", (i * 4.5, 10, 0), s=1.3)
+
+
+def estrada(km=None):
+    chao((125, 185, 90), 400)
+    cx("asfalto", (0, 60, 0.01), (6, 300, 0.1), (75, 80, 92), bisel=0, rough=0.8)
+    for i in range(60):
+        cx(f"fx{i}", (0, -20 + i * 5, 0.07), (0.25, 2.0, 0.02), (245, 245, 245), bisel=0)
+    for i in range(8):
+        for s in (-1, 1):
+            arvore(f"ae{i}{s}", (s * (8 + (i * 7) % 5), 5 + i * 14, 0), s=1.2 + (i % 3) * 0.2)
+    for i, x in enumerate((-60, -30, 0, 35, 70)):
+        cx(f"morro{i}", (x, 200, 6), (40, 30, 24), (95, 150, 105), bisel=2.0, rough=0.9)
+
+
+def ponto(numero="47"):
+    rua()
+    x, y = 3.4, -1.0
+    cx("pt_teto", (x, y, 3.3), (1.6, 4.2, 0.15), (70, 110, 160), bisel=0.03)
+    cx("pt_fundo", (x + 0.75, y, 1.8), (0.08, 4.0, 2.6), (180, 220, 240), rough=0.1)
+    cx("pt_banco", (x + 0.4, y, 0.75), (0.6, 3.0, 0.12), (140, 100, 60))
+    cx("pt_poste", (x - 0.7, y - 2.3, 1.8), (0.12, 0.12, 3.6), (120, 120, 125))
+    cx("pt_placa", (x - 0.7, y - 2.3, 3.6), (0.1, 0.9, 0.9), (30, 110, 190))
+    texto("pt_num", (x - 0.77, y - 2.3, 3.6), numero, 0.45, (255, 255, 255), rot=(90, 0, -90), emit=0.5)
+
+
+# ---------------------------------------------------------------- render
+def carregar(ep):
+    p = os.path.join("episodios", ep, "cenas", f"cena_{ep}.py")
+    spec = importlib.util.spec_from_file_location(f"cena_{ep}", p)
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    return m
+
+
+def render_cena(ep, cena, fps, saida_dir, quadro_t=None):
+    ctx = cena["montar"]()
+    pos = cena.get("posar")
+    dur = cena["dur"]
+    if quadro_t is not None:
+        if pos:
+            pos(ctx, quadro_t, min(1.0, quadro_t / dur))
+        out = os.path.abspath(os.path.join(saida_dir, f"teste_c{cena['n']:02d}.png"))
+        bpy.context.scene.render.filepath = out
+        bpy.ops.render.render(write_still=True)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", out, "-vf", f"scale={W}:{H}:flags=lanczos", out + ".png"],
+                       check=True)
+        os.replace(out + ".png", out)
+        return out
+    d = tempfile.mkdtemp(prefix=f"{ep}c{cena['n']}_")
+    n = max(2, int(math.ceil(dur * fps)))
+    t0 = time.time()
+    for i in range(n):
+        t = i / fps
+        if pos:
+            pos(ctx, t, min(1.0, t / dur))
+        bpy.context.scene.render.filepath = os.path.join(d, f"f_{i:05d}.png")
+        bpy.ops.render.render(write_still=True)
+    clip = os.path.join(saida_dir, f"c{cena['n']:02d}.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", os.path.join(d, "f_%05d.png"),
+                    "-vf", f"scale={W}:{H}:flags=lanczos,fps=30", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18",
+                    "-movflags", "+faststart", clip], check=True)
+    shutil.rmtree(d, ignore_errors=True)
+    info = {"cena": cena["n"], "frase": cena["frase"], "dur_s": dur, "quadros": n, "fps_render": fps,
+            "seg_por_quadro": round((time.time() - t0) / n, 2), "arquivo": clip}
+    json.dump(info, open(clip.replace(".mp4", ".json"), "w"), ensure_ascii=False, indent=1)
+    return clip
+
+
+if __name__ == "__main__":
+    a = argparse.ArgumentParser()
+    a.add_argument("ep"); a.add_argument("--amostras", type=int, default=8); a.add_argument("--fps", type=int, default=15)
+    a.add_argument("--so", type=int); a.add_argument("--quadro", type=int); a.add_argument("--t", type=float, default=1.0)
+    a.add_argument("--refazer", action="store_true")
+    a = a.parse_args()
+    os.environ["AMOSTRAS"] = str(a.amostras)
+    m = carregar(a.ep)
+    saida = os.path.join("episodios", a.ep, "cenas")
+    for c in m.CENAS():
+        if a.quadro is not None:
+            if c["n"] == a.quadro:
+                print(render_cena(a.ep, c, a.fps, saida, quadro_t=a.t))
+            continue
+        if a.so is not None and c["n"] != a.so:
+            continue
+        alvo = os.path.join(saida, f"c{c['n']:02d}.mp4")
+        if os.path.exists(alvo) and not a.refazer:
+            print("já existe", alvo); continue
+        print(time.strftime("%H:%M:%S"), a.ep, "cena", c["n"], "dur", c["dur"], flush=True)
+        render_cena(a.ep, c, a.fps, saida)
+        print(time.strftime("%H:%M:%S"), "ok", alvo, flush=True)

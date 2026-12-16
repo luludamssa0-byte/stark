@@ -1,0 +1,131 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H00140F0F,&H64000000,0,0,0,0,100,100,0,0,1,8,2,2,90,90,470,1
+Style: W,Inter ExtraBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.07,0:00:00.41,K,,0,0,0,,{\c&H28DEFF&}Nessa{\c&HFFFFFF&} cidade,
+Dialogue: 1,0:00:00.41,0:00:01.23,K,,0,0,0,,Nessa {\c&H28DEFF&}cidade,{\c&HFFFFFF&}
+Dialogue: 1,0:00:01.23,0:00:01.44,K,,0,0,0,,{\c&H28DEFF&}quem{\c&HFFFFFF&} fala "tô chegando" empurra
+Dialogue: 1,0:00:01.44,0:00:01.96,K,,0,0,0,,quem {\c&H28DEFF&}fala{\c&HFFFFFF&} "tô chegando" empurra
+Dialogue: 1,0:00:01.96,0:00:02.30,K,,0,0,0,,quem fala {\c&H28DEFF&}"tô{\c&HFFFFFF&} chegando" empurra
+Dialogue: 1,0:00:02.30,0:00:03.33,K,,0,0,0,,quem fala "tô {\c&H28DEFF&}chegando"{\c&HFFFFFF&} empurra
+Dialogue: 1,0:00:03.33,0:00:03.80,K,,0,0,0,,quem fala "tô chegando" {\c&H28DEFF&}empurra{\c&HFFFFFF&}
+Dialogue: 1,0:00:03.80,0:00:03.94,K,,0,0,0,,{\c&H28DEFF&}a{\c&HFFFFFF&} rua um quarteirão pra
+Dialogue: 1,0:00:03.94,0:00:04.37,K,,0,0,0,,a {\c&H28DEFF&}rua{\c&HFFFFFF&} um quarteirão pra
+Dialogue: 1,0:00:04.37,0:00:04.67,K,,0,0,0,,a rua {\c&H28DEFF&}um{\c&HFFFFFF&} quarteirão pra
+Dialogue: 1,0:00:04.67,0:00:05.32,K,,0,0,0,,a rua um {\c&H28DEFF&}quarteirão{\c&HFFFFFF&} pra
+Dialogue: 1,0:00:05.32,0:00:05.52,K,,0,0,0,,a rua um quarteirão {\c&H28DEFF&}pra{\c&HFFFFFF&}
+Dialogue: 1,0:00:05.52,0:00:06.56,K,,0,0,0,,{\c&H28DEFF&}frente.{\c&HFFFFFF&}
+Dialogue: 1,0:00:07.18,0:00:07.24,K,,0,0,0,,{\c&H28DEFF&}Eu{\c&HFFFFFF&} sou o Caio,
+Dialogue: 1,0:00:07.24,0:00:07.44,K,,0,0,0,,Eu {\c&H28DEFF&}sou{\c&HFFFFFF&} o Caio,
+Dialogue: 1,0:00:07.44,0:00:07.57,K,,0,0,0,,Eu sou {\c&H28DEFF&}o{\c&HFFFFFF&} Caio,
+Dialogue: 1,0:00:07.57,0:00:08.36,K,,0,0,0,,Eu sou o {\c&H28DEFF&}Caio,{\c&HFFFFFF&}
+Dialogue: 1,0:00:08.36,0:00:08.44,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} a minha amiga Bia
+Dialogue: 1,0:00:08.44,0:00:08.51,K,,0,0,0,,e {\c&H28DEFF&}a{\c&HFFFFFF&} minha amiga Bia
+Dialogue: 1,0:00:08.51,0:00:08.69,K,,0,0,0,,e a {\c&H28DEFF&}minha{\c&HFFFFFF&} amiga Bia
+Dialogue: 1,0:00:08.69,0:00:09.04,K,,0,0,0,,e a minha {\c&H28DEFF&}amiga{\c&HFFFFFF&} Bia
+Dialogue: 1,0:00:09.04,0:00:09.48,K,,0,0,0,,e a minha amiga {\c&H28DEFF&}Bia{\c&HFFFFFF&}
+Dialogue: 1,0:00:09.48,0:00:09.84,K,,0,0,0,,{\c&H28DEFF&}fala{\c&HFFFFFF&} "tô chegando" desde dois
+Dialogue: 1,0:00:09.84,0:00:10.22,K,,0,0,0,,fala {\c&H28DEFF&}"tô{\c&HFFFFFF&} chegando" desde dois
+Dialogue: 1,0:00:10.22,0:00:11.17,K,,0,0,0,,fala "tô {\c&H28DEFF&}chegando"{\c&HFFFFFF&} desde dois
+Dialogue: 1,0:00:11.17,0:00:11.50,K,,0,0,0,,fala "tô chegando" {\c&H28DEFF&}desde{\c&HFFFFFF&} dois
+Dialogue: 1,0:00:11.50,0:00:11.80,K,,0,0,0,,fala "tô chegando" desde {\c&H28DEFF&}dois{\c&HFFFFFF&}
+Dialogue: 1,0:00:11.80,0:00:11.96,K,,0,0,0,,{\c&H28DEFF&}mil{\c&HFFFFFF&} e dezenove.
+Dialogue: 1,0:00:11.96,0:00:12.05,K,,0,0,0,,mil {\c&H28DEFF&}e{\c&HFFFFFF&} dezenove.
+Dialogue: 1,0:00:12.05,0:00:13.00,K,,0,0,0,,mil e {\c&H28DEFF&}dezenove.{\c&HFFFFFF&}
+Dialogue: 1,0:00:13.55,0:00:13.66,K,,0,0,0,,{\c&H28DEFF&}Quando{\c&HFFFFFF&} ela digita,
+Dialogue: 1,0:00:13.66,0:00:13.92,K,,0,0,0,,Quando {\c&H28DEFF&}ela{\c&HFFFFFF&} digita,
+Dialogue: 1,0:00:13.92,0:00:14.76,K,,0,0,0,,Quando ela {\c&H28DEFF&}digita,{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.76,0:00:14.88,K,,0,0,0,,{\c&H28DEFF&}a{\c&HFFFFFF&} calçada vira esteira.
+Dialogue: 1,0:00:14.88,0:00:15.52,K,,0,0,0,,a {\c&H28DEFF&}calçada{\c&HFFFFFF&} vira esteira.
+Dialogue: 1,0:00:15.52,0:00:15.76,K,,0,0,0,,a calçada {\c&H28DEFF&}vira{\c&HFFFFFF&} esteira.
+Dialogue: 1,0:00:15.76,0:00:16.92,K,,0,0,0,,a calçada vira {\c&H28DEFF&}esteira.{\c&HFFFFFF&}
+Dialogue: 1,0:00:17.19,0:00:17.28,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} táxi até a esquina
+Dialogue: 1,0:00:17.28,0:00:17.58,K,,0,0,0,,O {\c&H28DEFF&}táxi{\c&HFFFFFF&} até a esquina
+Dialogue: 1,0:00:17.58,0:00:17.80,K,,0,0,0,,O táxi {\c&H28DEFF&}até{\c&HFFFFFF&} a esquina
+Dialogue: 1,0:00:17.80,0:00:17.87,K,,0,0,0,,O táxi até {\c&H28DEFF&}a{\c&HFFFFFF&} esquina
+Dialogue: 1,0:00:17.87,0:00:18.32,K,,0,0,0,,O táxi até a {\c&H28DEFF&}esquina{\c&HFFFFFF&}
+Dialogue: 1,0:00:18.32,0:00:18.61,K,,0,0,0,,{\c&H28DEFF&}sai{\c&HFFFFFF&} em doze parcelas.
+Dialogue: 1,0:00:18.61,0:00:18.77,K,,0,0,0,,sai {\c&H28DEFF&}em{\c&HFFFFFF&} doze parcelas.
+Dialogue: 1,0:00:18.77,0:00:19.05,K,,0,0,0,,sai em {\c&H28DEFF&}doze{\c&HFFFFFF&} parcelas.
+Dialogue: 1,0:00:19.05,0:00:20.58,K,,0,0,0,,sai em doze {\c&H28DEFF&}parcelas.{\c&HFFFFFF&}
+Dialogue: 1,0:00:20.85,0:00:21.04,K,,0,0,0,,{\c&H28DEFF&}Minha{\c&HFFFFFF&} mãe saiu pra padaria
+Dialogue: 1,0:00:21.04,0:00:21.36,K,,0,0,0,,Minha {\c&H28DEFF&}mãe{\c&HFFFFFF&} saiu pra padaria
+Dialogue: 1,0:00:21.36,0:00:21.70,K,,0,0,0,,Minha mãe {\c&H28DEFF&}saiu{\c&HFFFFFF&} pra padaria
+Dialogue: 1,0:00:21.70,0:00:21.82,K,,0,0,0,,Minha mãe saiu {\c&H28DEFF&}pra{\c&HFFFFFF&} padaria
+Dialogue: 1,0:00:21.82,0:00:22.43,K,,0,0,0,,Minha mãe saiu pra {\c&H28DEFF&}padaria{\c&HFFFFFF&}
+Dialogue: 1,0:00:22.43,0:00:22.72,K,,0,0,0,,{\c&H28DEFF&}em{\c&HFFFFFF&} março.
+Dialogue: 1,0:00:22.72,0:00:23.44,K,,0,0,0,,em {\c&H28DEFF&}março.{\c&HFFFFFF&}
+Dialogue: 1,0:00:23.44,0:00:23.90,K,,0,0,0,,{\c&H28DEFF&}Ainda{\c&HFFFFFF&} tá a caminho.
+Dialogue: 1,0:00:23.90,0:00:24.06,K,,0,0,0,,Ainda {\c&H28DEFF&}tá{\c&HFFFFFF&} a caminho.
+Dialogue: 1,0:00:24.06,0:00:24.15,K,,0,0,0,,Ainda tá {\c&H28DEFF&}a{\c&HFFFFFF&} caminho.
+Dialogue: 1,0:00:24.15,0:00:25.14,K,,0,0,0,,Ainda tá a {\c&H28DEFF&}caminho.{\c&HFFFFFF&}
+Dialogue: 1,0:00:25.37,0:00:25.43,K,,0,0,0,,{\c&H28DEFF&}A{\c&HFFFFFF&} prefeitura imprime mapa novo
+Dialogue: 1,0:00:25.43,0:00:26.06,K,,0,0,0,,A {\c&H28DEFF&}prefeitura{\c&HFFFFFF&} imprime mapa novo
+Dialogue: 1,0:00:26.06,0:00:26.49,K,,0,0,0,,A prefeitura {\c&H28DEFF&}imprime{\c&HFFFFFF&} mapa novo
+Dialogue: 1,0:00:26.49,0:00:26.89,K,,0,0,0,,A prefeitura imprime {\c&H28DEFF&}mapa{\c&HFFFFFF&} novo
+Dialogue: 1,0:00:26.89,0:00:27.29,K,,0,0,0,,A prefeitura imprime mapa {\c&H28DEFF&}novo{\c&HFFFFFF&}
+Dialogue: 1,0:00:27.29,0:00:27.52,K,,0,0,0,,{\c&H28DEFF&}de{\c&HFFFFFF&} hora em hora.
+Dialogue: 1,0:00:27.52,0:00:27.80,K,,0,0,0,,de {\c&H28DEFF&}hora{\c&HFFFFFF&} em hora.
+Dialogue: 1,0:00:27.80,0:00:27.93,K,,0,0,0,,de hora {\c&H28DEFF&}em{\c&HFFFFFF&} hora.
+Dialogue: 1,0:00:27.93,0:00:28.67,K,,0,0,0,,de hora em {\c&H28DEFF&}hora.{\c&HFFFFFF&}
+Dialogue: 1,0:00:28.96,0:00:29.07,K,,0,0,0,,{\c&H28DEFF&}Até{\c&HFFFFFF&} que um dia a
+Dialogue: 1,0:00:29.07,0:00:29.16,K,,0,0,0,,Até {\c&H28DEFF&}que{\c&HFFFFFF&} um dia a
+Dialogue: 1,0:00:29.16,0:00:29.29,K,,0,0,0,,Até que {\c&H28DEFF&}um{\c&HFFFFFF&} dia a
+Dialogue: 1,0:00:29.29,0:00:29.65,K,,0,0,0,,Até que um {\c&H28DEFF&}dia{\c&HFFFFFF&} a
+Dialogue: 1,0:00:29.65,0:00:29.85,K,,0,0,0,,Até que um dia {\c&H28DEFF&}a{\c&HFFFFFF&}
+Dialogue: 1,0:00:29.85,0:00:30.16,K,,0,0,0,,{\c&H28DEFF&}Bia{\c&HFFFFFF&} chegou na hora.
+Dialogue: 1,0:00:30.16,0:00:30.55,K,,0,0,0,,Bia {\c&H28DEFF&}chegou{\c&HFFFFFF&} na hora.
+Dialogue: 1,0:00:30.55,0:00:30.72,K,,0,0,0,,Bia chegou {\c&H28DEFF&}na{\c&HFFFFFF&} hora.
+Dialogue: 1,0:00:30.72,0:00:31.33,K,,0,0,0,,Bia chegou na {\c&H28DEFF&}hora.{\c&HFFFFFF&}
+Dialogue: 1,0:00:31.75,0:00:31.83,K,,0,0,0,,{\c&H28DEFF&}Os{\c&HFFFFFF&} vizinhos pararam pra ver.
+Dialogue: 1,0:00:31.83,0:00:32.33,K,,0,0,0,,Os {\c&H28DEFF&}vizinhos{\c&HFFFFFF&} pararam pra ver.
+Dialogue: 1,0:00:32.33,0:00:32.83,K,,0,0,0,,Os vizinhos {\c&H28DEFF&}pararam{\c&HFFFFFF&} pra ver.
+Dialogue: 1,0:00:32.83,0:00:32.99,K,,0,0,0,,Os vizinhos pararam {\c&H28DEFF&}pra{\c&HFFFFFF&} ver.
+Dialogue: 1,0:00:32.99,0:00:33.89,K,,0,0,0,,Os vizinhos pararam pra {\c&H28DEFF&}ver.{\c&HFFFFFF&}
+Dialogue: 1,0:00:34.23,0:00:34.44,K,,0,0,0,,{\c&H28DEFF&}Ela{\c&HFFFFFF&} tinha mandado "já cheguei"
+Dialogue: 1,0:00:34.44,0:00:34.62,K,,0,0,0,,Ela {\c&H28DEFF&}tinha{\c&HFFFFFF&} mandado "já cheguei"
+Dialogue: 1,0:00:34.62,0:00:35.25,K,,0,0,0,,Ela tinha {\c&H28DEFF&}mandado{\c&HFFFFFF&} "já cheguei"
+Dialogue: 1,0:00:35.25,0:00:35.61,K,,0,0,0,,Ela tinha mandado {\c&H28DEFF&}"já{\c&HFFFFFF&} cheguei"
+Dialogue: 1,0:00:35.61,0:00:36.42,K,,0,0,0,,Ela tinha mandado "já {\c&H28DEFF&}cheguei"{\c&HFFFFFF&}
+Dialogue: 1,0:00:36.42,0:00:36.68,K,,0,0,0,,{\c&H28DEFF&}antes{\c&HFFFFFF&} de sair de casa.
+Dialogue: 1,0:00:36.68,0:00:36.79,K,,0,0,0,,antes {\c&H28DEFF&}de{\c&HFFFFFF&} sair de casa.
+Dialogue: 1,0:00:36.79,0:00:37.11,K,,0,0,0,,antes de {\c&H28DEFF&}sair{\c&HFFFFFF&} de casa.
+Dialogue: 1,0:00:37.11,0:00:37.29,K,,0,0,0,,antes de sair {\c&H28DEFF&}de{\c&HFFFFFF&} casa.
+Dialogue: 1,0:00:37.29,0:00:38.21,K,,0,0,0,,antes de sair de {\c&H28DEFF&}casa.{\c&HFFFFFF&}
+Dialogue: 1,0:00:38.55,0:00:38.77,K,,0,0,0,,{\c&H28DEFF&}Aí{\c&HFFFFFF&} todas as ruas da
+Dialogue: 1,0:00:38.77,0:00:39.43,K,,0,0,0,,Aí {\c&H28DEFF&}todas{\c&HFFFFFF&} as ruas da
+Dialogue: 1,0:00:39.43,0:00:39.59,K,,0,0,0,,Aí todas {\c&H28DEFF&}as{\c&HFFFFFF&} ruas da
+Dialogue: 1,0:00:39.59,0:00:39.88,K,,0,0,0,,Aí todas as {\c&H28DEFF&}ruas{\c&HFFFFFF&} da
+Dialogue: 1,0:00:39.88,0:00:40.01,K,,0,0,0,,Aí todas as ruas {\c&H28DEFF&}da{\c&HFFFFFF&}
+Dialogue: 1,0:00:40.01,0:00:40.56,K,,0,0,0,,{\c&H28DEFF&}cidade{\c&HFFFFFF&} chegaram na casa dela.
+Dialogue: 1,0:00:40.56,0:00:41.11,K,,0,0,0,,cidade {\c&H28DEFF&}chegaram{\c&HFFFFFF&} na casa dela.
+Dialogue: 1,0:00:41.11,0:00:41.29,K,,0,0,0,,cidade chegaram {\c&H28DEFF&}na{\c&HFFFFFF&} casa dela.
+Dialogue: 1,0:00:41.29,0:00:41.69,K,,0,0,0,,cidade chegaram na {\c&H28DEFF&}casa{\c&HFFFFFF&} dela.
+Dialogue: 1,0:00:41.69,0:00:42.61,K,,0,0,0,,cidade chegaram na casa {\c&H28DEFF&}dela.{\c&HFFFFFF&}
+Dialogue: 1,0:00:43.00,0:00:43.25,K,,0,0,0,,{\c&H28DEFF&}Agora{\c&HFFFFFF&} a gente mora no
+Dialogue: 1,0:00:43.25,0:00:43.35,K,,0,0,0,,Agora {\c&H28DEFF&}a{\c&HFFFFFF&} gente mora no
+Dialogue: 1,0:00:43.35,0:00:43.69,K,,0,0,0,,Agora a {\c&H28DEFF&}gente{\c&HFFFFFF&} mora no
+Dialogue: 1,0:00:43.69,0:00:44.07,K,,0,0,0,,Agora a gente {\c&H28DEFF&}mora{\c&HFFFFFF&} no
+Dialogue: 1,0:00:44.07,0:00:44.23,K,,0,0,0,,Agora a gente mora {\c&H28DEFF&}no{\c&HFFFFFF&}
+Dialogue: 1,0:00:44.23,0:00:44.63,K,,0,0,0,,{\c&H28DEFF&}quintal{\c&HFFFFFF&} da Bia.
+Dialogue: 1,0:00:44.63,0:00:44.81,K,,0,0,0,,quintal {\c&H28DEFF&}da{\c&HFFFFFF&} Bia.
+Dialogue: 1,0:00:44.81,0:00:45.45,K,,0,0,0,,quintal da {\c&H28DEFF&}Bia.{\c&HFFFFFF&}
+Dialogue: 1,0:00:45.84,0:00:45.90,K,,0,0,0,,{\c&H28DEFF&}E{\c&HFFFFFF&} o seu "tô chegando",
+Dialogue: 1,0:00:45.90,0:00:46.08,K,,0,0,0,,E {\c&H28DEFF&}o{\c&HFFFFFF&} seu "tô chegando",
+Dialogue: 1,0:00:46.08,0:00:46.58,K,,0,0,0,,E o {\c&H28DEFF&}seu{\c&HFFFFFF&} "tô chegando",
+Dialogue: 1,0:00:46.58,0:00:46.88,K,,0,0,0,,E o seu {\c&H28DEFF&}"tô{\c&HFFFFFF&} chegando",
+Dialogue: 1,0:00:46.88,0:00:47.64,K,,0,0,0,,E o seu "tô {\c&H28DEFF&}chegando",{\c&HFFFFFF&}
+Dialogue: 1,0:00:47.64,0:00:48.23,K,,0,0,0,,{\c&H28DEFF&}empurra{\c&HFFFFFF&} quantos quarteirões?
+Dialogue: 1,0:00:48.23,0:00:48.61,K,,0,0,0,,empurra {\c&H28DEFF&}quantos{\c&HFFFFFF&} quarteirões?
+Dialogue: 1,0:00:48.61,0:00:49.83,K,,0,0,0,,empurra quantos {\c&H28DEFF&}quarteirões?{\c&HFFFFFF&}
+Dialogue: 1,0:00:49.83,0:00:50.46,K,,0,0,0,,{\c&H28DEFF&}Comenta{\c&HFFFFFF&} aí.
+Dialogue: 1,0:00:50.46,0:00:50.80,K,,0,0,0,,Comenta {\c&H28DEFF&}aí.{\c&HFFFFFF&}

@@ -1,0 +1,69 @@
+{
+ "id": "EP08",
+ "titulo": "O sol espera a carne do churrasco",
+ "regra": "Nessa cidade, o sol só se põe quando o tio fala que a carne tá no ponto.",
+ "disparador": "Tio Juarez",
+ "frases": [
+  [
+   "gancho",
+   "mysterious",
+   "Nessa cidade, o sol só se põe quando o tio fala que a carne tá no ponto."
+  ],
+  [
+   "apresentacao",
+   "sighs",
+   "Eu sou o Caio, e o Tio Juarez nunca acha que a carne tá no ponto."
+  ],
+  [
+   "apresentacao",
+   "flatly",
+   "O último domingo durou quarenta horas."
+  ],
+  [
+   "escalada",
+   "sarcastic",
+   "O açougue vende fiado: paga quando escurecer."
+  ],
+  [
+   "escalada",
+   "whispers",
+   "Minha prima fez aniversário duas vezes no mesmo almoço."
+  ],
+  [
+   "escalada",
+   "flatly",
+   "O guarda-noturno da cidade nunca viu uma noite."
+  ],
+  [
+   "virada",
+   "suspenseful",
+   "Até que um dia o Tio Juarez virou vegetariano."
+  ],
+  [
+   "virada",
+   "tense",
+   "Sem carne, sem ponto, sem noite."
+  ],
+  [
+   "virada",
+   "nervous",
+   "Corri pra ver a grelha."
+  ],
+  [
+   "climax",
+   "surprised",
+   "Ele tava assando abobrinha."
+  ],
+  [
+   "desfecho",
+   "laughs",
+   "E abobrinha nunca fica no ponto. Faz três semanas que é domingo."
+  ],
+  [
+   "cta",
+   "friendly",
+   "E na sua família, o churrasco acaba que horas? Comenta aí."
+  ]
+ ],
+ "palavras": 110
+}

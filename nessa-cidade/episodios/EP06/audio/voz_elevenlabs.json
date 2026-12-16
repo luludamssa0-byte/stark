@@ -1,0 +1,777 @@
+{
+ "episodio": "EP06",
+ "servico": "ElevenLabs",
+ "voz": "Fabio Oliveira - Deep Portuguese",
+ "voice_id": "Dps47AVoFamqqkDShRDS",
+ "modelo": "eleven_v3",
+ "flow_id": "GRPUpkBpqRtSgFF2RZXR",
+ "generation_id": "iHUHo5RJOZpG0bEKkPyn",
+ "historyItemId": "JuoQastlDI94OqZ08dwg",
+ "duracao_s": 57.44,
+ "creditos": 745,
+ "gerado_em": "2026-12-14 17:41-17:43 UTC",
+ "words": [
+  {
+   "text": "[mysterious]",
+   "type": "word",
+   "start": 0,
+   "end": 0.12
+  },
+  {
+   "text": "Nessa",
+   "type": "word",
+   "start": 0.14,
+   "end": 0.32
+  },
+  {
+   "text": "cidade,",
+   "type": "word",
+   "start": 0.423,
+   "end": 1.44
+  },
+  {
+   "text": "quando",
+   "type": "word",
+   "start": 1.463,
+   "end": 1.6
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 1.64,
+   "end": 1.68
+  },
+  {
+   "text": "mãe",
+   "type": "word",
+   "start": 1.74,
+   "end": 1.92
+  },
+  {
+   "text": "fala",
+   "type": "word",
+   "start": 2,
+   "end": 2.4
+  },
+  {
+   "text": "\"na",
+   "type": "word",
+   "start": 2.6,
+   "end": 2.96
+  },
+  {
+   "text": "volta",
+   "type": "word",
+   "start": 3.027,
+   "end": 3.36
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 3.4,
+   "end": 3.44
+  },
+  {
+   "text": "gente",
+   "type": "word",
+   "start": 3.467,
+   "end": 3.6
+  },
+  {
+   "text": "conversa\",",
+   "type": "word",
+   "start": 3.67,
+   "end": 4.4
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "text": "caminho",
+   "type": "word",
+   "start": 4.88,
+   "end": 5.28
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 5.307,
+   "end": 5.36
+  },
+  {
+   "text": "casa",
+   "type": "word",
+   "start": 5.472,
+   "end": 5.92
+  },
+  {
+   "text": "estica.",
+   "type": "word",
+   "start": 6.08,
+   "end": 6.96
+  },
+  {
+   "text": "[nervous]",
+   "type": "word",
+   "start": 7.48,
+   "end": 8.128
+  },
+  {
+   "text": "Eu",
+   "type": "word",
+   "start": 8.139,
+   "end": 8.16
+  },
+  {
+   "text": "sou",
+   "type": "word",
+   "start": 8.22,
+   "end": 8.4
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 8.44,
+   "end": 8.48
+  },
+  {
+   "text": "Caio,",
+   "type": "word",
+   "start": 8.587,
+   "end": 8.96
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 9.24,
+   "end": 9.52
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 9.58,
+   "end": 9.64
+  },
+  {
+   "text": "minha",
+   "type": "word",
+   "start": 9.66,
+   "end": 9.76
+  },
+  {
+   "text": "mãe",
+   "type": "word",
+   "start": 9.8,
+   "end": 9.92
+  },
+  {
+   "text": "falou",
+   "type": "word",
+   "start": 9.96,
+   "end": 10.24
+  },
+  {
+   "text": "isso",
+   "type": "word",
+   "start": 10.288,
+   "end": 10.48
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 10.507,
+   "end": 10.56
+  },
+  {
+   "text": "mercado.",
+   "type": "word",
+   "start": 10.65,
+   "end": 11.72
+  },
+  {
+   "text": "[sighs]",
+   "type": "word",
+   "start": 11.94,
+   "end": 12.294
+  },
+  {
+   "text": "Cinco",
+   "type": "word",
+   "start": 12.301,
+   "end": 12.481
+  },
+  {
+   "text": "minutos",
+   "type": "word",
+   "start": 12.551,
+   "end": 13.041
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 13.068,
+   "end": 13.121
+  },
+  {
+   "text": "caminho.",
+   "type": "word",
+   "start": 13.181,
+   "end": 13.961
+  },
+  {
+   "text": "Durou",
+   "type": "word",
+   "start": 14.031,
+   "end": 14.481
+  },
+  {
+   "text": "três",
+   "type": "word",
+   "start": 14.593,
+   "end": 15.041
+  },
+  {
+   "text": "dias.",
+   "type": "word",
+   "start": 15.153,
+   "end": 15.681
+  },
+  {
+   "text": "[sarcastic]",
+   "type": "word",
+   "start": 16.241,
+   "end": 16.929
+  },
+  {
+   "text": "Abriram",
+   "type": "word",
+   "start": 16.937,
+   "end": 17.121
+  },
+  {
+   "text": "pousada",
+   "type": "word",
+   "start": 17.201,
+   "end": 17.681
+  },
+  {
+   "text": "na",
+   "type": "word",
+   "start": 17.734,
+   "end": 17.841
+  },
+  {
+   "text": "avenida",
+   "type": "word",
+   "start": 17.881,
+   "end": 18.401
+  },
+  {
+   "text": "só",
+   "type": "word",
+   "start": 18.534,
+   "end": 18.801
+  },
+  {
+   "text": "pra",
+   "type": "word",
+   "start": 18.861,
+   "end": 19.041
+  },
+  {
+   "text": "filho",
+   "type": "word",
+   "start": 19.108,
+   "end": 19.441
+  },
+  {
+   "text": "que",
+   "type": "word",
+   "start": 19.461,
+   "end": 19.521
+  },
+  {
+   "text": "fez",
+   "type": "word",
+   "start": 19.601,
+   "end": 19.841
+  },
+  {
+   "text": "arte.",
+   "type": "word",
+   "start": 19.937,
+   "end": 20.401
+  },
+  {
+   "text": "[flatly]",
+   "type": "word",
+   "start": 20.801,
+   "end": 21.207
+  },
+  {
+   "text": "A",
+   "type": "word",
+   "start": 21.246,
+   "end": 21.286
+  },
+  {
+   "text": "prefeitura",
+   "type": "word",
+   "start": 21.326,
+   "end": 21.846
+  },
+  {
+   "text": "colocou",
+   "type": "word",
+   "start": 21.886,
+   "end": 22.166
+  },
+  {
+   "text": "placa:",
+   "type": "word",
+   "start": 22.246,
+   "end": 22.726
+  },
+  {
+   "text": "próxima",
+   "type": "word",
+   "start": 22.856,
+   "end": 23.766
+  },
+  {
+   "text": "saída",
+   "type": "word",
+   "start": 23.846,
+   "end": 24.246
+  },
+  {
+   "text": "em",
+   "type": "word",
+   "start": 24.273,
+   "end": 24.326
+  },
+  {
+   "text": "quatrocentos",
+   "type": "word",
+   "start": 24.379,
+   "end": 25.126
+  },
+  {
+   "text": "quilômetros.",
+   "type": "word",
+   "start": 25.19,
+   "end": 26.006
+  },
+  {
+   "text": "[whispers]",
+   "type": "word",
+   "start": 26.646,
+   "end": 27.346
+  },
+  {
+   "text": "Meu",
+   "type": "word",
+   "start": 27.353,
+   "end": 27.446
+  },
+  {
+   "text": "primo",
+   "type": "word",
+   "start": 27.513,
+   "end": 27.846
+  },
+  {
+   "text": "fez",
+   "type": "word",
+   "start": 27.899,
+   "end": 28.166
+  },
+  {
+   "text": "arte",
+   "type": "word",
+   "start": 28.23,
+   "end": 28.486
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 28.513,
+   "end": 28.566
+  },
+  {
+   "text": "aniversário",
+   "type": "word",
+   "start": 28.619,
+   "end": 29.366
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 29.606,
+   "end": 29.846
+  },
+  {
+   "text": "chegou",
+   "type": "word",
+   "start": 29.894,
+   "end": 30.166
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 30.219,
+   "end": 30.326
+  },
+  {
+   "text": "barba.",
+   "type": "word",
+   "start": 30.426,
+   "end": 31.566
+  },
+  {
+   "text": "[suspenseful]",
+   "type": "word",
+   "start": 31.906,
+   "end": 32.379
+  },
+  {
+   "text": "Até",
+   "type": "word",
+   "start": 32.388,
+   "end": 32.486
+  },
+  {
+   "text": "que",
+   "type": "word",
+   "start": 32.506,
+   "end": 32.566
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 32.619,
+   "end": 32.726
+  },
+  {
+   "text": "dia",
+   "type": "word",
+   "start": 32.806,
+   "end": 33.046
+  },
+  {
+   "text": "eu",
+   "type": "word",
+   "start": 33.206,
+   "end": 33.526
+  },
+  {
+   "text": "quebrei",
+   "type": "word",
+   "start": 33.566,
+   "end": 33.926
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 33.966,
+   "end": 34.006
+  },
+  {
+   "text": "vaso",
+   "type": "word",
+   "start": 34.086,
+   "end": 34.486
+  },
+  {
+   "text": "preferido",
+   "type": "word",
+   "start": 34.555,
+   "end": 35.206
+  },
+  {
+   "text": "dela.",
+   "type": "word",
+   "start": 35.286,
+   "end": 36.126
+  },
+  {
+   "text": "[nervous]",
+   "type": "word",
+   "start": 36.386,
+   "end": 36.838
+  },
+  {
+   "text": "Esperei",
+   "type": "word",
+   "start": 36.85,
+   "end": 37.046
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 37.086,
+   "end": 37.126
+  },
+  {
+   "text": "frase.",
+   "type": "word",
+   "start": 37.206,
+   "end": 37.686
+  },
+  {
+   "text": "Ela",
+   "type": "word",
+   "start": 37.899,
+   "end": 38.406
+  },
+  {
+   "text": "não",
+   "type": "word",
+   "start": 38.446,
+   "end": 38.566
+  },
+  {
+   "text": "veio.",
+   "type": "word",
+   "start": 38.619,
+   "end": 38.966
+  },
+  {
+   "text": "[tense]",
+   "type": "word",
+   "start": 39.446,
+   "end": 40.166
+  },
+  {
+   "text": "O",
+   "type": "word",
+   "start": 40.206,
+   "end": 40.246
+  },
+  {
+   "text": "vizinho",
+   "type": "word",
+   "start": 40.266,
+   "end": 40.566
+  },
+  {
+   "text": "fechou",
+   "type": "word",
+   "start": 40.673,
+   "end": 41.046
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 41.086,
+   "end": 41.126
+  },
+  {
+   "text": "janela",
+   "type": "word",
+   "start": 41.206,
+   "end": 41.766
+  },
+  {
+   "text": "devagarinho.",
+   "type": "word",
+   "start": 41.886,
+   "end": 43.046
+  },
+  {
+   "text": "[dramatic]",
+   "type": "word",
+   "start": 43.606,
+   "end": 44.23
+  },
+  {
+   "text": "Ela",
+   "type": "word",
+   "start": 44.235,
+   "end": 44.326
+  },
+  {
+   "text": "só",
+   "type": "word",
+   "start": 44.379,
+   "end": 44.486
+  },
+  {
+   "text": "olhou",
+   "type": "word",
+   "start": 44.539,
+   "end": 44.726
+  },
+  {
+   "text": "pra",
+   "type": "word",
+   "start": 44.766,
+   "end": 44.886
+  },
+  {
+   "text": "mim",
+   "type": "word",
+   "start": 44.946,
+   "end": 45.126
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 45.206,
+   "end": 45.286
+  },
+  {
+   "text": "falou:",
+   "type": "word",
+   "start": 45.326,
+   "end": 45.766
+  },
+  {
+   "text": "\"tá",
+   "type": "word",
+   "start": 46.206,
+   "end": 46.726
+  },
+  {
+   "text": "bom\".",
+   "type": "word",
+   "start": 46.786,
+   "end": 47.046
+  },
+  {
+   "text": "[laughs]",
+   "type": "word",
+   "start": 47.766,
+   "end": 48.539
+  },
+  {
+   "text": "Eu",
+   "type": "word",
+   "start": 48.548,
+   "end": 48.566
+  },
+  {
+   "text": "tô",
+   "type": "word",
+   "start": 48.619,
+   "end": 48.726
+  },
+  {
+   "text": "gravando",
+   "type": "word",
+   "start": 48.774,
+   "end": 49.206
+  },
+  {
+   "text": "isso",
+   "type": "word",
+   "start": 49.286,
+   "end": 49.606
+  },
+  {
+   "text": "do",
+   "type": "word",
+   "start": 49.739,
+   "end": 50.006
+  },
+  {
+   "text": "quilômetro",
+   "type": "word",
+   "start": 50.054,
+   "end": 50.646
+  },
+  {
+   "text": "nove",
+   "type": "word",
+   "start": 50.753,
+   "end": 51.046
+  },
+  {
+   "text": "mil.",
+   "type": "word",
+   "start": 51.166,
+   "end": 51.606
+  },
+  {
+   "text": "[friendly]",
+   "type": "word",
+   "start": 52.246,
+   "end": 52.993
+  },
+  {
+   "text": "Na",
+   "type": "word",
+   "start": 53.01,
+   "end": 53.046
+  },
+  {
+   "text": "sua",
+   "type": "word",
+   "start": 53.106,
+   "end": 53.286
+  },
+  {
+   "text": "casa,",
+   "type": "word",
+   "start": 53.382,
+   "end": 54.166
+  },
+  {
+   "text": "qual",
+   "type": "word",
+   "start": 54.198,
+   "end": 54.326
+  },
+  {
+   "text": "frase",
+   "type": "word",
+   "start": 54.406,
+   "end": 54.806
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 54.859,
+   "end": 54.966
+  },
+  {
+   "text": "mãe",
+   "type": "word",
+   "start": 55.026,
+   "end": 55.206
+  },
+  {
+   "text": "dá",
+   "type": "word",
+   "start": 55.286,
+   "end": 55.446
+  },
+  {
+   "text": "mais",
+   "type": "word",
+   "start": 55.51,
+   "end": 55.766
+  },
+  {
+   "text": "medo?",
+   "type": "word",
+   "start": 55.846,
+   "end": 56.166
+  },
+  {
+   "text": "Comenta",
+   "type": "word",
+   "start": 56.346,
+   "end": 57.126
+  },
+  {
+   "text": "aí.",
+   "type": "word",
+   "start": 57.206,
+   "end": 57.446
+  }
+ ]
+}
