@@ -115,15 +115,14 @@ def tubo_silicone(c):
 def c1():  # gancho: o escorpião sai do ralo aberto
     ctx = base(ceu=(0.5, 0.6, 0.75), forca=0.9); banheiro()
     ralo((0, 0, 0))
-    ctx["esc"] = escorpiao("esc", (0, 0.1, -0.35), 0.9, giro=math.radians(180))
-    ctx["esc"].rotation_euler.z = rad(0)
+    ctx["esc"] = escorpiao("esc", (0, 0.25, -0.7), 0.9)  # começa todo dentro do ralo
     return ctx
 
 
 def p1(ctx, t, u):
     camera(ctx, (2.6, -4.2, 3.0), (1.6, -2.8, 1.7), (0, -0.3, 0.3), u, lente=34)
     sobe = min(1.0, u * 1.6)
-    anda_escorpiao(ctx["esc"], (0, 0.1, -0.35), (0, -0.9, 0.0), sobe, t)
+    anda_escorpiao(ctx["esc"], (0, 0.25, -0.7), (0, -0.9, 0.0), sobe, t)
 
 
 def c2():  # ralo: tampa que fecha; à noite, fechado

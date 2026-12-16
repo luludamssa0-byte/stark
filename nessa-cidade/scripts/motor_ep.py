@@ -568,7 +568,7 @@ def render_cena(ep, cena, fps, saida_dir, quadro_t=None):
                     "-movflags", "+faststart", clip], check=True)
     shutil.rmtree(d, ignore_errors=True)
     info = {"cena": cena["n"], "frase": cena["frase"], "dur_s": dur, "quadros": n, "fps_render": fps,
-            "seg_por_quadro": round((time.time() - t0) / n, 2), "arquivo": clip}
+            "seg_por_quadro": round((time.time() - t0) / n, 2), "arquivo": os.path.relpath(clip).replace(os.sep, "/")}
     json.dump(info, open(clip.replace(".mp4", ".json"), "w"), ensure_ascii=False, indent=1)
     return clip
 
