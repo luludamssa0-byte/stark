@@ -2,7 +2,7 @@
   "canal": "Casa em Ribeirão (governança)",
   "canal_id": "c2",
   "versao_formato": 1,
-  "atualizado_em": "2026-12-16T10:06:09-03:00",
+  "atualizado_em": "2026-12-16T19:47:13-03:00",
   "config": {
     "redes": [
       "youtube",
@@ -88,7 +88,14 @@
         }
       },
       "devolucoes": [],
-      "recados": [],
+      "recados": [
+        {
+          "quando": "2026-12-16T19:47:13-03:00",
+          "de": "enredo",
+          "para": "todos",
+          "texto": "Lulu, 16/12/2026: sem nichar em Ribeirão. Gancho agora é 'O escorpião entra por aqui.'; tirado o número de casos de Ribeirão (fala 6 e texto de tela 6) e 'quem mora aqui' virou 'quem precisa'. O campo regra acima ainda mostra o texto antigo."
+        }
+      ],
       "historico": [
         {
           "quando": "2026-12-16T10:06:08-03:00",

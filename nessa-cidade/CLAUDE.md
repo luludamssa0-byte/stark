@@ -6,7 +6,7 @@ Uma orquestra de agentes produz os **4 canais** de vídeo da Lulu. Cada comando 
 | id | Canal | Situação | Onde |
 |---|---|---|---|
 | c1 | Biografias (YouTube; fatos com fonte, voz central) | rascunho: formato, régua e voz `[FALTA]`; imagem 3D low poly como todos | `canais/canal-1-biografias/` |
-| c2 | Casa em Ribeirão: governança do Luigi (vertical até 60 s, 3D low poly como os outros, sem voz por enquanto; a Michele revisa o roteiro) | ativo (YouTube, Instagram e TikTok) | `canais/canal-2-a-definir/` (a pasta manteve o nome antigo) |
+| c2 | Casa: governança do Luigi, sem nichar em cidade (vertical até 60 s, 3D low poly como os outros, sem voz por enquanto; a Michele revisa o roteiro) | ativo (YouTube, Instagram e TikTok) | `canais/canal-2-a-definir/` (a pasta manteve o nome antigo) |
 | c3 | Nessa Cidade (Shorts/Reels/TikTok, "Nessa cidade, [regra absurda]") | ativo | `canais/canal-3-nessa-cidade/canal.json` → pastas de sempre (`biblia/`, `episodios/`, `quadro/`, `agentes/<papel>/memoria.md`) |
 | c4 | RPG de progressão (YouTube; bíblia da série) | rascunho | `canais/canal-4-rpg-progressao/` |
 

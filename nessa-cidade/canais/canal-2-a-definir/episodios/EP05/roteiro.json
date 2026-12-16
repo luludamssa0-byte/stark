@@ -7,7 +7,8 @@
  "revisao": {
   "status": "aguardando revisão da Michele",
   "antes_de": "gravar",
-  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]"
+  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]",
+  "alteracao_lulu": "sem nichar em Ribeirão (Lulu, 16/12/2026): tirei a cidade das falas e do texto de tela; a Michele revisa a versão nova"
  },
  "frases": [
   [
@@ -38,7 +39,7 @@
   [
    "fim",
    "",
-   "E usa máscara pra limpar. Em agosto de 2024, a cidade teve 14 focos de incêndio num dia só."
+   "E usa máscara pra limpar."
   ]
  ],
  "tempos": [
@@ -93,7 +94,8 @@
   {
    "texto": "14 focos de incêndio na cidade em 24 de agosto de 2024",
    "ano": "2024",
-   "fonte": "Metrópoles, ago. 2024 — https://www.metropoles.com/sao-paulo/focos-de-incendio-em-plena-cidade-causam-panico-em-ribeirao-preto"
+   "fonte": "Metrópoles, ago. 2024 — https://www.metropoles.com/sao-paulo/focos-de-incendio-em-plena-cidade-causam-panico-em-ribeirao-preto",
+   "uso": "fora do roteiro: dado de uma cidade só (sem nichar em Ribeirão (Lulu, 16/12/2026): tirei a cidade das falas e do texto de tela)"
   }
  ],
  "fonte_da_tecnica": "práticas comuns, sem fonte oficial (doc): a Michele confirma ou corrige cada passo",

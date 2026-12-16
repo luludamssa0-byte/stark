@@ -7,13 +7,14 @@
  "revisao": {
   "status": "aguardando revisão da Michele",
   "antes_de": "gravar",
-  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]"
+  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]",
+  "alteracao_lulu": "sem nichar em Ribeirão (Lulu, 16/12/2026): tirei a cidade das falas e do texto de tela; a Michele revisa a versão nova"
  },
  "frases": [
   [
    "gancho",
    "",
-   "Em Ribeirão, o escorpião entra por aqui."
+   "O escorpião entra por aqui."
   ],
   [
    "passo",
@@ -38,12 +39,12 @@
   [
    "passo",
    "",
-   "E sacode o sapato antes de calçar. Só até outubro de 2025, Ribeirão teve mais de 1.500 casos."
+   "E sacode o sapato antes de calçar."
   ],
   [
    "fim",
    "",
-   "Picada, principalmente em criança, é direto pro pronto atendimento. Salva e manda pra quem mora aqui."
+   "Picada, principalmente em criança, é direto pro pronto atendimento. Salva e manda pra quem precisa."
   ]
  ],
  "tempos": [
@@ -61,7 +62,7 @@
   "2. Veda-porta",
   "3. Frestas vedadas",
   "4. Sem barata, sem escorpião",
-  "1.531 casos em 2025 (jan. a out.)",
+  "5. Sacode o sapato",
   "Picou? Pronto atendimento"
  ],
  "beats": [
@@ -105,7 +106,8 @@
   {
    "texto": "1.531 casos de escorpião em Ribeirão Preto de janeiro a outubro de 2025",
    "ano": "2025",
-   "fonte": "ACidade ON, dez. 2025 — https://www.acidadeon.com/ribeiraopreto/cotidiano/saiba-o-que-fazer-se-seu-filho-for-picado-por-escorpiao-em-ribeirao-preto/"
+   "fonte": "ACidade ON, dez. 2025 — https://www.acidadeon.com/ribeiraopreto/cotidiano/saiba-o-que-fazer-se-seu-filho-for-picado-por-escorpiao-em-ribeirao-preto/",
+   "uso": "fora do roteiro: dado de uma cidade só (sem nichar em Ribeirão (Lulu, 16/12/2026): tirei a cidade das falas e do texto de tela)"
   }
  ],
  "nota_do_doc": "O dado de 1.531 casos é o mais recente que achei, de janeiro a outubro de 2025. Se sair um número de 2026, vale trocar."

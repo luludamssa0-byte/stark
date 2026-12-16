@@ -51,6 +51,8 @@ def checa_fatos(r, R, falas, E):
     texto = normal(" ".join(falas))
     for i, f in enumerate(fatos, 1):
         f = f if isinstance(f, dict) else {"texto": str(f)}
+        if str(f.get("uso", "")).startswith("fora do roteiro"):  # registro guardado, não aparece na fala nem na tela
+            continue
         fonte = (f.get("fonte") or "").strip()
         txt = f.get("texto", "?")
         if not fonte or "[FALTA" in fonte:

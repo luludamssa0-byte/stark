@@ -7,7 +7,8 @@
  "revisao": {
   "status": "aguardando revisão da Michele",
   "antes_de": "gravar",
-  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]"
+  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]",
+  "alteracao_lulu": "sem nichar em Ribeirão (Lulu, 16/12/2026): tirei a cidade das falas e do texto de tela; a Michele revisa a versão nova"
  },
  "frases": [
   [
@@ -62,7 +63,7 @@
   "3. Recolhe as asas",
   "Veneno nas asas não resolve",
   "Voltou? Chama especialista",
-  "Segue pra mais casa de Ribeirão"
+  "Segue pra mais dica de casa"
  ],
  "beats": [
   {

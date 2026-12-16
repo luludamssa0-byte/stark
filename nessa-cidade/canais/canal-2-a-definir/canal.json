@@ -2,7 +2,7 @@
   "id": "c2",
   "numero": 2,
   "slug": "canal-2-a-definir",
-  "nome": "Casa em Ribeirão (governança)",
+  "nome": "Casa (governança do Luigi)",
   "situacao": "ativo",
   "apelidos": [
     "c2",
@@ -16,7 +16,7 @@
     "ribeirão",
     "luigi"
   ],
-  "descricao": "Canal de vendas da empresa de governança (cuidado e limpeza de casa) do Luigi. A casa no clima e nos bichos de Ribeirão Preto (SP): escorpião, dengue e cupim na chuva; poeira vermelha e cinza de queimada na seca. Foco no 'como' (técnica e produto). Michele é a responsável técnica e revisa antes de gravar.",
+  "descricao": "Canal de vendas da empresa de governança (cuidado e limpeza de casa) do Luigi. Problemas de casa do dia a dia (escorpião, dengue, cupim, poeira, cinza de queimada), sem nichar em cidade (Lulu, 16/12/2026). Foco no 'como' (técnica e produto). Michele é a responsável técnica e revisa antes de gravar.",
   "fonte": "mensagem da Lulu (outra sessão, 16/12/2026) e doc 'Canal 2: nicho, temas e roteiros para Ribeirão Preto' (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6)",
   "formato": {
     "tipo": "curto-vertical em 3D low poly (o mesmo motor dos outros canais); um problema por vídeo; texto na tela por passo",
@@ -87,7 +87,7 @@
       "pontos": "0 a 2 por critério; posta com 9 ou mais e Segurança e fato = 2",
       "criterios": {
         "Gancho": "os 3 primeiros segundos mostram o problema?",
-        "Local": "quem mora em Ribeirão se reconhece?",
+        "Reconhece": "quem cuida de casa se reconhece no problema? (sem nichar em cidade; Lulu, 16/12/2026)",
         "Como": "dá para fazer só vendo o vídeo?",
         "Segurança e fato": "está tudo certo e com fonte (e ano), revisado pela Michele?",
         "Produto": "o produto ajuda a resolver (ferramenta do passo, não anúncio)?",
@@ -116,11 +116,11 @@
     "buscas": [
       "CleanTok",
       "limpeza antes e depois",
-      "escorpião Ribeirão Preto",
+      "escorpião dentro de casa",
       "dengue criadouro casa"
     ]
   },
-  "publico": "moradores de Ribeirão Preto (SP)",
+  "publico": "quem cuida de casa, sem nichar em cidade (Lulu, 16/12/2026: tirar Ribeirão de todos os textos e roteiros)",
   "proibido": [
     "postar",
     "gastar crédito pago (Higgsfield, ElevenLabs)",

@@ -1,4 +1,6 @@
-# Bíblia — Casa em Ribeirão (Canal 2, governança)
+# Bíblia — Casa (Canal 2, governança do Luigi)
+
+**Sem nichar em cidade** (Lulu, 16/12/2026: "tire em Ribeirão em todos os textos e roteiros, sem isso de nichar"). Nenhuma fala, texto de tela ou legenda cita Ribeirão; dado de uma cidade só não entra no roteiro.
 
 Só fatos, cada um com fonte. Fonte principal: doc "Canal 2: nicho, temas e roteiros para Ribeirão Preto" (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6) e mensagem da Lulu de 16/12/2026. Regras e números de roteiro ficam em `canal.json` (régua).
 
@@ -6,25 +8,26 @@ Só fatos, cada um com fonte. Fonte principal: doc "Canal 2: nicho, temas e rote
 | Campo | Valor | Fonte |
 |---|---|---|
 | O que é | Canal de vídeos da empresa de governança (cuidado e limpeza de casa) do Luigi; o canal é o principal meio de venda | mensagem da Lulu |
-| Público | Ribeirão Preto (SP) | mensagem da Lulu |
-| Promessa | Resolver um problema de casa de Ribeirão mostrando o "como" (técnica e produto) | doc, regras do canal |
-| Nicho | A casa no clima e nos bichos de Ribeirão: escorpião, dengue, cupim na chuva; poeira vermelha e cinza de queimada na seca | doc |
+| Público | quem cuida de casa, sem nichar em cidade | Lulu, 16/12/2026 (antes: Ribeirão Preto) |
+| Promessa | Resolver um problema de casa mostrando o "como" (técnica e produto) | doc, regras do canal; sem cidade (Lulu, 16/12) |
+| Temas | Escorpião, dengue, cupim na chuva; poeira e cinza de queimada na seca | doc; sem cidade (Lulu, 16/12) |
 | Formato | Vertical, até 60 s, em **3D low poly como os outros canais** (motor Blender do Nessa Cidade; só o roteiro muda); sem voz por enquanto; problema real nos 3 primeiros segundos; um problema por vídeo; texto na tela por passo; fecha pedindo salvar/seguir | mensagem da Lulu, doc; correção da Lulu em 16/12: 3D low poly, sem voz |
 | Responsável técnica | Michele revisa a técnica antes de gravar (a base dela ainda está vazia: a entrevista não começou) | doc |
 | Plataformas | YouTube, Instagram e TikTok | mensagem da Lulu, 16/12/2026 (corrigida às 13:09 UTC) |
 | Voz | fluxo grátis (sem ElevenLabs nem Higgsfield); voz exata [FALTA] | mensagem da Lulu |
 
 ## 2. Regras de conteúdo (do doc)
-- Todo vídeo resolve um problema de casa de Ribeirão, mostrando o "como" na tela.
+- Todo vídeo resolve um problema de casa, mostrando o "como" na tela. Sem citar cidade.
 - O gancho mostra o problema real nos 3 primeiros segundos, sem apresentação.
 - Um vídeo, um problema. Até 60 segundos.
 - Número ou fato só com fonte, e com o ano dito na fala.
 - Nada de mistura perigosa, veneno sem orientação ou promessa de saúde. Picada, intoxicação ou praga séria terminam em "procure ajuda".
 - Produto aparece como ferramenta do "como", nunca como propaganda solta. Publicidade paga é sempre avisada no vídeo.
 - A Michele revisa a técnica antes de gravar.
-- Régua antes de postar: 0 a 2 pontos em Gancho, Local, Como, Segurança e fato, Produto, Próximo passo; posta com 9 ou mais e Segurança e fato = 2.
+- Régua antes de postar: 0 a 2 pontos em Gancho, Reconhece (quem cuida de casa se reconhece no problema), Como, Segurança e fato, Produto, Próximo passo; posta com 9 ou mais e Segurança e fato = 2.
 
-## 3. Problemas da casa em Ribeirão (dados com fonte, como estão no doc)
+## 3. Problemas de casa (dados com fonte, como estão no doc)
+Os números abaixo são de Ribeirão Preto: ficam como registro, **fora dos roteiros** (dado de uma cidade só nicha o vídeo; Lulu, 16/12/2026). Para usar número na fala, ache um dado nacional com fonte e ano.
 | Problema | Dado | Época | Fonte |
 |---|---|---|---|
 | Escorpião dentro de casa | 1.531 casos em Ribeirão de janeiro a outubro de 2025 | ano todo, mais no calor e na chuva | ACidade ON, dez. 2025 — https://www.acidadeon.com/ribeiraopreto/cotidiano/saiba-o-que-fazer-se-seu-filho-for-picado-por-escorpiao-em-ribeirao-preto/ |
