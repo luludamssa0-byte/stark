@@ -144,7 +144,7 @@ def checar_cena(cena):
     sc = bpy.context.scene
     pos = cena.get("posar")
     dur = cena["dur"]
-    n = max(2, int(math.ceil(dur * FPS)))
+    n = max(2, int(math.ceil(dur * FPS - 1e-3)))
     atores = atores_da_cena(cena, ctx)
     sai = cena.get("sai", {}); some = cena.get("some", {})
     buracos = cena.get("buracos", [])

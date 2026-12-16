@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
-"""montar_sem_voz.py — monta o episódio 3D low poly de qualquer canal SEM voz (agente Edição).
+"""montar_sem_voz.py — monta o episódio 3D low poly de qualquer canal, sem voz ou com a voz já gravada (agente Edição).
 
 Junta as cenas renderizadas pelo motor 3D (scripts/motor_ep.py --canal ...: <episodios>/EPxx/cenas/cNN.mp4),
 põe o texto na tela de cada fala (texto_tela do roteiro), a legenda karaokê da fala distribuída no tempo da cena
 e a trilha + efeitos gerados por código (scripts/som_sintetico.py: grátis, sem licença). -14 LUFS.
 Não gasta crédito, não posta, não mexe no Quadro.
 
+Com --voz: usa a voz que a Lulu gravou (audio/voz.* + audio/tempos_voz.json, feitos por scripts/tempos_voz.py). As
+cenas já têm de ter sido renderizadas no tempo da voz (o motor lê tempos_voz.json); a legenda karaokê acende cada
+palavra no instante em que a voz a diz; a trilha abaixa sozinha quando a voz fala. Saída EPxx_3d_com_voz.mp4.
+
 Uso (da pasta nessa-cidade/):
   python scripts/montar_sem_voz.py --canal c2 EP01
   python scripts/montar_sem_voz.py --canal c2 EP01 --sem-legenda --semente 3 --bpm 100
-Saída: <episodios do canal>/EPxx/teste/EPxx_3d_sem_voz.mp4 (marcado TESTE · SEM VOZ)
+  python scripts/montar_sem_voz.py --canal c2 EP01 --voz
+Saída: <episodios do canal>/EPxx/teste/EPxx_3d_sem_voz.mp4 (marcado TESTE · SEM VOZ) ou EPxx_3d_com_voz.mp4 (TESTE)
 """
 import argparse, json, os, re, shutil, subprocess, sys
 
@@ -39,6 +44,7 @@ def main():
     ap.add_argument("--sem-legenda", action="store_true", help="só o texto na tela, sem a fala escrita")
     ap.add_argument("--semente", type=int, default=2); ap.add_argument("--bpm", type=float, default=104)
     ap.add_argument("--rascunho", action="store_true", help="aceita cenas abaixo de 30 q/s (só prévia, nunca para postar)")
+    ap.add_argument("--voz", action="store_true", help="põe a voz gravada (audio/tempos_voz.json de scripts/tempos_voz.py)")
     a = ap.parse_args()
     c = canais.resolver(a.canal)
     ep = a.ep.upper()
@@ -63,6 +69,17 @@ def main():
                  + f"\nrefaça: python scripts/motor_ep.py {ep} --canal {c['id']} --refazer (ou --rascunho para uma prévia)")
     os.makedirs(out, exist_ok=True)
     durs = [dur(p) for p in clips]
+    voz = None
+    if a.voz:
+        tv = os.path.join(base, "audio", "tempos_voz.json")
+        if not os.path.isfile(tv):
+            sys.exit(f"sem {tv}\nrode antes: python scripts/tempos_voz.py --canal {c['id']} {ep} caminho/da/voz.mp3")
+        voz = json.load(open(tv, encoding="utf-8"))
+        errados = [f"c{i:02d} {d:.2f}s (voz {v:.2f}s)" for i, (d, v) in enumerate(zip(durs, voz["duracoes"]), 1)
+                   if abs(d - v) > 1.5 / 30]
+        if errados:
+            sys.exit("cenas fora do tempo da voz: " + ", ".join(errados)
+                     + f"\nrenderize de novo: python scripts/motor_ep.py {ep} --canal {c['id']} --refazer")
     inis = [sum(durs[:i]) for i in range(len(durs))]
     total = sum(durs)
 
@@ -75,7 +92,7 @@ def main():
            "Style: T,Inter ExtraBold,70,&H00141414,&H00141414,&H000AD6FF,&H00000000,0,0,0,0,100,100,0,0,3,18,0,8,80,80,260,1",
            "Style: W,Inter ExtraBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,120,1",
            "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
-           f"Dialogue: 0,{ts(0)},{ts(total)},W,,0,0,0,,TESTE · SEM VOZ · NÃO POSTAR"]
+           f"Dialogue: 0,{ts(0)},{ts(total)},W,,0,0,0,,{'TESTE · NÃO POSTAR' if voz else 'TESTE · SEM VOZ · NÃO POSTAR'}"]
     # altura da legenda por cena: o qa_cenas escolheu a faixa que não cobre o foco (sem ele, embaixo como sempre)
     leg = {}
     qa_c = os.path.join(base, "qa", "qa_cenas.json")
@@ -98,17 +115,29 @@ def main():
                 blocos.append(atual); atual = []
         if atual:
             blocos.append(atual)
-        # sem voz: cada palavra ganha um tempo proporcional ao número de letras, dentro da cena
-        pesos = [len(re.sub(r"\W", "", w)) + 2 for w in pal]
-        passo = d / sum(pesos)
+        if voz:
+            # com voz: cada palavra acende quando a voz a diz e fica até a próxima; a 1ª entra no corte, a última
+            # fica até o fim da cena
+            vp = voz["falas"][n_cena - 1]["palavras"]
+            if len(vp) != len(pal):
+                sys.exit(f"cena {n_cena}: o roteiro mudou depois da medição da voz; rode scripts/tempos_voz.py de novo")
+            tempo_pal = [ini] + [w["ini"] for w in vp[1:]] + [ini + d]
+        else:
+            # sem voz: cada palavra ganha um tempo proporcional ao número de letras, dentro da cena
+            pesos = [len(re.sub(r"\W", "", w)) + 2 for w in pal]
+            passo = d / sum(pesos)
+            tempo_pal = [ini]
+            for p_ in pesos:
+                tempo_pal.append(tempo_pal[-1] + p_ * passo)
         t = ini; k = 0
         for b in blocos:
             for j in range(len(b)):
-                t1 = t + pesos[k] * passo
+                t1 = tempo_pal[k + 1]
                 txt = " ".join(("{\\c&H28DEFF&}" + esc(x) + "{\\c&HFFFFFF&}") if q == j else esc(x) for q, x in enumerate(b))
                 ass.append(f"Dialogue: 1,{ts(t)},{ts(t1)},K,,0,0,{mv},,{pos_leg}{txt}")
                 t = t1; k += 1
-    ass_p = os.path.join(out, f"{ep}_3d_sem_voz.ass")
+    nome_saida = f"{ep}_3d_com_voz" if voz else f"{ep}_3d_sem_voz"
+    ass_p = os.path.join(out, nome_saida + ".ass")
     open(ass_p, "w", encoding="utf-8").write("\n".join(ass) + "\n")
 
     # ---- trilha e efeitos gerados por código (grátis)
@@ -129,14 +158,25 @@ def main():
         cmd += ["-i", os.path.join(fx, nome + ".wav")]
         ms = int(t * 1000)
         filtros.append(f"[{2 + k}:a]adelay={ms}|{ms},volume=0.8[f{k}]")
-    filtros.append(f"[1:a]atrim=0:{total:.2f},volume=0.6[tr]")
-    filtros.append("[tr]" + "".join(f"[f{k}]" for k in range(len(marcas))) + f"amix=inputs={1 + len(marcas)}:normalize=0[pre]")
+    if voz:
+        # voz por cima; a trilha abaixa quando ela fala (sidechain) e os efeitos ficam discretos
+        cmd += ["-i", os.path.join(base, "audio", voz["audio"])]
+        iv = 2 + len(marcas)
+        filtros = [f.replace("volume=0.8", "volume=0.35") for f in filtros]
+        filtros.append(f"[{iv}:a]aresample=48000,apad,atrim=0:{total:.2f},volume=1.0,asplit=2[vz][vk]")
+        filtros.append(f"[1:a]atrim=0:{total:.2f},volume=0.35[tr0]")
+        filtros.append("[tr0][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[tr]")
+        filtros.append("[vz][tr]" + "".join(f"[f{k}]" for k in range(len(marcas)))
+                       + f"amix=inputs={2 + len(marcas)}:normalize=0[pre]")
+    else:
+        filtros.append(f"[1:a]atrim=0:{total:.2f},volume=0.6[tr]")
+        filtros.append("[tr]" + "".join(f"[f{k}]" for k in range(len(marcas))) + f"amix=inputs={1 + len(marcas)}:normalize=0[pre]")
     filtros.append("[pre]loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.84:level=false[a]")
     fd = os.path.join(canais.RAIZ, "ferramentas", "fontes")
     fd = f":fontsdir={fd.replace(os.sep, '/')}" if os.path.isdir(fd) else ""
     ass_f = ass_p.replace(os.sep, "/").replace(":", "\\:")  # caminho do Windows (C:) precisa escapar o ":" no filtro
     filtros.append(f"[0:v]ass={ass_f}{fd}[v]")
-    saida = os.path.join(out, f"{ep}_3d_sem_voz.mp4")
+    saida = os.path.join(out, nome_saida + ".mp4")
     subprocess.run(cmd + ["-filter_complex", ";".join(filtros), "-map", "[v]", "-map", "[a]", "-c:v", "libx264",
                           "-pix_fmt", "yuv420p", "-crf", "20", "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                           "-movflags", "+faststart", "-t", f"{total:.2f}", saida], check=True)

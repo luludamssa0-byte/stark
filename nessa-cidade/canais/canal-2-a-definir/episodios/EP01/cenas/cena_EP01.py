@@ -1,5 +1,6 @@
 """Canal 2 · EP01 · Por onde o escorpião entra. Mesmo motor 3D low poly de todos os canais; só o roteiro muda.
-Uma cena por fala; duração = faixa de "tempos" do roteiro (vídeo sem voz por enquanto).
+Uma cena por fala. Com voz (audio/tempos_voz.json, de scripts/tempos_voz.py): cada cena dura a fala gravada e a
+animação é encaixada nas palavras (MARCAS + motor_ep.encaixar). Sem voz: duração = faixa de "tempos" do roteiro.
 
 Rodar da pasta nessa-cidade/:
   python scripts/qa_cenas.py EP01 --canal c2          # todos os quadros, sem render: tem que dar PASSA
@@ -250,12 +251,12 @@ def c2():  # ralo: tampa que fecha; à noite, fechado
 
 def p2(ctx, t, u):
     camera(ctx, (1.4, -7.1, 3.8), (1.1, -6.3, 3.3), (0.7, 0.4, 1.05), u, lente=30)
-    # 0,9–2,3 s a tampa fecha e assenta; 4,0–6,4 s anoitece; à noite ela treme (o bicho embaixo) e não abre
+    # 0,9–2,3 s a tampa fecha e assenta; 4,0–5,4 s anoitece; à noite ela treme (o bicho embaixo) e não abre
     f = suave(faixa(t, 0.9, 2.1))
     assenta = 6 * math.sin(faixa(t, 2.1, 2.5) * math.pi) * (1 - faixa(t, 2.1, 2.5))
     treme = 0.0
     # cada batida sobe e desce suave (seno ao quadrado, 6 quadros ou mais por batida): sem quadro parado no meio
-    for a, b, k in ((6.9, 7.5, 3), (7.9, 8.3, 2)):
+    for a, b, k in ((5.9, 6.5, 3), (6.9, 7.3, 2)):
         if a <= t <= b:
             x = (t - a) / (b - a)
             treme = 7.0 * math.sin(x * math.pi * k) ** 2 * math.sin(x * math.pi)
@@ -264,7 +265,7 @@ def p2(ctx, t, u):
     braco(ctx["eq"], -12 - 68 * aponta, -35 * aponta)
     respira(ctx["eq"], t)
     cabeca(ctx["eq"], 0, 10 * suave(faixa(t, 0.3, 0.9)))
-    noite = suave(faixa(t, 4.0, 6.4))
+    noite = suave(faixa(t, 4.0, 5.4))
     ctx["mundo"].inputs["Strength"].default_value = 0.9 * 0.55 * (1 - 0.75 * noite)
     ctx["sol"].data.energy = 3.0 * (1 - 0.8 * noite)
     ctx["jan"].active_material = M.B.mat((int(170 - 140 * noite), int(215 - 175 * noite), int(255 - 160 * noite)), 0.1, 0.6)
@@ -301,16 +302,16 @@ def c3():  # vão embaixo da porta; veda-porta de borracha
 
 
 g_ida, g_volta = rumo(A3, B3), rumo(B3, C3)
-P3 = [(0.0, *A3, Z3, g_ida, 0), (0.3, *A3, Z3, g_ida, 0), (3.6, *B3, Z3, g_ida, 0),
-      (4.3, *B3, Z3, g_ida, 0), (4.6, B3[0] - 0.05, B3[1] + 0.12, Z3, g_ida, 0), (4.9, *B3, Z3, g_ida, 0),
-      (5.2, B3[0] - 0.05, B3[1] + 0.12, Z3, g_ida, 0), (5.5, *B3, Z3, g_ida, 0),
-      (6.4, *B3, Z3, g_volta, 0), (9.2, *C3, Z3, g_volta, 0), (10.0, *C3, Z3, g_volta, 0)]
+P3 = [(0.0, *A3, Z3, g_ida, 0), (0.3, *A3, Z3, g_ida, 0), (3.0, *B3, Z3, g_ida, 0),
+      (3.3, *B3, Z3, g_ida, 0), (3.55, B3[0] - 0.05, B3[1] + 0.12, Z3, g_ida, 0), (3.8, *B3, Z3, g_ida, 0),
+      (4.05, B3[0] - 0.05, B3[1] + 0.12, Z3, g_ida, 0), (4.3, *B3, Z3, g_ida, 0),
+      (4.9, *B3, Z3, g_volta, 0), (6.6, *C3, Z3, g_volta, 0), (7.0, *C3, Z3, g_volta, 0)]
 
 
 def p3(ctx, t, u):
     camera(ctx, (2.2, -5.6, 1.5), (1.7, -4.9, 1.2), (0.8, -1.5, 0.4), u, lente=30)
     # o veda-porta entra antes de o bicho chegar; ele bate as pinças, dá meia-volta devagar e vai embora
-    ctx["veda"].location.x = -3.6 + 3.6 * suave(faixa(t, 1.0, 2.8))
+    ctx["veda"].location.x = -3.6 + 3.6 * suave(faixa(t, 1.9, 2.8))
     pose_escorpiao(ctx["esc"], t, P3)
 
 
@@ -402,8 +403,8 @@ def c5():  # escorpião come barata; lixo fechado e quintal sem entulho
 Z5 = 0.06 - 0.035 * 0.75
 E5a, E5b, E5c = (-0.9, -1.0), (-0.25, -0.45), (-0.95, 0.1)
 P5 = [(0.0, *E5a, Z5, rumo(E5a, E5b), 0), (0.3, *E5a, Z5, rumo(E5a, E5b), 0), (2.6, *E5b, Z5, rumo(E5a, E5b), 0),
-      (7.6, *E5b, Z5, rumo(E5a, E5b), 0), (8.3, *E5b, Z5, rumo(E5b, E5c), 0), (9.7, *E5c, Z5, rumo(E5b, E5c), 0),
-      (10.0, *E5c, Z5, rumo(E5b, E5c), 0)]
+      (6.3, *E5b, Z5, rumo(E5a, E5b), 0), (6.9, *E5b, Z5, rumo(E5b, E5c), 0), (8.2, *E5c, Z5, rumo(E5b, E5c), 0),
+      (8.6, *E5c, Z5, rumo(E5b, E5c), 0)]
 
 
 def p5(ctx, t, u):
@@ -411,21 +412,21 @@ def p5(ctx, t, u):
     pose_escorpiao(ctx["esc"], t, P5)
     ctx["tampa"].rotation_euler.x = rad(-75 * (1 - suave(faixa(t, 2.6, 3.5))))
     braco(ctx["eq"], -15 - 40 * suave(faixa(t, 2.4, 2.9)) + 40 * suave(faixa(t, 3.6, 4.1))
-          - 60 * suave(faixa(t, 4.0, 4.4)) + 60 * suave(faixa(t, 6.9, 7.4)))
+          - 60 * suave(faixa(t, 4.0, 4.4)) + 60 * suave(faixa(t, 6.0, 6.5)))
     respira(ctx["eq"], t)
     for i, (o, a, b) in enumerate(ctx["tijolos"]):
-        k = faixa(t, 4.2 + i * 0.28, 4.8 + i * 0.28)
+        k = faixa(t, 4.2 + i * 0.18, 4.75 + i * 0.18)
         p = a.lerp(b, k); p.z += 1.6 * math.sin(k * math.pi)
         o.location = p
         o.rotation_euler = (k * 2 * math.pi, 0, 0)
-    sai = suave(faixa(t, 6.6, 8.2))
+    sai = suave(faixa(t, 5.7, 7.0))
     for i, b in enumerate(ctx["baratas"]):
         ang = rad((-60, 20, 70, -20)[i])
         alvo = ((4.5, 0.0), (4.5, -1.5), (-4.5, 0.2), (4.5, 1.5))[i]
         x0, y0 = ((0.65, 0.35), (0.95, 0.05), (-0.85, 0.55), (0.35, 0.7))[i]
         b.location.x = x0 + (alvo[0] - x0) * sai
         b.location.y = y0 + (alvo[1] - y0) * sai + 0.03 * math.sin(t * 9 + i)
-        b.rotation_euler.z = ang + (rumo((x0, y0), alvo) * math.pi / 180 - ang) * suave(faixa(t, 6.6, 6.9))
+        b.rotation_euler.z = ang + (rumo((x0, y0), alvo) * math.pi / 180 - ang) * suave(faixa(t, 5.7, 6.0))
         b.scale = (1, 1, 1)
 
 
@@ -477,20 +478,21 @@ def p6(ctx, t, u):
     # escorrega para a frente (longe do braço), cai e gira até ficar de pé; pousa macio
     n = ctx.get("_n", Vector((0, -1, 0)))
     sai = 0.55 * suave(min(1.0, q * 2.5))          # sai pela boca do sapato, na direção em que ela abre
-    x = b.x + n.x * sai; y = b.y + n.y * sai - 0.35 * q
+    x = b.x + n.x * sai; y = b.y + n.y * sai - 0.35 * suave(q)
     z0 = b.z + n.z * sai
-    z = z0 + (chao_z - z0) * suave(q) * (0.25 + 0.75 * q)
+    z = z0 + (chao_z - z0) * suave(q) * (0.25 + 0.75 * suave(q))   # chega no chão com velocidade zero: sem tranco
+    d = (b.x + n.x * 0.55, b.y + n.y * 0.55 - 0.35)
+    fim = (FUGA6, d[1] + 0.5)       # foge pela direita e sai do quadro (de perfil, dá para ver que é escorpião)
+    g = rumo(d, fim)                # já cai virado para onde vai fugir: nada de meia-volta no chão
     if q >= 1.0:
-        d = (b.x + n.x * 0.55, b.y + n.y * 0.55 - 0.35)
-        fim = (FUGA6, d[1] + 0.5)       # foge pela direita e sai do quadro (de perfil, dá para ver que é escorpião)
-        P = [(T_SOLTA + 0.55, *d, chao_z, -90, 0), (3.2, *d, chao_z, -90, 0), (3.7, *d, chao_z, rumo(d, fim), 0),
-             (5.6, *fim, chao_z, rumo(d, fim), 0), (8.0, *fim, chao_z, rumo(d, fim), 0)]
+        P = [(T_SOLTA + 0.55, *d, chao_z, g, 0), (3.05, *d, chao_z, g, 0), (5.0, *fim, chao_z, g, 0),
+             (8.0, *fim, chao_z, g, 0)]
         pose_escorpiao(esc, t, P)
     else:
         esc.location = (x, y, z)
-        esc.rotation_euler = (rad(160 * (1 - suave(q * 1.5))), 0, rad(-90))
+        esc.rotation_euler = (rad(160 * (1 - suave(q * 1.5))), 0, rad(g))
     # olha o bicho cair (para a direita, giro positivo), acompanha a fuga e relaxa: abaixa o braço com o sapato
-    cabeca(ctx["eq"], 20 * suave(faixa(t, T_SOLTA, T_SOLTA + 0.6)) + 25 * suave(faixa(t, 3.7, 5.4))
+    cabeca(ctx["eq"], 20 * suave(faixa(t, T_SOLTA, T_SOLTA + 0.6)) + 25 * suave(faixa(t, 3.4, 5.1))
            - 45 * suave(faixa(t, 5.8, 6.8)),
            15 + 10 * suave(faixa(t, T_SOLTA, T_SOLTA + 0.6)) - 25 * suave(faixa(t, 5.8, 6.8)))
     braco(ctx["eq"], -70 + 50 * suave(faixa(t, 6.0, 7.0)))
@@ -518,17 +520,40 @@ def p7(ctx, t, u):
     respira(ctx["eq"], t)
 
 
+# Relógio de cada cena com voz: (t na cena, t da animação). A cena dura o tempo da fala (audio/tempos_voz.json) e a
+# ação cai em cima da palavra: tampa fecha em "tampa que fecha", anoitece em "à noite", o veda-porta entra em
+# "veda-porta", os tijolos vão para o saco em "sem entulho", o bicho cai do sapato em "antes de calçar", o aceno em
+# "salva e manda". Velocidade entre 0,3x e 1,7x, sempre lisa (Encaixe). Vale para esta voz; voz nova = conferir.
+MARCAS = {
+    1: [(0, 0), (2.57, 2.75)],
+    2: [(0, 0.2), (2.5, 0.9), (3.6, 2.4), (4.5, 3.9), (5.3, 5.5), (6.47, 6.6)],
+    3: [(0, 0), (3.0, 1.9), (3.75, 2.8), (5.13, 4.95)],
+    4: [(0, 0.2), (5.17, 9.1)],
+    5: [(0, 0.2), (2.0, 2.6), (2.9, 3.6), (4.5, 6.1), (5.8, 8.3)],
+    6: [(0, 0.55), (1.45, 2.3), (2.0, 2.85), (2.63, 3.85)],
+    7: [(0, 0), (1.0, 0.9), (4.2, 2.2), (7.4, 5.4)],
+}
+VOZ = M.tempos_da_voz(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+
+
 def CENAS():
     fs = [(c1, p1), (c2, p2), (c3, p3), (c4, p4), (c5, p5), (c6, p6), (c7, p7)]
+    if VOZ:
+        durs = VOZ["duracoes"]
+        fs = [(m, encaixar(p, MARCAS[i + 1])) for i, (m, p) in enumerate(fs)]
+        cena = lambda i, t: fs[i - 1][1].encaixe.cena(t) / durs[i - 1]   # noqa: E731  (t da animação -> u da cena)
+    else:
+        durs = [_dur(i) for i in range(len(fs))]
+        cena = lambda i, t: t / durs[i - 1]   # noqa: E731
     extra = {
         1: {"atores": ["esc"], "buracos": [(0, 0, 1.0)]},
         2: {"atores": ["tampa", "eq"]},
         3: {"atores": ["esc"]},
         4: {"atores": ["tubo"]},
         5: {"atores": ["esc", "eq", "tampa"], "pequeno_ok": ["tampa"]},
-        6: {"atores": ["eq", "esc"], "some": {"esc": (0.0, T_SOLTA / _dur(5))}, "contato": [("esc", "sap")],
-            "sai": {"esc": 3.8 / _dur(5)}, "legenda": (2, 560)},   # o bicho cai da mão e cruza todas as faixas; 560 px passa pelos pés, não pelo rosto nem pelo bicho no chão
+        6: {"atores": ["eq", "esc"], "some": {"esc": (0.0, cena(6, T_SOLTA))}, "contato": [("esc", "sap")],
+            "sai": {"esc": cena(6, 3.05)}, "legenda": (2, 560)},   # o bicho cai da mão e cruza todas as faixas; 560 px passa pelos pés, não pelo rosto nem pelo bicho no chão
         7: {"atores": ["eq"]},
     }
-    return [{"n": i + 1, "frase": F[i], "dur": _dur(i), "montar": m, "posar": p, **extra[i + 1]}
+    return [{"n": i + 1, "frase": F[i], "dur": durs[i], "montar": m, "posar": p, **extra[i + 1]}
             for i, (m, p) in enumerate(fs)]

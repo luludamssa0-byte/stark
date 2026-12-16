@@ -530,6 +530,64 @@ def ponto(numero="47"):
 EPISODIOS = "episodios"  # pasta de episódios do canal; --canal troca (padrão: Canal 3, pastas de sempre)
 
 
+# ---------------------------------------------------------------- tempo da voz (qualquer canal)
+def tempos_da_voz(pasta_ep):
+    """audio/tempos_voz.json do episódio (scripts/tempos_voz.py: medido da voz gravada) ou None se ainda não há voz."""
+    p = os.path.join(pasta_ep, "audio", "tempos_voz.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.isfile(p) else None
+
+
+class Encaixe:
+    """Relógio da cena -> relógio da animação, liso: marcas [(t_cena, t_anim), ...] ligadas por cúbica monótona
+    (Fritsch–Carlson). A velocidade muda sem tranco, cada quadro cai num instante exato (nada de acelerar o vídeo
+    pronto, que repete ou pula quadro) e dá para pôr cada ação em cima da palavra que a voz diz."""
+
+    def __init__(self, marcas):
+        self.x = [float(a) for a, _ in marcas]; self.y = [float(b) for _, b in marcas]
+        n = len(self.x)
+        d = [(self.y[i + 1] - self.y[i]) / (self.x[i + 1] - self.x[i]) for i in range(n - 1)]
+        if any(v <= 0 for v in d):
+            raise ValueError(f"marcas do encaixe precisam subir sempre: {marcas}")
+        m = [d[0]] + [(d[i - 1] + d[i]) / 2 for i in range(1, n - 1)] + [d[-1]]
+        for i in range(n - 1):
+            a, b = m[i] / d[i], m[i + 1] / d[i]
+            if a * a + b * b > 9:
+                k = 3 / math.sqrt(a * a + b * b); m[i] = k * a * d[i]; m[i + 1] = k * b * d[i]
+        self.m = m
+
+    def __call__(self, t):
+        x, y, m = self.x, self.y, self.m
+        if t <= x[0]:
+            return y[0] + m[0] * (t - x[0])
+        if t >= x[-1]:
+            return y[-1] + m[-1] * (t - x[-1])
+        i = max(k for k in range(len(x) - 1) if x[k] <= t)
+        h = x[i + 1] - x[i]; s = (t - x[i]) / h
+        return ((2 * s ** 3 - 3 * s ** 2 + 1) * y[i] + (s ** 3 - 2 * s ** 2 + s) * h * m[i]
+                + (-2 * s ** 3 + 3 * s ** 2) * y[i + 1] + (s ** 3 - s ** 2) * h * m[i + 1])
+
+    def velocidades(self):
+        return [round(v, 2) for v in self.m]
+
+    def cena(self, t_anim):
+        """Inverso: em que instante da cena a animação chega em t_anim."""
+        a, b = self.x[0] - 60, self.x[-1] + 60
+        for _ in range(60):
+            c = (a + b) / 2
+            a, b = (c, b) if self(c) < t_anim else (a, c)
+        return (a + b) / 2
+
+
+def encaixar(posar, marcas):
+    """posar(ctx, t, u) rodando no relógio do Encaixe; o u (câmera) continua o da cena, que já dura o tempo da fala."""
+    e = Encaixe(marcas)
+
+    def p(ctx, t, u):
+        return posar(ctx, e(t), u)
+    p.encaixe = e
+    return p
+
+
 def pasta_episodios(nome_canal=None):
     """Pasta de episódios do canal pedido (canais/<slug>/canal.json). Sem canal: a do Canal 3, como sempre."""
     if not nome_canal:
@@ -560,7 +618,7 @@ def render_cena(ep, cena, fps, saida_dir, quadro_t=None):
         os.replace(out + ".png", out)
         return out
     d = tempfile.mkdtemp(prefix=f"{ep}c{cena['n']}_")
-    n = max(2, int(math.ceil(dur * fps)))
+    n = max(2, int(math.ceil(dur * fps - 1e-3)))
     t0 = time.time()
     for i in range(n):
         t = i / fps

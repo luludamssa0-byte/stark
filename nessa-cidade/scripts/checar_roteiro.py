@@ -151,6 +151,13 @@ def checar(caminho, canal_pedido=None):
         for rx in R.get("reacoes") or []:
             if rx in normal(t):
                 A.append(f"fala {i} é reação/transição ('{rx}'): mostre na imagem ou corte")
+    # nome que não pode aparecer na fala nem no texto de tela (ex.: c2 fala da cidade só de modo indireto)
+    tela_txt = [t for t in (r.get("texto_tela") or []) if t]
+    for nome in R.get("nomes_proibidos") or []:
+        for onde, lista in (("fala", falas), ("texto de tela", tela_txt)):
+            for i, t in enumerate(lista, 1):
+                if re.search(r"\b" + re.escape(normal(nome)) + r"\b", normal(t)):
+                    E.append(f"{onde} {i} cita '{nome}' pelo nome: {R.get('nomes_proibidos_motivo', 'proibido no canal')}")
     proib = R.get("desfecho_proibido_inicio") or []
     if proib and len(falas) > 2 and re.match(r"(" + "|".join(map(re.escape, proib)) + r")\b", normal(falas[-1])):
         A.append("o desfecho abre com 'Agora'/'Aí', o mesmo jeito dos antigos")

@@ -1,6 +1,6 @@
-# Bíblia — Casa (Canal 2, governança do Luigi)
+# Bíblia — Terra Roxa (Canal 2, governança do Luigi)
 
-**Sem nichar em cidade** (Lulu, 16/12/2026: "tire em Ribeirão em todos os textos e roteiros, sem isso de nichar"). Nenhuma fala, texto de tela ou legenda cita Ribeirão; dado de uma cidade só não entra no roteiro.
+**Nome do canal: Terra Roxa. A cidade só de modo indireto** (Lulu, 16/12/2026: "tire em Ribeirão em todos os textos e roteiros, sem isso de nichar"; depois: "o nome continua com Terra Roxa, porém o resto não especifica diretamente Ribeirão, apenas de modo indireto"). Nenhuma fala, texto de tela ou legenda diz "Ribeirão" (o `checar_roteiro.py` reprova: `nomes_proibidos` na régua); referência indireta pode: "aqui", "a cidade", terra vermelha, seca longa.
 
 Só fatos, cada um com fonte. Fonte principal: doc "Canal 2: nicho, temas e roteiros para Ribeirão Preto" (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6) e mensagem da Lulu de 16/12/2026. Regras e números de roteiro ficam em `canal.json` (régua).
 
@@ -8,16 +8,16 @@ Só fatos, cada um com fonte. Fonte principal: doc "Canal 2: nicho, temas e rote
 | Campo | Valor | Fonte |
 |---|---|---|
 | O que é | Canal de vídeos da empresa de governança (cuidado e limpeza de casa) do Luigi; o canal é o principal meio de venda | mensagem da Lulu |
-| Público | quem cuida de casa, sem nichar em cidade | Lulu, 16/12/2026 (antes: Ribeirão Preto) |
-| Promessa | Resolver um problema de casa mostrando o "como" (técnica e produto) | doc, regras do canal; sem cidade (Lulu, 16/12) |
-| Temas | Escorpião, dengue, cupim na chuva; poeira e cinza de queimada na seca | doc; sem cidade (Lulu, 16/12) |
-| Formato | Vertical, até 60 s, em **3D low poly como os outros canais** (motor Blender do Nessa Cidade; só o roteiro muda); sem voz por enquanto; problema real nos 3 primeiros segundos; um problema por vídeo; texto na tela por passo; fecha pedindo salvar/seguir | mensagem da Lulu, doc; correção da Lulu em 16/12: 3D low poly, sem voz |
+| Público | quem cuida de casa; a cidade só de modo indireto, nunca pelo nome | Lulu, 16/12/2026 (antes: Ribeirão Preto) |
+| Promessa | Resolver um problema de casa mostrando o "como" (técnica e produto) | doc, regras do canal; cidade só indireta (Lulu, 16/12) |
+| Temas | Escorpião, dengue, cupim na chuva; poeira e cinza de queimada na seca | doc; cidade só indireta (Lulu, 16/12) |
+| Formato | Vertical, até 60 s, em **3D low poly como os outros canais** (motor Blender do Nessa Cidade; só o roteiro muda); voz gravada pela Lulu (EP01); problema real nos 3 primeiros segundos; um problema por vídeo; texto na tela por passo; fecha pedindo salvar/seguir | mensagem da Lulu, doc; correção da Lulu em 16/12: 3D low poly, sem voz |
 | Responsável técnica | Michele revisa a técnica antes de gravar (a base dela ainda está vazia: a entrevista não começou) | doc |
 | Plataformas | YouTube, Instagram e TikTok | mensagem da Lulu, 16/12/2026 (corrigida às 13:09 UTC) |
-| Voz | fluxo grátis (sem ElevenLabs nem Higgsfield); voz exata [FALTA] | mensagem da Lulu |
+| Voz | a Lulu gera no ElevenLabs, na conta dela (EP01: "Fabio Oliveira - Deep Portuguese"); os agentes não geram voz nem gastam crédito, só medem e montam | arquivo da Lulu, 16/12/2026 |
 
 ## 2. Regras de conteúdo (do doc)
-- Todo vídeo resolve um problema de casa, mostrando o "como" na tela. Sem citar cidade.
+- Todo vídeo resolve um problema de casa, mostrando o "como" na tela. Ribeirão nunca pelo nome; "aqui" e "a cidade" podem.
 - O gancho mostra o problema real nos 3 primeiros segundos, sem apresentação.
 - Um vídeo, um problema. Até 60 segundos.
 - Número ou fato só com fonte, e com o ano dito na fala.
@@ -27,7 +27,7 @@ Só fatos, cada um com fonte. Fonte principal: doc "Canal 2: nicho, temas e rote
 - Régua antes de postar: 0 a 2 pontos em Gancho, Reconhece (quem cuida de casa se reconhece no problema), Como, Segurança e fato, Produto, Próximo passo; posta com 9 ou mais e Segurança e fato = 2.
 
 ## 3. Problemas de casa (dados com fonte, como estão no doc)
-Os números abaixo são de Ribeirão Preto: ficam como registro, **fora dos roteiros** (dado de uma cidade só nicha o vídeo; Lulu, 16/12/2026). Para usar número na fala, ache um dado nacional com fonte e ano.
+Os números abaixo são de Ribeirão Preto. Na fala, só de modo indireto ("a cidade teve...", com o ano falado), nunca com o nome (Lulu, 16/12/2026). A fonte com o nome fica aqui e no `fatos` do roteiro, fora da tela.
 | Problema | Dado | Época | Fonte |
 |---|---|---|---|
 | Escorpião dentro de casa | 1.531 casos em Ribeirão de janeiro a outubro de 2025 | ano todo, mais no calor e na chuva | ACidade ON, dez. 2025 — https://www.acidadeon.com/ribeiraopreto/cotidiano/saiba-o-que-fazer-se-seu-filho-for-picado-por-escorpiao-em-ribeirao-preto/ |
@@ -49,7 +49,7 @@ Em aberto: água com calcário em Ribeirão (sem dado confiável; perguntar à M
 Views e média de perfil desses criadores não foram lidas na fonte original: `[FALTA]` se forem usadas como referência de roteiro.
 
 ## 5. Temas ranqueados (doc)
-1 Por onde o escorpião entra · 2 Criadouros de dengue escondidos · 3 Noite da revoada de cupins · 4 Ralo: escorpião, barata e cheiro · 5 O que não misturar na faxina · 6 Quintal depois da chuva forte · 7 Cama e sapato contra escorpião · 8 Mofo no armário na chuva · 9 Poeira vermelha que volta · 10 Cinza de queimada na piscina e no quintal · 11 Roupa no varal com fuligem · 12 Janela e tela na poeira · 13 Casa no ar seco · 14 Kit básico da casa de Ribeirão · 15 Faxina de 15 minutos no calor · 16 Ventilador e ar-condicionado sujos · 17 Piso que não fica limpo com terra · 18 Mitos de limpeza testados.
+1 Por onde o escorpião entra · 2 Criadouros de dengue escondidos · 3 Noite da revoada de cupins · 4 Ralo: escorpião, barata e cheiro · 5 O que não misturar na faxina · 6 Quintal depois da chuva forte · 7 Cama e sapato contra escorpião · 8 Mofo no armário na chuva · 9 Poeira vermelha que volta · 10 Cinza de queimada na piscina e no quintal · 11 Roupa no varal com fuligem · 12 Janela e tela na poeira · 13 Casa no ar seco · 14 Kit básico da casa daqui · 15 Faxina de 15 minutos no calor · 16 Ventilador e ar-condicionado sujos · 17 Piso que não fica limpo com terra · 18 Mitos de limpeza testados.
 Os temas 6, 8, 15, 16 e 17 dependem da técnica da Michele e ainda não têm fonte.
 
 ## 6. Episódios

@@ -6,12 +6,12 @@ Uma orquestra de agentes produz os **4 canais** de vídeo da Lulu. Cada comando 
 | id | Canal | Situação | Onde |
 |---|---|---|---|
 | c1 | Biografias (YouTube; fatos com fonte, voz central) | rascunho: formato, régua e voz `[FALTA]`; imagem 3D low poly como todos | `canais/canal-1-biografias/` |
-| c2 | Casa: governança do Luigi, sem nichar em cidade (vertical até 60 s, 3D low poly como os outros, sem voz por enquanto; a Michele revisa o roteiro) | ativo (YouTube, Instagram e TikTok) | `canais/canal-2-a-definir/` (a pasta manteve o nome antigo) |
+| c2 | Terra Roxa: casa, governança do Luigi; Ribeirão nunca pelo nome, só de modo indireto (vertical até 60 s, 3D low poly como os outros, sem voz por enquanto; a Michele revisa o roteiro) | ativo (YouTube, Instagram e TikTok) | `canais/canal-2-a-definir/` (a pasta manteve o nome antigo) |
 | c3 | Nessa Cidade (Shorts/Reels/TikTok, "Nessa cidade, [regra absurda]") | ativo | `canais/canal-3-nessa-cidade/canal.json` → pastas de sempre (`biblia/`, `episodios/`, `quadro/`, `agentes/<papel>/memoria.md`) |
 | c4 | RPG de progressão (YouTube; bíblia da série) | rascunho | `canais/canal-4-rpg-progressao/` |
 
 `python scripts/canal.py listar` · `validar` (o que falta) · `caminhos <canal> --papel <papel>` (o que cada agente lê e escreve).
-Apelidos aceitos: `c1`/`1`/`biografias`, `c2`/`2`/`casa`/`governanca`/`ribeirao`, `c3`/`3`/`nessa`, `c4`/`4`/`rpg`.
+Apelidos aceitos: `c1`/`1`/`biografias`, `c2`/`2`/`casa`/`terra-roxa`/`governanca`/`ribeirao`, `c3`/`3`/`nessa`, `c4`/`4`/`rpg`.
 
 ## Regras duras
 - Todo canal é feito no mesmo 3D low poly (motor Blender do projeto). O que muda de canal para canal é o roteiro, não o jeito de fazer o conteúdo (Lulu, 16/12/2026).
