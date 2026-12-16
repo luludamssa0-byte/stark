@@ -1,0 +1,10 @@
+{
+ "cena": 7,
+ "frase": "Picada, principalmente em criança, é direto pro pronto atendimento. Salva e manda pra quem mora aqui.",
+ "dur_s": 5.0,
+ "quadros": 150,
+ "fps_render": 30,
+ "rascunho": false,
+ "seg_por_quadro": 4.28,
+ "arquivo": "canais/canal-2-a-definir/episodios/EP01/cenas/c07.mp4"
+}

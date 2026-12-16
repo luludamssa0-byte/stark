@@ -1,0 +1,21 @@
+{
+ "ep": "EP01",
+ "canal": "c2",
+ "videos": [
+  {
+   "arquivo": "/home/user/stark/nessa-cidade/canais/canal-2-a-definir/episodios/EP01/cenas/c02.mp4",
+   "largura": 1080,
+   "altura": 1920,
+   "fps": 30.0,
+   "quadros": 270,
+   "repetidos": 0,
+   "repetidos_pct": 0.0,
+   "movimento_mediano": 0.25,
+   "problemas": [],
+   "folhas": [
+    "folha_c02_01.png",
+    "folha_c02_02.png"
+   ]
+  }
+ ]
+}

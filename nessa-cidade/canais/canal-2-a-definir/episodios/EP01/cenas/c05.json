@@ -2,8 +2,9 @@
  "cena": 5,
  "frase": "Escorpião come barata. Lixo fechado e quintal sem entulho tiram a comida dele.",
  "dur_s": 10.0,
- "quadros": 150,
- "fps_render": 15,
- "seg_por_quadro": 7.33,
- "arquivo": "/home/user/stark/nessa-cidade/canais/canal-2-a-definir/episodios/EP01/cenas/c05.mp4"
+ "quadros": 300,
+ "fps_render": 30,
+ "rascunho": false,
+ "seg_por_quadro": 3.23,
+ "arquivo": "canais/canal-2-a-definir/episodios/EP01/cenas/c05.mp4"
 }

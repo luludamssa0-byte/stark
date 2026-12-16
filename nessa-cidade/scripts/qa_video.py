@@ -22,6 +22,8 @@ sys.path.insert(0, AQUI)
 PW, PH = 54, 96            # tamanho reduzido para medir diferença entre quadros
 ANDANDO = 0.06             # diferença média (0..255) entre quadros vizinhos acima disso = cena em movimento
 RAZAO_REP = 0.35           # quadro com diferença menor que isso x a dos vizinhos = repetido
+DUP_MAX = 0.055            # quadro duplicado de verdade fica abaixo disso (medido: <= 0,051 nos clipes a 15 dobrado);
+                           # acima é a virada de um movimento rápido (tampa que bate, sapato chacoalhado), que é real
 PARADO = 0.02              # diferença abaixo disso = imagem parada
 CONGELA_S = 1.5
 TRANCO_X = 6.0             # vezes a mediana da vizinhança
@@ -67,7 +69,7 @@ def analisar(arq, cortes=()):
     # Os DOIS vizinhos precisam mudar (o menor deles serve de régua): um pico isolado do codificador ao lado de um
     # quadro calmo não é repetição.
     rep = [i + 1 for i in range(1, len(d) - 1)
-           if min(d[i - 1], d[i + 1]) > ANDANDO and d[i] < RAZAO_REP * min(d[i - 1], d[i + 1])]
+           if min(d[i - 1], d[i + 1]) > ANDANDO and d[i] < min(DUP_MAX, RAZAO_REP * min(d[i - 1], d[i + 1]))]
     for q in rep:
         prob.append({"tipo": "QUADRO REPETIDO", "t": round(q / fps, 2),
                      "txt": "quadro quase igual ao anterior no meio de movimento (travadinha)"})

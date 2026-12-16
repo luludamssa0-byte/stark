@@ -407,7 +407,7 @@ P5 = [(0.0, *E5a, Z5, rumo(E5a, E5b), 0), (0.3, *E5a, Z5, rumo(E5a, E5b), 0), (2
 
 
 def p5(ctx, t, u):
-    camera(ctx, (0.3, -6.6, 3.3), (0.1, -5.6, 2.9), (0.0, 1.0, 0.85), u, lente=30)
+    camera(ctx, (0.3, -5.9, 2.4), (0.2, -5.3, 2.2), (0.05, 0.9, 1.0), u, lente=30)
     pose_escorpiao(ctx["esc"], t, P5)
     ctx["tampa"].rotation_euler.x = rad(-75 * (1 - suave(faixa(t, 2.6, 3.5))))
     braco(ctx["eq"], -15 - 40 * suave(faixa(t, 2.4, 2.9)) + 40 * suave(faixa(t, 3.6, 4.1))
@@ -430,7 +430,7 @@ def p5(ctx, t, u):
 
 
 S6 = 0.6
-BOCA6 = Vector((0.3, -0.9, -0.3)).normalized()
+BOCA6 = Vector((0.75, -0.35, -0.55)).normalized()   # boca para a direita e para baixo: a câmera vê o sapato de lado
 
 
 def c6():  # sacode o sapato antes de calçar
@@ -440,7 +440,8 @@ def c6():  # sacode o sapato antes de calçar
     braco(ctx["eq"], -70)
     bpy.context.view_layer.update()
     ctx["sap"] = na_mao(ctx["eq"], lambda c: sapato("sap", c), (0, -0.45, -1.1))
-    # vira o sapato na mão: boca aberta para a frente e para baixo (longe do corpo), bico para cima
+    # vira o sapato na mão: boca aberta para a direita e para baixo (longe do corpo), bico para cima; de perfil para a
+    # câmera (sola branca à vista), senão vira um bloco preto
     bpy.context.view_layer.update()
     sp = ctx["sap"]; pos = sp.matrix_world.translation.copy()
     z = BOCA6; y = -(Vector((0, 0, 1)) - z * z.z).normalized(); x = y.cross(z)
@@ -451,6 +452,7 @@ def c6():  # sacode o sapato antes de calçar
     return ctx
 
 
+FUGA6 = 3.8        # x onde o escorpião some pela direita
 T_SOLTA = 2.3      # o braço já parou de sacudir (1,9–2,2 s): o bicho escorrega para fora do sapato e cai na frente
 
 
@@ -480,14 +482,18 @@ def p6(ctx, t, u):
     z = z0 + (chao_z - z0) * suave(q) * (0.25 + 0.75 * q)
     if q >= 1.0:
         d = (b.x + n.x * 0.55, b.y + n.y * 0.55 - 0.35)
-        fim = (0.85, d[1] + 0.35)
-        P = [(T_SOLTA + 0.55, *d, chao_z, -90, 0), (3.3, *d, chao_z, -90, 0), (3.9, *d, chao_z, rumo(d, fim), 0),
+        fim = (FUGA6, d[1] - 0.4)       # foge pela direita e sai do quadro (de perfil, dá para ver que é escorpião)
+        P = [(T_SOLTA + 0.55, *d, chao_z, -90, 0), (3.2, *d, chao_z, -90, 0), (3.7, *d, chao_z, rumo(d, fim), 0),
              (5.6, *fim, chao_z, rumo(d, fim), 0), (8.0, *fim, chao_z, rumo(d, fim), 0)]
         pose_escorpiao(esc, t, P)
     else:
         esc.location = (x, y, z)
         esc.rotation_euler = (rad(160 * (1 - suave(q * 1.5))), 0, rad(-90))
-    cabeca(ctx["eq"], -25 * suave(faixa(t, T_SOLTA, T_SOLTA + 0.6)), 15 + 10 * suave(faixa(t, T_SOLTA, T_SOLTA + 0.6)))
+    # olha o bicho cair (para a direita, giro positivo), acompanha a fuga e relaxa: abaixa o braço com o sapato
+    cabeca(ctx["eq"], 20 * suave(faixa(t, T_SOLTA, T_SOLTA + 0.6)) + 25 * suave(faixa(t, 3.7, 5.4))
+           - 45 * suave(faixa(t, 5.8, 6.8)),
+           15 + 10 * suave(faixa(t, T_SOLTA, T_SOLTA + 0.6)) - 25 * suave(faixa(t, 5.8, 6.8)))
+    braco(ctx["eq"], -70 + 50 * suave(faixa(t, 6.0, 7.0)))
 
 
 def c7():  # picada é pronto atendimento; salva e manda
@@ -520,7 +526,8 @@ def CENAS():
         3: {"atores": ["esc"]},
         4: {"atores": ["tubo"]},
         5: {"atores": ["esc", "eq", "tampa"], "pequeno_ok": ["tampa"]},
-        6: {"atores": ["eq", "esc"], "some": {"esc": (0.0, T_SOLTA / _dur(5))}, "contato": [("esc", "sap")]},
+        6: {"atores": ["eq", "esc"], "some": {"esc": (0.0, T_SOLTA / _dur(5))}, "contato": [("esc", "sap")],
+            "sai": {"esc": 3.8 / _dur(5)}},
         7: {"atores": ["eq"]},
     }
     return [{"n": i + 1, "frase": F[i], "dur": _dur(i), "montar": m, "posar": p, **extra[i + 1]}
