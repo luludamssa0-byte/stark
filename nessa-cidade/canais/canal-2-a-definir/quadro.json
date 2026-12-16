@@ -1,0 +1,463 @@
+{
+  "canal": "Casa em Ribeirão (governança)",
+  "canal_id": "c2",
+  "versao_formato": 1,
+  "atualizado_em": "2026-12-16T10:06:09-03:00",
+  "config": {
+    "redes": [
+      "youtube",
+      "instagram",
+      "tiktok"
+    ],
+    "buffer_alvo": 3,
+    "max_posts_por_dia_por_rede": 1,
+    "limite_parado_horas": 24,
+    "fase_confianca_eps": 5,
+    "max_devolucoes_qualidade": 2,
+    "dias_monitorando": 7,
+    "fuso": "America/Sao_Paulo"
+  },
+  "episodios": [
+    {
+      "id": "EP01",
+      "numero": 1,
+      "titulo": "Por onde o escorpião entra",
+      "regra": "Em Ribeirão, o escorpião entra por aqui.",
+      "status": "Enredo pronto",
+      "criado_em": "2026-12-16T10:06:08-03:00",
+      "atualizado_em": "2026-12-16T10:06:08-03:00",
+      "bloqueio": {
+        "quando": "2026-12-16T10:06:08-03:00",
+        "agente": "enredo",
+        "motivo": "aguardando revisão da Michele antes de gravar (roteiro do doc do Canal 2; nada gravado)"
+      },
+      "enredo": {
+        "roteiro": "canais/canal-2-a-definir/episodios/EP01/roteiro.json",
+        "fonte": "doc do Canal 2 (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6)"
+      },
+      "visual": {},
+      "audio": {},
+      "cenas": {},
+      "edicao": {},
+      "resultado": {
+        "youtube": null,
+        "instagram": null,
+        "tiktok": null
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-16T10:06:08-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-16T10:06:08-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        }
+      ]
+    },
+    {
+      "id": "EP02",
+      "numero": 2,
+      "titulo": "Dengue escondida na sua casa",
+      "regra": "Tem criadouro de dengue na sua cozinha. Olha aqui.",
+      "status": "Enredo pronto",
+      "criado_em": "2026-12-16T10:06:08-03:00",
+      "atualizado_em": "2026-12-16T10:06:08-03:00",
+      "bloqueio": {
+        "quando": "2026-12-16T10:06:08-03:00",
+        "agente": "enredo",
+        "motivo": "aguardando revisão da Michele antes de gravar (roteiro do doc do Canal 2; nada gravado)"
+      },
+      "enredo": {
+        "roteiro": "canais/canal-2-a-definir/episodios/EP02/roteiro.json",
+        "fonte": "doc do Canal 2 (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6)"
+      },
+      "visual": {},
+      "audio": {},
+      "cenas": {},
+      "edicao": {},
+      "resultado": {
+        "youtube": null,
+        "instagram": null,
+        "tiktok": null
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-16T10:06:08-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-16T10:06:08-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        }
+      ]
+    },
+    {
+      "id": "EP03",
+      "numero": 3,
+      "titulo": "A noite da revoada de cupins",
+      "regra": "Apareceu isso na sua luz? Faz isso antes de dormir.",
+      "status": "Enredo pronto",
+      "criado_em": "2026-12-16T10:06:08-03:00",
+      "atualizado_em": "2026-12-16T10:06:09-03:00",
+      "bloqueio": {
+        "quando": "2026-12-16T10:06:09-03:00",
+        "agente": "enredo",
+        "motivo": "aguardando revisão da Michele antes de gravar (roteiro do doc do Canal 2; nada gravado)"
+      },
+      "enredo": {
+        "roteiro": "canais/canal-2-a-definir/episodios/EP03/roteiro.json",
+        "fonte": "doc do Canal 2 (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6)"
+      },
+      "visual": {},
+      "audio": {},
+      "cenas": {},
+      "edicao": {},
+      "resultado": {
+        "youtube": null,
+        "instagram": null,
+        "tiktok": null
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-16T10:06:08-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-16T10:06:09-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        }
+      ]
+    },
+    {
+      "id": "EP04",
+      "numero": 4,
+      "titulo": "A poeira vermelha que volta no dia seguinte",
+      "regra": "Você limpa e no outro dia está assim de novo? O erro é esse.",
+      "status": "Enredo pronto",
+      "criado_em": "2026-12-16T10:06:09-03:00",
+      "atualizado_em": "2026-12-16T10:06:09-03:00",
+      "bloqueio": {
+        "quando": "2026-12-16T10:06:09-03:00",
+        "agente": "enredo",
+        "motivo": "aguardando revisão da Michele antes de gravar (roteiro do doc do Canal 2; nada gravado)"
+      },
+      "enredo": {
+        "roteiro": "canais/canal-2-a-definir/episodios/EP04/roteiro.json",
+        "fonte": "doc do Canal 2 (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6)"
+      },
+      "visual": {},
+      "audio": {},
+      "cenas": {},
+      "edicao": {},
+      "resultado": {
+        "youtube": null,
+        "instagram": null,
+        "tiktok": null
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-16T10:06:09-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-16T10:06:09-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        }
+      ]
+    },
+    {
+      "id": "EP05",
+      "numero": 5,
+      "titulo": "Caiu cinza de queimada no quintal",
+      "regra": "Caiu cinza de queimada? Não varre seco.",
+      "status": "Enredo pronto",
+      "criado_em": "2026-12-16T10:06:09-03:00",
+      "atualizado_em": "2026-12-16T10:06:09-03:00",
+      "bloqueio": {
+        "quando": "2026-12-16T10:06:09-03:00",
+        "agente": "enredo",
+        "motivo": "aguardando revisão da Michele antes de gravar (roteiro do doc do Canal 2; nada gravado)"
+      },
+      "enredo": {
+        "roteiro": "canais/canal-2-a-definir/episodios/EP05/roteiro.json",
+        "fonte": "doc do Canal 2 (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6)"
+      },
+      "visual": {},
+      "audio": {},
+      "cenas": {},
+      "edicao": {},
+      "resultado": {
+        "youtube": null,
+        "instagram": null,
+        "tiktok": null
+      },
+      "revisao": {
+        "qualidade": null,
+        "youtuber": null,
+        "lulu": null
+      },
+      "postagem": {
+        "youtube": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "instagram": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        },
+        "tiktok": {
+          "status": "pendente",
+          "titulo": null,
+          "descricao": null,
+          "hashtags": [],
+          "capa": null,
+          "horario": null,
+          "data": null,
+          "link": null,
+          "views": null,
+          "metricas": {}
+        }
+      },
+      "devolucoes": [],
+      "recados": [],
+      "historico": [
+        {
+          "quando": "2026-12-16T10:06:09-03:00",
+          "agente": "enredo",
+          "de": null,
+          "para": "Ideia",
+          "motivo": "criado"
+        },
+        {
+          "quando": "2026-12-16T10:06:09-03:00",
+          "agente": "enredo",
+          "de": "Ideia",
+          "para": "Enredo pronto",
+          "motivo": ""
+        }
+      ]
+    }
+  ],
+  "banco_de_ideias": []
+}

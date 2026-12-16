@@ -1,0 +1,94 @@
+{
+ "id": "EP04",
+ "canal": "c2",
+ "titulo": "A poeira vermelha que volta no dia seguinte",
+ "quando_postar": "julho a outubro",
+ "fonte_do_roteiro": "doc 'Canal 2: nicho, temas e roteiros para Ribeirão Preto' (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6), roteiro 4, copiado sem mudança em 2026-12-16",
+ "revisao": {
+  "status": "aguardando revisão da Michele",
+  "antes_de": "gravar",
+  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]"
+ },
+ "frases": [
+  [
+   "gancho",
+   "",
+   "Você limpa e no outro dia está assim de novo? O erro é esse."
+  ],
+  [
+   "passo",
+   "",
+   "Espanador só joga a poeira pro ar, e ela cai de novo."
+  ],
+  [
+   "passo",
+   "",
+   "Usa pano de microfibra quase seco, só úmido. Ele prende o pó."
+  ],
+  [
+   "passo",
+   "",
+   "Começa do alto e termina no chão. Se fizer ao contrário, suja o que já limpou."
+  ],
+  [
+   "passo",
+   "",
+   "Nos dias de vento, fecha a janela na hora mais quente e deixa um tapete na porta."
+  ],
+  [
+   "fim",
+   "",
+   "Em Ribeirão a terra é vermelha e a seca é longa. Limpar certo dura mais."
+  ]
+ ],
+ "tempos": [
+  "0–3 s",
+  "3–12 s",
+  "12–22 s",
+  "22–32 s",
+  "32–42 s",
+  "42–50 s"
+ ],
+ "texto_tela": [
+  "POEIRA VOLTOU?",
+  "Espanador espalha",
+  "1. Pano úmido",
+  "2. De cima pra baixo",
+  "3. Janela fechada no vento",
+  "Salva pra seca"
+ ],
+ "beats": [
+  {
+   "fala": 1,
+   "tempo": "0–3 s",
+   "cena": "Dedo passando no móvel e saindo vermelho"
+  },
+  {
+   "fala": 2,
+   "tempo": "3–12 s",
+   "cena": "Espanador levantando pó no contraluz"
+  },
+  {
+   "fala": 3,
+   "tempo": "12–22 s",
+   "cena": "Pano de microfibra levemente úmido no móvel"
+  },
+  {
+   "fala": 4,
+   "tempo": "22–32 s",
+   "cena": "Limpeza de cima para baixo, chão por último"
+  },
+  {
+   "fala": 5,
+   "tempo": "32–42 s",
+   "cena": "Janela fechada, tapete na porta"
+  },
+  {
+   "fala": 6,
+   "tempo": "42–50 s",
+   "cena": "Antes e depois do pano"
+  }
+ ],
+ "fatos": [],
+ "fonte_da_tecnica": "práticas comuns, sem fonte oficial (doc): a Michele confirma ou corrige cada passo"
+}

@@ -26,8 +26,10 @@ PADRAO = "c3"
 PAPEIS = ["orquestrador", "enredo", "visual", "audio", "cenas", "edicao", "qualidade", "qualidade-views",
           "qualidade-metricas", "qualidade-comparacao", "postagem", "despachante", "youtuber",
           "youtuber-views", "youtuber-metricas"]
-OBRIGATORIOS = ["descricao", "formato.tipo", "formato.plataformas", "formato.idioma", "regua.palavras_por_s",
-                "regua.total_max", "regua.gancho_max_palavras", "voz.provedor", "producao.imagem", "producao.montagem"]
+OBRIGATORIOS = ["descricao", "formato.tipo", "formato.plataformas", "formato.idioma",
+                "voz.provedor", "producao.imagem", "producao.montagem"]
+# tamanho do roteiro: por palavras (voz medida) OU por segundos planejados na coluna de tempo
+TAMANHO = (["regua.palavras_por_s", "regua.total_max", "regua.gancho_max_palavras"], ["regua.duracao_max_s", "regua.gancho_max_s"])
 
 
 def falha(msg):
@@ -85,6 +87,8 @@ def _pega(c, ponto):
 
 def faltas(c):
     fs = [k for k in OBRIGATORIOS if falta(_pega(c, k))]
+    if all(any(falta(_pega(c, k)) for k in grupo) for grupo in TAMANHO):
+        fs += [k for k in TAMANHO[0] if falta(_pega(c, k))] or ["regua: tamanho (palavras ou segundos)"]
     for k in ("biblia", "mural"):
         if not os.path.isfile(caminho(c, k)):
             fs.append(f"arquivo {caminho(c, k, absoluto=False)}")

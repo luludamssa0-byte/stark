@@ -43,16 +43,30 @@ def frase(f):
     return f[0], f[1], f[2]
 
 
-def checa_fatos(r, E):
+def checa_fatos(r, R, falas, E):
     fatos = r.get("fatos")
-    if not fatos:
-        E.append("o canal exige 'fatos' (cada fato do roteiro com 'fonte' lida): não há nenhum")
+    if fatos is None:
+        E.append("o canal exige 'fatos' (cada número ou fato do roteiro com 'fonte' lida; sem nenhum, escreva \"fatos\": [])")
         return
+    texto = normal(" ".join(falas))
     for i, f in enumerate(fatos, 1):
-        fonte = (f.get("fonte") or "").strip() if isinstance(f, dict) else ""
+        f = f if isinstance(f, dict) else {"texto": str(f)}
+        fonte = (f.get("fonte") or "").strip()
+        txt = f.get("texto", "?")
         if not fonte or "[FALTA" in fonte:
-            txt = f.get("texto", "?") if isinstance(f, dict) else str(f)
-            E.append(f"fato {i} sem fonte: '{txt[:60]}' (canal exige data e fato com fonte, nada inventado)")
+            E.append(f"fato {i} sem fonte: '{txt[:60]}' (canal exige fato com fonte, nada inventado)")
+        if R.get("fatos_exigem_ano"):
+            ano = str(f.get("ano") or "").strip()
+            if not ano:
+                E.append(f"fato {i} sem 'ano': '{txt[:60]}'")
+            elif ano not in texto:
+                E.append(f"fato {i}: o ano {ano} não é dito na fala (o canal pede o ano falado junto do dado)")
+
+
+def fim_seg(t):
+    """'42–50 s' → 50.0"""
+    n = re.findall(r"\d+(?:[.,]\d+)?", str(t))
+    return float(n[-1].replace(",", ".")) if n else None
 
 
 def checa_continuidade(r, c, E):
@@ -95,7 +109,7 @@ def checar(caminho, canal_pedido=None):
     res = {"id": r.get("id", os.path.basename(caminho)), "canal": c["id"], "falas": len(falas), "palavras": total,
            "fala_estimada_s": seg(total), "gancho_palavras": gw, "gancho_estimado_s": seg(gw), "erros": [], "avisos": []}
     E, A = res["erros"], res["avisos"]
-    if not pps:
+    if not pps and not R.get("duracao_max_s"):
         A.append(f"canal {c['id']} sem 'palavras_por_s' na régua: segundos não estimados ([FALTA] em canal.json)")
 
     ab = R.get("abertura")
@@ -172,8 +186,30 @@ def checar(caminho, canal_pedido=None):
             A.append("referências incompletas ([FALTA] em 'referencias'): o método pede views, média do perfil e transcrição")
         if not refs:
             A.append("sem 'referencias' (gestor-de-conteudo: 3 a 5 virais do nicho + 2 a 4 de fora, com views e média do perfil)")
+    tempos = r.get("tempos")
+    if R.get("duracao_max_s") or R.get("gancho_max_s"):
+        if not tempos or len(tempos) != len(falas):
+            A.append("sem 'tempos' (um por fala, ex.: '0–3 s'): duração e gancho não conferidos")
+        else:
+            fim, g_fim = fim_seg(tempos[-1]), fim_seg(tempos[0])
+            res["duracao_planejada_s"] = fim
+            if R.get("duracao_max_s") and fim and fim > R["duracao_max_s"]:
+                E.append(f"vídeo planejado com {fim:g} s (máx. {R['duracao_max_s']} s)")
+            if R.get("gancho_max_s") and g_fim and g_fim > R["gancho_max_s"]:
+                E.append(f"o problema só aparece até {g_fim:g} s (máx. {R['gancho_max_s']} s)")
+    for termo, motivo in (R.get("alertas") or {}).items():
+        if normal(termo) in texto:
+            A.append(f"confira '{termo}': {motivo}")
+    fim_ok = R.get("fim_deve_conter")
+    if fim_ok:
+        ult = normal(falas[-1] + " " + (r.get("texto_tela") or [""])[-1] + " " + (r.get("cta_tela") or ""))
+        if not any(normal(w) in ult for w in fim_ok):
+            A.append(f"o fim não pede {' / '.join(fim_ok)} (nem na fala nem na tela)")
+    rev = R.get("revisao_antes_de_gravar")
+    if rev and (r.get("revisao") or {}).get("status") != "aprovado":
+        A.append(f"aguardando revisão de {rev} antes de gravar")
     if R.get("exige_fatos_com_fonte"):
-        checa_fatos(r, E)
+        checa_fatos(r, R, falas, E)
     if R.get("exige_continuidade"):
         checa_continuidade(r, c, E)
     res["passou"] = not E

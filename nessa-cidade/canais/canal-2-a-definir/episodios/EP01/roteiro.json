@@ -1,0 +1,112 @@
+{
+ "id": "EP01",
+ "canal": "c2",
+ "titulo": "Por onde o escorpião entra",
+ "quando_postar": "agora",
+ "fonte_do_roteiro": "doc 'Canal 2: nicho, temas e roteiros para Ribeirão Preto' (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6), roteiro 1, copiado sem mudança em 2026-12-16",
+ "revisao": {
+  "status": "aguardando revisão da Michele",
+  "antes_de": "gravar",
+  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]"
+ },
+ "frases": [
+  [
+   "gancho",
+   "",
+   "Em Ribeirão, o escorpião entra por aqui."
+  ],
+  [
+   "passo",
+   "",
+   "Ralo de banheiro, cozinha e área: tampa que fecha ou tela fina. À noite, fechado."
+  ],
+  [
+   "passo",
+   "",
+   "O vão embaixo da porta é a segunda entrada. Um veda-porta de borracha resolve."
+  ],
+  [
+   "passo",
+   "",
+   "Frestas na parede, no rodapé e no batente: veda com massa ou silicone."
+  ],
+  [
+   "passo",
+   "",
+   "Escorpião come barata. Lixo fechado e quintal sem entulho tiram a comida dele."
+  ],
+  [
+   "passo",
+   "",
+   "E sacode o sapato antes de calçar. Só até outubro de 2025, Ribeirão teve mais de 1.500 casos."
+  ],
+  [
+   "fim",
+   "",
+   "Picada, principalmente em criança, é direto pro pronto atendimento. Salva e manda pra quem mora aqui."
+  ]
+ ],
+ "tempos": [
+  "0–3 s",
+  "3–12 s",
+  "12–22 s",
+  "22–32 s",
+  "32–42 s",
+  "42–50 s",
+  "50–55 s"
+ ],
+ "texto_tela": [
+  "ESCORPIÃO ENTRA POR AQUI",
+  "1. Ralo fechado à noite",
+  "2. Veda-porta",
+  "3. Frestas vedadas",
+  "4. Sem barata, sem escorpião",
+  "1.531 casos em 2025 (jan. a out.)",
+  "Picou? Pronto atendimento"
+ ],
+ "beats": [
+  {
+   "fala": 1,
+   "tempo": "0–3 s",
+   "cena": "Close no ralo do banheiro aberto"
+  },
+  {
+   "fala": 2,
+   "tempo": "3–12 s",
+   "cena": "Mão fechando o ralo com tampa que abre e fecha"
+  },
+  {
+   "fala": 3,
+   "tempo": "12–22 s",
+   "cena": "Vão embaixo da porta, depois o veda-porta"
+  },
+  {
+   "fala": 4,
+   "tempo": "22–32 s",
+   "cena": "Fresta no rodapé e na tomada sendo vedada"
+  },
+  {
+   "fala": 5,
+   "tempo": "32–42 s",
+   "cena": "Lixo bem fechado, quintal sem entulho"
+  },
+  {
+   "fala": 6,
+   "tempo": "42–50 s",
+   "cena": "Sapato sendo sacudido"
+  },
+  {
+   "fala": 7,
+   "tempo": "50–55 s",
+   "cena": "Rosto ou mão com o kit"
+  }
+ ],
+ "fatos": [
+  {
+   "texto": "1.531 casos de escorpião em Ribeirão Preto de janeiro a outubro de 2025",
+   "ano": "2025",
+   "fonte": "ACidade ON, dez. 2025 — https://www.acidadeon.com/ribeiraopreto/cotidiano/saiba-o-que-fazer-se-seu-filho-for-picado-por-escorpiao-em-ribeirao-preto/"
+  }
+ ],
+ "nota_do_doc": "O dado de 1.531 casos é o mais recente que achei, de janeiro a outubro de 2025. Se sair um número de 2026, vale trocar."
+}

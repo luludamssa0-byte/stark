@@ -1,0 +1,101 @@
+{
+ "id": "EP05",
+ "canal": "c2",
+ "titulo": "Caiu cinza de queimada no quintal",
+ "quando_postar": "agosto e setembro",
+ "fonte_do_roteiro": "doc 'Canal 2: nicho, temas e roteiros para Ribeirão Preto' (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6), roteiro 5, copiado sem mudança em 2026-12-16",
+ "revisao": {
+  "status": "aguardando revisão da Michele",
+  "antes_de": "gravar",
+  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]"
+ },
+ "frases": [
+  [
+   "gancho",
+   "",
+   "Caiu cinza de queimada? Não varre seco."
+  ],
+  [
+   "passo",
+   "",
+   "A vassoura seca joga a cinza no ar e pra dentro de casa."
+  ],
+  [
+   "passo",
+   "",
+   "Molha de leve primeiro e puxa com o rodo."
+  ],
+  [
+   "passo",
+   "",
+   "Na piscina, tira a cinza com a peneira antes de ligar o filtro."
+  ],
+  [
+   "passo",
+   "",
+   "Roupa no varal: recolhe, sacode lá fora e lava de novo. Não esfrega a mancha seca."
+  ],
+  [
+   "fim",
+   "",
+   "E usa máscara pra limpar. Em agosto de 2024, a cidade teve 14 focos de incêndio num dia só."
+  ]
+ ],
+ "tempos": [
+  "0–3 s",
+  "3–12 s",
+  "12–22 s",
+  "22–32 s",
+  "32–42 s",
+  "42–50 s"
+ ],
+ "texto_tela": [
+  "NÃO VARRE SECO",
+  "Vassoura seca espalha",
+  "1. Molha e puxa",
+  "2. Peneira antes do filtro",
+  "3. Sacode antes de lavar",
+  "Use máscara"
+ ],
+ "beats": [
+  {
+   "fala": 1,
+   "tempo": "0–3 s",
+   "cena": "Quintal e piscina com cinza preta"
+  },
+  {
+   "fala": 2,
+   "tempo": "3–12 s",
+   "cena": "Vassoura seca levantando nuvem de cinza"
+  },
+  {
+   "fala": 3,
+   "tempo": "12–22 s",
+   "cena": "Mangueira em jato fraco molhando o chão, depois rodo"
+  },
+  {
+   "fala": 4,
+   "tempo": "22–32 s",
+   "cena": "Peneira de piscina tirando a cinza"
+  },
+  {
+   "fala": 5,
+   "tempo": "32–42 s",
+   "cena": "Roupa sendo recolhida e sacudida"
+  },
+  {
+   "fala": 6,
+   "tempo": "42–50 s",
+   "cena": "Pessoa de máscara"
+  }
+ ],
+ "fatos": [
+  {
+   "texto": "14 focos de incêndio na cidade em 24 de agosto de 2024",
+   "ano": "2024",
+   "fonte": "Metrópoles, ago. 2024 — https://www.metropoles.com/sao-paulo/focos-de-incendio-em-plena-cidade-causam-panico-em-ribeirao-preto"
+  }
+ ],
+ "fonte_da_tecnica": "práticas comuns, sem fonte oficial (doc): a Michele confirma ou corrige cada passo",
+ "nota_do_doc": "As técnicas dos roteiros 4 e 5 são práticas comuns e não têm fonte oficial. A Michele pode confirmar ou corrigir cada passo antes de gravar."
+}

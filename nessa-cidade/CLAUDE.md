@@ -6,12 +6,12 @@ Uma orquestra de agentes produz os **4 canais** de vídeo da Lulu. Cada comando 
 | id | Canal | Situação | Onde |
 |---|---|---|---|
 | c1 | Biografias (YouTube; fatos com fonte, voz central) | rascunho: formato, régua, voz e motor `[FALTA]` | `canais/canal-1-biografias/` |
-| c2 | tema a definir | rascunho | `canais/canal-2-a-definir/` |
+| c2 | Casa em Ribeirão: governança do Luigi (vertical até 60 s, filmado no celular, narração grátis; a Michele revisa antes de gravar) | ativo; falta só plataformas | `canais/canal-2-a-definir/` (a pasta manteve o nome antigo) |
 | c3 | Nessa Cidade (Shorts/Reels/TikTok, "Nessa cidade, [regra absurda]") | ativo | `canais/canal-3-nessa-cidade/canal.json` → pastas de sempre (`biblia/`, `episodios/`, `quadro/`, `agentes/<papel>/memoria.md`) |
 | c4 | RPG de progressão (YouTube; bíblia da série) | rascunho | `canais/canal-4-rpg-progressao/` |
 
 `python scripts/canal.py listar` · `validar` (o que falta) · `caminhos <canal> --papel <papel>` (o que cada agente lê e escreve).
-Apelidos aceitos: `c1`/`1`/`biografias`, `c2`/`2`, `c3`/`3`/`nessa`, `c4`/`4`/`rpg`.
+Apelidos aceitos: `c1`/`1`/`biografias`, `c2`/`2`/`casa`/`governanca`/`ribeirao`, `c3`/`3`/`nessa`, `c4`/`4`/`rpg`.
 
 ## Regras duras
 - Não gastar crédito de voz (ElevenLabs) sem a Lulu pedir na conversa. A conta é uma só para os 4 canais (≈ 1 crédito por caractere, medido no Canal 3).
@@ -45,9 +45,11 @@ Antes de mexer num episódio, o agente reserva (`proximo`/`pegar`); outra sessã
 
 ## Estado (16/12/2026)
 - c3: EP02 a EP09 prontos com voz em "Para revisão", nada postado; os 8 reprovam na régua v2 (refazer primeiro EP06, EP08, EP02). EP11 "que calor" escrito como teste do método (referências PARCIAIS). Voz: ElevenLabs "Fabio Oliveira - Deep Portuguese" (`Dps47AVoFamqqkDShRDS`, `eleven_v3`); ~1.056 créditos em 15/12.
-- c1, c2, c4: só o registro. Do board "Orquestra dos Canais" (Miro) foram lidos só trechos; o resto está `[FALTA]` em cada `canal.json`.
+- c2: EP01–EP05 com os roteiros do doc do Canal 2, em "Enredo pronto" e bloqueados: aguardando revisão da Michele antes de gravar. Nada gravado, nenhuma voz. Voz só pelo fluxo grátis.
+- c1, c4: só o registro. Do board "Orquestra dos Canais" (Miro) foram lidos só trechos; o resto está `[FALTA]` em cada `canal.json`.
 
 ## Próximos passos
-1. Lulu: preencher o que falta dos canais 1, 2 e 4 (`python scripts/canal.py validar`): formato e duração, régua, voz, motor de imagem; tema do Canal 2; personagens iniciais da série do Canal 4.
-2. Lulu: assistir ao teste do c3, decidir se refaz EP06/EP08/EP02 pelo método novo (gasta voz) e quais rodadas agendar.
-3. Testar no PC: `motor_ep.py` via `blender -b --python ... --`, `referencias.py` com TikTok/Instagram, `rodada.ps1 -Canal c3`, duas sessões em paralelo seguindo `PARALELO.md`.
+1. Lulu: preencher o que falta dos canais 1 e 4 (`python scripts/canal.py validar`): formato e duração, régua, voz, motor de imagem; personagens iniciais da série do Canal 4. No c2, só as plataformas.
+2. Michele: revisar EP01–EP05 do c2 (registrar em `revisao` do `roteiro.json`); depois `quadro.py --canal c2 desbloquear`.
+3. Lulu: assistir ao teste do c3, decidir se refaz EP06/EP08/EP02 pelo método novo (gasta voz) e quais rodadas agendar.
+4. Testar no PC: `motor_ep.py` via `blender -b --python ... --`, `referencias.py` com TikTok/Instagram, `rodada.ps1 -Canal c3`, duas sessões em paralelo seguindo `PARALELO.md`.
