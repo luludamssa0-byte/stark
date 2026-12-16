@@ -20,7 +20,9 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 
 PW, PH = 54, 96            # tamanho reduzido para medir diferença entre quadros
-REPETIDO = 0.15            # diferença média (0..255) abaixo disso = quadro idêntico
+ANDANDO = 0.12             # diferença média (0..255) entre quadros vizinhos acima disso = cena em movimento
+RAZAO_REP = 0.35           # quadro com diferença menor que isso x a dos vizinhos = repetido
+PARADO = 0.02              # diferença abaixo disso = imagem parada
 CONGELA_S = 1.5
 TRANCO_X = 6.0             # vezes a mediana da vizinhança
 TRANCO_MIN = 6.0
@@ -59,22 +61,23 @@ def analisar(arq, cortes=()):
     if abs(fps - 30) > 0.01 or (w, h) != (1080, 1920):
         prob.append({"tipo": "FPS", "t": 0, "txt": f"{w}x{h} a {fps:.2f} q/s (precisa 1080x1920 a 30)"})
     mov = mediana(d)
-    rep = [i + 1 for i, x in enumerate(d) if x < REPETIDO]
-    # repetido isolado no meio de movimento = travadinha; sequência longa = congela
+    # QUADRO REPETIDO: quadro bem mais parecido com o anterior do que os vizinhos são entre si, com a cena andando
+    # (assinatura do render a 15 q/s esticado: diferença 0, 2x, 0, 2x...). Câmera lenta dá diferença pequena mas
+    # constante, e não conta. Medir por limite absoluto confundia as duas coisas.
+    rep = [i + 1 for i in range(1, len(d) - 1)
+           if max(d[i - 1], d[i + 1]) > ANDANDO and d[i] < RAZAO_REP * max(d[i - 1], d[i + 1])]
+    for q in rep:
+        prob.append({"tipo": "QUADRO REPETIDO", "t": round(q / fps, 2),
+                     "txt": "quadro quase igual ao anterior no meio de movimento (travadinha)"})
+    # CONGELA: imagem parada de verdade por 1,5 s ou mais
     corrida = []
-    for i in range(1, len(qs)):
-        if d[i - 1] < REPETIDO:
+    for i in range(1, len(qs) + 1):
+        if i < len(qs) and d[i - 1] < PARADO:
             corrida.append(i)
         else:
-            if corrida:
-                ini, fim = corrida[0], corrida[-1]
-                dur = (fim - ini + 2) / fps
-                vizinho = mediana(d[max(0, ini - 8):ini - 1] + d[fim:fim + 8])
-                if dur >= CONGELA_S:
-                    prob.append({"tipo": "CONGELA", "t": round(ini / fps, 2), "txt": f"parado {dur:.1f} s"})
-                elif vizinho > 4 * REPETIDO:
-                    prob.append({"tipo": "QUADRO REPETIDO", "t": round(ini / fps, 2),
-                                 "txt": f"{len(corrida)} quadro(s) repetido(s) com a cena em movimento"})
+            if corrida and (corrida[-1] - corrida[0] + 2) / fps >= CONGELA_S:
+                prob.append({"tipo": "CONGELA", "t": round(corrida[0] / fps, 2),
+                             "txt": f"parado {(corrida[-1] - corrida[0] + 2) / fps:.1f} s"})
             corrida = []
     for i, x in enumerate(d):
         q = i + 1
@@ -90,9 +93,9 @@ def analisar(arq, cortes=()):
             hist[v // 16] = hist.get(v // 16, 0) + 1
         if max(hist.values()) > 0.97 * len(q):
             prob.append({"tipo": "ESCURO/VAZIO", "t": round(i / fps, 2), "txt": "quadro de uma cor só"})
-    if len(rep) > 0.03 * max(1, len(d)) and d and max(d) > 4 * REPETIDO:
+    if len(rep) > 0.03 * max(1, len(d)):
         prob.append({"tipo": "QUADRO REPETIDO", "t": 0.0,
-                     "txt": f"{len(rep)} de {len(d)} quadros iguais ao anterior ({100 * len(rep) / len(d):.0f}%): "
+                     "txt": f"{len(rep)} de {len(d)} quadros repetidos ({100 * len(rep) / len(d):.0f}%): "
                             "render abaixo de 30 q/s esticado; renderize a 30 q/s de verdade"})
     # junta repetições do mesmo tipo em faixas
     faixas = []

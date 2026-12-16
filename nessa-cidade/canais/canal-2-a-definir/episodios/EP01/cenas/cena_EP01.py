@@ -254,9 +254,11 @@ def p2(ctx, t, u):
     f = suave(faixa(t, 0.9, 2.1))
     assenta = 6 * math.sin(faixa(t, 2.1, 2.5) * math.pi) * (1 - faixa(t, 2.1, 2.5))
     treme = 0.0
-    for a, b in ((6.9, 7.5), (7.9, 8.3)):
+    # cada batida sobe e desce suave (seno ao quadrado, 6 quadros ou mais por batida): sem quadro parado no meio
+    for a, b, k in ((6.9, 7.5, 3), (7.9, 8.3, 2)):
         if a <= t <= b:
-            treme = 7.0 * abs(math.sin((t - a) / (b - a) * math.pi * 3)) * math.sin((t - a) / (b - a) * math.pi)
+            x = (t - a) / (b - a)
+            treme = 7.0 * math.sin(x * math.pi * k) ** 2 * math.sin(x * math.pi)
     ctx["tampa"].rotation_euler.x = rad(-100 * (1 - f) - assenta - treme)
     aponta = suave(faixa(t, 0.3, 0.9)) * (1 - suave(faixa(t, 2.6, 3.2)))
     braco(ctx["eq"], -12 - 68 * aponta, -35 * aponta)
