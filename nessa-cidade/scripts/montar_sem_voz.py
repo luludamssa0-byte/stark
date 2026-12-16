@@ -76,9 +76,18 @@ def main():
            "Style: W,Inter ExtraBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,120,1",
            "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
            f"Dialogue: 0,{ts(0)},{ts(total)},W,,0,0,0,,TESTE · SEM VOZ · NÃO POSTAR"]
-    for fala, t_tela, ini, d in zip(falas, tela, inis, durs):
+    # altura da legenda por cena: o qa_cenas escolheu a faixa que não cobre o foco (sem ele, embaixo como sempre)
+    leg = {}
+    qa_c = os.path.join(base, "qa", "qa_cenas.json")
+    if os.path.exists(qa_c):
+        leg = {c["n"]: c.get("legenda") for c in json.load(open(qa_c, encoding="utf-8")).get("cenas", [])}
+    for n_cena, (fala, t_tela, ini, d) in enumerate(zip(falas, tela, inis, durs), 1):
+        lg = leg.get(n_cena) or {"alinhamento": 2, "margem_v": 430}
+        pos_leg = ("{\\an8}" if lg["alinhamento"] == 8 else "")
+        mv = lg["margem_v"]
         if t_tela:
-            ass.append(f"Dialogue: 2,{ts(ini + 0.1)},{ts(ini + d - 0.05)},T,,0,0,0,,{esc(t_tela)}")
+            # o texto entra junto com o corte (entrar 3 quadros depois cria um degrau logo após o corte)
+            ass.append(f"Dialogue: 2,{ts(ini)},{ts(ini + d)},T,,0,0,0,,{esc(t_tela)}")
         if a.sem_legenda:
             continue
         pal = fala.split()
@@ -91,13 +100,13 @@ def main():
             blocos.append(atual)
         # sem voz: cada palavra ganha um tempo proporcional ao número de letras, dentro da cena
         pesos = [len(re.sub(r"\W", "", w)) + 2 for w in pal]
-        passo = (d - 0.3) / sum(pesos)
-        t = ini + 0.15; k = 0
+        passo = d / sum(pesos)
+        t = ini; k = 0
         for b in blocos:
             for j in range(len(b)):
                 t1 = t + pesos[k] * passo
                 txt = " ".join(("{\\c&H28DEFF&}" + esc(x) + "{\\c&HFFFFFF&}") if q == j else esc(x) for q, x in enumerate(b))
-                ass.append(f"Dialogue: 1,{ts(t)},{ts(t1)},K,,0,0,0,,{txt}")
+                ass.append(f"Dialogue: 1,{ts(t)},{ts(t1)},K,,0,0,{mv},,{pos_leg}{txt}")
                 t = t1; k += 1
     ass_p = os.path.join(out, f"{ep}_3d_sem_voz.ass")
     open(ass_p, "w", encoding="utf-8").write("\n".join(ass) + "\n")

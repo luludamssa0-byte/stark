@@ -7,43 +7,78 @@
    "n": 1,
    "quadros": 90,
    "ok": true,
-   "problemas": []
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 8,
+    "margem_v": 390,
+    "cobre_pct": 0.0
+   }
   },
   {
    "n": 2,
    "quadros": 270,
    "ok": true,
-   "problemas": []
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 2,
+    "margem_v": 430,
+    "cobre_pct": 0.0
+   }
   },
   {
    "n": 3,
    "quadros": 300,
    "ok": true,
-   "problemas": []
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 8,
+    "margem_v": 390,
+    "cobre_pct": 0.0
+   }
   },
   {
    "n": 4,
    "quadros": 300,
    "ok": true,
-   "problemas": []
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 2,
+    "margem_v": 430,
+    "cobre_pct": 0.0
+   }
   },
   {
    "n": 5,
    "quadros": 300,
    "ok": true,
-   "problemas": []
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 2,
+    "margem_v": 430,
+    "cobre_pct": 0.1
+   }
   },
   {
    "n": 6,
    "quadros": 240,
    "ok": true,
-   "problemas": []
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 2,
+    "margem_v": 560,
+    "cobre_pct": 1.0
+   }
   },
   {
    "n": 7,
    "quadros": 150,
    "ok": true,
-   "problemas": []
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 8,
+    "margem_v": 390,
+    "cobre_pct": 0.0
+   }
   }
  ]
 }

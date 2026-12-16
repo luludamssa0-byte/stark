@@ -1,0 +1,118 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,72,&H00FFFFFF,&H00FFFFFF,&H00140F0F,&H64000000,0,0,0,0,100,100,0,0,1,8,2,2,90,90,430,1
+Style: T,Inter ExtraBold,70,&H00141414,&H00141414,&H000AD6FF,&H00000000,0,0,0,0,100,100,0,0,3,18,0,8,80,80,260,1
+Style: W,Inter ExtraBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,120,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:55.00,W,,0,0,0,,TESTE · SEM VOZ · NÃO POSTAR
+Dialogue: 2,0:00:00.00,0:00:03.00,T,,0,0,0,,ESCORPIÃO ENTRA POR AQUI
+Dialogue: 1,0:00:00.00,0:00:00.26,K,,0,0,400,,{\an8}{\c&H28DEFF&}Em{\c&HFFFFFF&} Ribeirão,
+Dialogue: 1,0:00:00.26,0:00:00.91,K,,0,0,400,,{\an8}Em {\c&H28DEFF&}Ribeirão,{\c&HFFFFFF&}
+Dialogue: 1,0:00:00.91,0:00:01.11,K,,0,0,400,,{\an8}{\c&H28DEFF&}o{\c&HFFFFFF&} escorpião entra por
+Dialogue: 1,0:00:01.11,0:00:01.83,K,,0,0,400,,{\an8}o {\c&H28DEFF&}escorpião{\c&HFFFFFF&} entra por
+Dialogue: 1,0:00:01.83,0:00:02.28,K,,0,0,400,,{\an8}o escorpião {\c&H28DEFF&}entra{\c&HFFFFFF&} por
+Dialogue: 1,0:00:02.28,0:00:02.61,K,,0,0,400,,{\an8}o escorpião entra {\c&H28DEFF&}por{\c&HFFFFFF&}
+Dialogue: 1,0:00:02.61,0:00:03.00,K,,0,0,400,,{\an8}{\c&H28DEFF&}aqui.{\c&HFFFFFF&}
+Dialogue: 2,0:00:03.00,0:00:12.00,T,,0,0,0,,1. Ralo fechado à noite
+Dialogue: 1,0:00:03.00,0:00:03.59,K,,0,0,430,,{\c&H28DEFF&}Ralo{\c&HFFFFFF&} de banheiro,
+Dialogue: 1,0:00:03.59,0:00:03.98,K,,0,0,430,,Ralo {\c&H28DEFF&}de{\c&HFFFFFF&} banheiro,
+Dialogue: 1,0:00:03.98,0:00:04.96,K,,0,0,430,,Ralo de {\c&H28DEFF&}banheiro,{\c&HFFFFFF&}
+Dialogue: 1,0:00:04.96,0:00:05.84,K,,0,0,430,,{\c&H28DEFF&}cozinha{\c&HFFFFFF&} e área:
+Dialogue: 1,0:00:05.84,0:00:06.13,K,,0,0,430,,cozinha {\c&H28DEFF&}e{\c&HFFFFFF&} área:
+Dialogue: 1,0:00:06.13,0:00:06.72,K,,0,0,430,,cozinha e {\c&H28DEFF&}área:{\c&HFFFFFF&}
+Dialogue: 1,0:00:06.72,0:00:07.40,K,,0,0,430,,{\c&H28DEFF&}tampa{\c&HFFFFFF&} que fecha ou
+Dialogue: 1,0:00:07.40,0:00:07.89,K,,0,0,430,,tampa {\c&H28DEFF&}que{\c&HFFFFFF&} fecha ou
+Dialogue: 1,0:00:07.89,0:00:08.58,K,,0,0,430,,tampa que {\c&H28DEFF&}fecha{\c&HFFFFFF&} ou
+Dialogue: 1,0:00:08.58,0:00:08.97,K,,0,0,430,,tampa que fecha {\c&H28DEFF&}ou{\c&HFFFFFF&}
+Dialogue: 1,0:00:08.97,0:00:09.55,K,,0,0,430,,{\c&H28DEFF&}tela{\c&HFFFFFF&} fina.
+Dialogue: 1,0:00:09.55,0:00:10.14,K,,0,0,430,,tela {\c&H28DEFF&}fina.{\c&HFFFFFF&}
+Dialogue: 1,0:00:10.14,0:00:10.43,K,,0,0,430,,{\c&H28DEFF&}À{\c&HFFFFFF&} noite,
+Dialogue: 1,0:00:10.43,0:00:11.12,K,,0,0,430,,À {\c&H28DEFF&}noite,{\c&HFFFFFF&}
+Dialogue: 1,0:00:11.12,0:00:12.00,K,,0,0,430,,{\c&H28DEFF&}fechado.{\c&HFFFFFF&}
+Dialogue: 2,0:00:12.00,0:00:22.00,T,,0,0,0,,2. Veda-porta
+Dialogue: 1,0:00:12.00,0:00:12.33,K,,0,0,400,,{\an8}{\c&H28DEFF&}O{\c&HFFFFFF&} vão embaixo da
+Dialogue: 1,0:00:12.33,0:00:12.89,K,,0,0,400,,{\an8}O {\c&H28DEFF&}vão{\c&HFFFFFF&} embaixo da
+Dialogue: 1,0:00:12.89,0:00:13.89,K,,0,0,400,,{\an8}O vão {\c&H28DEFF&}embaixo{\c&HFFFFFF&} da
+Dialogue: 1,0:00:13.89,0:00:14.33,K,,0,0,400,,{\an8}O vão embaixo {\c&H28DEFF&}da{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.33,0:00:15.11,K,,0,0,400,,{\an8}{\c&H28DEFF&}porta{\c&HFFFFFF&} é a segunda
+Dialogue: 1,0:00:15.11,0:00:15.44,K,,0,0,400,,{\an8}porta {\c&H28DEFF&}é{\c&HFFFFFF&} a segunda
+Dialogue: 1,0:00:15.44,0:00:15.78,K,,0,0,400,,{\an8}porta é {\c&H28DEFF&}a{\c&HFFFFFF&} segunda
+Dialogue: 1,0:00:15.78,0:00:16.78,K,,0,0,400,,{\an8}porta é a {\c&H28DEFF&}segunda{\c&HFFFFFF&}
+Dialogue: 1,0:00:16.78,0:00:17.78,K,,0,0,400,,{\an8}{\c&H28DEFF&}entrada.{\c&HFFFFFF&} Um veda-porta de
+Dialogue: 1,0:00:17.78,0:00:18.22,K,,0,0,400,,{\an8}entrada. {\c&H28DEFF&}Um{\c&HFFFFFF&} veda-porta de
+Dialogue: 1,0:00:18.22,0:00:19.44,K,,0,0,400,,{\an8}entrada. Um {\c&H28DEFF&}veda-porta{\c&HFFFFFF&} de
+Dialogue: 1,0:00:19.44,0:00:19.89,K,,0,0,400,,{\an8}entrada. Um veda-porta {\c&H28DEFF&}de{\c&HFFFFFF&}
+Dialogue: 1,0:00:19.89,0:00:21.00,K,,0,0,400,,{\an8}{\c&H28DEFF&}borracha{\c&HFFFFFF&} resolve.
+Dialogue: 1,0:00:21.00,0:00:22.00,K,,0,0,400,,{\an8}borracha {\c&H28DEFF&}resolve.{\c&HFFFFFF&}
+Dialogue: 2,0:00:22.00,0:00:32.00,T,,0,0,0,,3. Frestas vedadas
+Dialogue: 1,0:00:22.00,0:00:23.11,K,,0,0,430,,{\c&H28DEFF&}Frestas{\c&HFFFFFF&} na parede,
+Dialogue: 1,0:00:23.11,0:00:23.60,K,,0,0,430,,Frestas {\c&H28DEFF&}na{\c&HFFFFFF&} parede,
+Dialogue: 1,0:00:23.60,0:00:24.59,K,,0,0,430,,Frestas na {\c&H28DEFF&}parede,{\c&HFFFFFF&}
+Dialogue: 1,0:00:24.59,0:00:25.09,K,,0,0,430,,{\c&H28DEFF&}no{\c&HFFFFFF&} rodapé e no
+Dialogue: 1,0:00:25.09,0:00:26.07,K,,0,0,430,,no {\c&H28DEFF&}rodapé{\c&HFFFFFF&} e no
+Dialogue: 1,0:00:26.07,0:00:26.44,K,,0,0,430,,no rodapé {\c&H28DEFF&}e{\c&HFFFFFF&} no
+Dialogue: 1,0:00:26.44,0:00:26.94,K,,0,0,430,,no rodapé e {\c&H28DEFF&}no{\c&HFFFFFF&}
+Dialogue: 1,0:00:26.94,0:00:28.05,K,,0,0,430,,{\c&H28DEFF&}batente:{\c&HFFFFFF&} veda com massa
+Dialogue: 1,0:00:28.05,0:00:28.79,K,,0,0,430,,batente: {\c&H28DEFF&}veda{\c&HFFFFFF&} com massa
+Dialogue: 1,0:00:28.79,0:00:29.41,K,,0,0,430,,batente: veda {\c&H28DEFF&}com{\c&HFFFFFF&} massa
+Dialogue: 1,0:00:29.41,0:00:30.27,K,,0,0,430,,batente: veda com {\c&H28DEFF&}massa{\c&HFFFFFF&}
+Dialogue: 1,0:00:30.27,0:00:30.77,K,,0,0,430,,{\c&H28DEFF&}ou{\c&HFFFFFF&} silicone.
+Dialogue: 1,0:00:30.77,0:00:32.00,K,,0,0,430,,ou {\c&H28DEFF&}silicone.{\c&HFFFFFF&}
+Dialogue: 2,0:00:32.00,0:00:42.00,T,,0,0,0,,4. Sem barata, sem escorpião
+Dialogue: 1,0:00:32.00,0:00:33.22,K,,0,0,430,,{\c&H28DEFF&}Escorpião{\c&HFFFFFF&} come barata.
+Dialogue: 1,0:00:33.22,0:00:33.89,K,,0,0,430,,Escorpião {\c&H28DEFF&}come{\c&HFFFFFF&} barata.
+Dialogue: 1,0:00:33.89,0:00:34.78,K,,0,0,430,,Escorpião come {\c&H28DEFF&}barata.{\c&HFFFFFF&}
+Dialogue: 1,0:00:34.78,0:00:35.44,K,,0,0,430,,{\c&H28DEFF&}Lixo{\c&HFFFFFF&} fechado e quintal
+Dialogue: 1,0:00:35.44,0:00:36.44,K,,0,0,430,,Lixo {\c&H28DEFF&}fechado{\c&HFFFFFF&} e quintal
+Dialogue: 1,0:00:36.44,0:00:36.78,K,,0,0,430,,Lixo fechado {\c&H28DEFF&}e{\c&HFFFFFF&} quintal
+Dialogue: 1,0:00:36.78,0:00:37.78,K,,0,0,430,,Lixo fechado e {\c&H28DEFF&}quintal{\c&HFFFFFF&}
+Dialogue: 1,0:00:37.78,0:00:38.33,K,,0,0,430,,{\c&H28DEFF&}sem{\c&HFFFFFF&} entulho tiram a
+Dialogue: 1,0:00:38.33,0:00:39.33,K,,0,0,430,,sem {\c&H28DEFF&}entulho{\c&HFFFFFF&} tiram a
+Dialogue: 1,0:00:39.33,0:00:40.11,K,,0,0,430,,sem entulho {\c&H28DEFF&}tiram{\c&HFFFFFF&} a
+Dialogue: 1,0:00:40.11,0:00:40.44,K,,0,0,430,,sem entulho tiram {\c&H28DEFF&}a{\c&HFFFFFF&}
+Dialogue: 1,0:00:40.44,0:00:41.33,K,,0,0,430,,{\c&H28DEFF&}comida{\c&HFFFFFF&} dele.
+Dialogue: 1,0:00:41.33,0:00:42.00,K,,0,0,430,,comida {\c&H28DEFF&}dele.{\c&HFFFFFF&}
+Dialogue: 2,0:00:42.00,0:00:50.00,T,,0,0,0,,1.531 casos em 2025 (jan. a out.)
+Dialogue: 1,0:00:42.00,0:00:42.22,K,,0,0,430,,{\c&H28DEFF&}E{\c&HFFFFFF&} sacode o sapato
+Dialogue: 1,0:00:42.22,0:00:42.81,K,,0,0,430,,E {\c&H28DEFF&}sacode{\c&HFFFFFF&} o sapato
+Dialogue: 1,0:00:42.81,0:00:43.04,K,,0,0,430,,E sacode {\c&H28DEFF&}o{\c&HFFFFFF&} sapato
+Dialogue: 1,0:00:43.04,0:00:43.63,K,,0,0,430,,E sacode o {\c&H28DEFF&}sapato{\c&HFFFFFF&}
+Dialogue: 1,0:00:43.63,0:00:44.15,K,,0,0,430,,{\c&H28DEFF&}antes{\c&HFFFFFF&} de calçar.
+Dialogue: 1,0:00:44.15,0:00:44.44,K,,0,0,430,,antes {\c&H28DEFF&}de{\c&HFFFFFF&} calçar.
+Dialogue: 1,0:00:44.44,0:00:45.04,K,,0,0,430,,antes de {\c&H28DEFF&}calçar.{\c&HFFFFFF&}
+Dialogue: 1,0:00:45.04,0:00:45.33,K,,0,0,430,,{\c&H28DEFF&}Só{\c&HFFFFFF&} até outubro de
+Dialogue: 1,0:00:45.33,0:00:45.70,K,,0,0,430,,Só {\c&H28DEFF&}até{\c&HFFFFFF&} outubro de
+Dialogue: 1,0:00:45.70,0:00:46.37,K,,0,0,430,,Só até {\c&H28DEFF&}outubro{\c&HFFFFFF&} de
+Dialogue: 1,0:00:46.37,0:00:46.67,K,,0,0,430,,Só até outubro {\c&H28DEFF&}de{\c&HFFFFFF&}
+Dialogue: 1,0:00:46.67,0:00:47.11,K,,0,0,430,,{\c&H28DEFF&}2025,{\c&HFFFFFF&} Ribeirão teve mais
+Dialogue: 1,0:00:47.11,0:00:47.85,K,,0,0,430,,2025, {\c&H28DEFF&}Ribeirão{\c&HFFFFFF&} teve mais
+Dialogue: 1,0:00:47.85,0:00:48.30,K,,0,0,430,,2025, Ribeirão {\c&H28DEFF&}teve{\c&HFFFFFF&} mais
+Dialogue: 1,0:00:48.30,0:00:48.74,K,,0,0,430,,2025, Ribeirão teve {\c&H28DEFF&}mais{\c&HFFFFFF&}
+Dialogue: 1,0:00:48.74,0:00:49.04,K,,0,0,430,,{\c&H28DEFF&}de{\c&HFFFFFF&} 1.500 casos.
+Dialogue: 1,0:00:49.04,0:00:49.48,K,,0,0,430,,de {\c&H28DEFF&}1.500{\c&HFFFFFF&} casos.
+Dialogue: 1,0:00:49.48,0:00:50.00,K,,0,0,430,,de 1.500 {\c&H28DEFF&}casos.{\c&HFFFFFF&}
+Dialogue: 2,0:00:50.00,0:00:55.00,T,,0,0,0,,Picou? Pronto atendimento
+Dialogue: 1,0:00:50.00,0:00:50.35,K,,0,0,400,,{\an8}{\c&H28DEFF&}Picada,{\c&HFFFFFF&} principalmente em criança,
+Dialogue: 1,0:00:50.35,0:00:51.05,K,,0,0,400,,{\an8}Picada, {\c&H28DEFF&}principalmente{\c&HFFFFFF&} em criança,
+Dialogue: 1,0:00:51.05,0:00:51.23,K,,0,0,400,,{\an8}Picada, principalmente {\c&H28DEFF&}em{\c&HFFFFFF&} criança,
+Dialogue: 1,0:00:51.23,0:00:51.62,K,,0,0,400,,{\an8}Picada, principalmente em {\c&H28DEFF&}criança,{\c&HFFFFFF&}
+Dialogue: 1,0:00:51.62,0:00:51.75,K,,0,0,400,,{\an8}{\c&H28DEFF&}é{\c&HFFFFFF&} direto pro pronto
+Dialogue: 1,0:00:51.75,0:00:52.11,K,,0,0,400,,{\an8}é {\c&H28DEFF&}direto{\c&HFFFFFF&} pro pronto
+Dialogue: 1,0:00:52.11,0:00:52.32,K,,0,0,400,,{\an8}é direto {\c&H28DEFF&}pro{\c&HFFFFFF&} pronto
+Dialogue: 1,0:00:52.32,0:00:52.68,K,,0,0,400,,{\an8}é direto pro {\c&H28DEFF&}pronto{\c&HFFFFFF&}
+Dialogue: 1,0:00:52.68,0:00:53.25,K,,0,0,400,,{\an8}{\c&H28DEFF&}atendimento.{\c&HFFFFFF&} Salva e manda
+Dialogue: 1,0:00:53.25,0:00:53.55,K,,0,0,400,,{\an8}atendimento. {\c&H28DEFF&}Salva{\c&HFFFFFF&} e manda
+Dialogue: 1,0:00:53.55,0:00:53.68,K,,0,0,400,,{\an8}atendimento. Salva {\c&H28DEFF&}e{\c&HFFFFFF&} manda
+Dialogue: 1,0:00:53.68,0:00:53.99,K,,0,0,400,,{\an8}atendimento. Salva e {\c&H28DEFF&}manda{\c&HFFFFFF&}
+Dialogue: 1,0:00:53.99,0:00:54.21,K,,0,0,400,,{\an8}{\c&H28DEFF&}pra{\c&HFFFFFF&} quem mora aqui.
+Dialogue: 1,0:00:54.21,0:00:54.47,K,,0,0,400,,{\an8}pra {\c&H28DEFF&}quem{\c&HFFFFFF&} mora aqui.
+Dialogue: 1,0:00:54.47,0:00:54.74,K,,0,0,400,,{\an8}pra quem {\c&H28DEFF&}mora{\c&HFFFFFF&} aqui.
+Dialogue: 1,0:00:54.74,0:00:55.00,K,,0,0,400,,{\an8}pra quem mora {\c&H28DEFF&}aqui.{\c&HFFFFFF&}

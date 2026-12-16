@@ -15,3 +15,4 @@
   - toda a duração da fala tem ação: o bicho foge e sai do quadro (`sai`), o personagem acompanha com a cabeça e relaxa; nada de 4 s parado;
   - movimento longo (bico do silicone no rodapé) em velocidade constante com arranque e freada curtos (`_rampa`), não `suave` em 5 s, que parece parado no começo;
   - tremor e batida com seno ao quadrado (sobe e desce suave), não `abs(sin)`, que trava um quadro a cada batida.
+  - deixe espaço em cima para o texto de tela (até 2 linhas, de 240 a 460 px): o `qa_cenas` reprova TEXTO COBRE; se o bicho cruza todas as faixas da legenda, fixe `"legenda": (2, 560)` na cena.

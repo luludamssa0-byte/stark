@@ -249,7 +249,7 @@ def c2():  # ralo: tampa que fecha; à noite, fechado
 
 
 def p2(ctx, t, u):
-    camera(ctx, (1.4, -6.6, 3.8), (1.1, -5.8, 3.3), (0.7, 0.4, 0.9), u, lente=30)
+    camera(ctx, (1.4, -7.1, 3.8), (1.1, -6.3, 3.3), (0.7, 0.4, 1.05), u, lente=30)
     # 0,9–2,3 s a tampa fecha e assenta; 4,0–6,4 s anoitece; à noite ela treme (o bicho embaixo) e não abre
     f = suave(faixa(t, 0.9, 2.1))
     assenta = 6 * math.sin(faixa(t, 2.1, 2.5) * math.pi) * (1 - faixa(t, 2.1, 2.5))
@@ -457,7 +457,7 @@ T_SOLTA = 2.3      # o braço já parou de sacudir (1,9–2,2 s): o bicho escorr
 
 
 def p6(ctx, t, u):
-    camera(ctx, (1.2, -5.0, 2.6), (0.9, -4.3, 2.3), (0.3, 0.2, 1.2), u, lente=30)
+    camera(ctx, (1.2, -5.8, 2.6), (0.9, -5.1, 2.3), (0.3, 0.2, 1.6), u, lente=30)
     env = suave(faixa(t, 0.6, 0.9)) * (1 - suave(faixa(t, 1.9, 2.2)))
     braco(ctx["eq"], -70 + 22 * math.sin((t - 0.7) * 16) * env)
     respira(ctx["eq"], t)
@@ -482,7 +482,7 @@ def p6(ctx, t, u):
     z = z0 + (chao_z - z0) * suave(q) * (0.25 + 0.75 * q)
     if q >= 1.0:
         d = (b.x + n.x * 0.55, b.y + n.y * 0.55 - 0.35)
-        fim = (FUGA6, d[1] - 0.4)       # foge pela direita e sai do quadro (de perfil, dá para ver que é escorpião)
+        fim = (FUGA6, d[1] + 0.5)       # foge pela direita e sai do quadro (de perfil, dá para ver que é escorpião)
         P = [(T_SOLTA + 0.55, *d, chao_z, -90, 0), (3.2, *d, chao_z, -90, 0), (3.7, *d, chao_z, rumo(d, fim), 0),
              (5.6, *fim, chao_z, rumo(d, fim), 0), (8.0, *fim, chao_z, rumo(d, fim), 0)]
         pose_escorpiao(esc, t, P)
@@ -527,7 +527,7 @@ def CENAS():
         4: {"atores": ["tubo"]},
         5: {"atores": ["esc", "eq", "tampa"], "pequeno_ok": ["tampa"]},
         6: {"atores": ["eq", "esc"], "some": {"esc": (0.0, T_SOLTA / _dur(5))}, "contato": [("esc", "sap")],
-            "sai": {"esc": 3.8 / _dur(5)}},
+            "sai": {"esc": 3.8 / _dur(5)}, "legenda": (2, 560)},   # o bicho cai da mão e cruza todas as faixas; 560 px passa pelos pés, não pelo rosto nem pelo bicho no chão
         7: {"atores": ["eq"]},
     }
     return [{"n": i + 1, "frase": F[i], "dur": _dur(i), "montar": m, "posar": p, **extra[i + 1]}

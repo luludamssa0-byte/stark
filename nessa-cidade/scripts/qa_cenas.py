@@ -9,6 +9,7 @@ Sai com código 1 se alguma cena reprova. Escreve <EPxx>/qa/qa_cenas.json.
 O que reprova (cada item diz cena, segundo e objeto):
   FORA DO QUADRO   o foco (atores da cena) sai do enquadramento sem a cena declarar a saída.
   PEQUENO DEMAIS   o foco ocupa menos de 7% da altura do quadro (no celular some).
+  TEXTO COBRE      o texto de tela (faixa de cima, até 2 linhas) tampa o foco em mais de 5% dos quadros.
   ATRAVESSA        um ator entra em outro objeto sólido (parede, porta, ralo, personagem...).
   FURA O CHÃO      parte de um ator corta o chão fora de um buraco declarado.
   PULO             posição, giro ou tamanho de um ator ou da câmera muda de repente entre dois quadros (teleporte,
@@ -22,6 +23,9 @@ Cada cena pode declarar no dict, quando a coisa é de propósito:
   "buracos": [(x, y, raio)]      onde é permitido descer abaixo do chão (ralo aberto, vão);
   "contato": [("eq", "sap")]     pares que podem se tocar (mão segurando objeto; vale o prefixo do nome da peça);
   "pequeno_ok": ["tampa"]        ator que pode ser pequeno (tampa vista de cima); PEQUENO DEMAIS só conta acima de 0,5 s.
+  "legenda_evita": ["esc"]        a legenda karaokê nunca fica em cima destes atores (pode passar pelos pés do personagem);
+  "legenda": (2, 560)            fixa a altura da legenda (2 = embaixo, 8 = em cima; margem em px) quando nenhuma
+                                 faixa automática serve (ex.: o bicho cai do alto e cruza todas).
 """
 import argparse, json, math, os, re, sys
 import bpy
@@ -65,6 +69,35 @@ def atores_da_cena(cena, ctx):
             continue
         raiz = v.raiz if isinstance(v, M.Boneco) else v
         out[k] = raiz
+    return out
+
+
+_VERT = {}
+
+
+def na_camera(objs, sc, cam):
+    """Vértices das peças (low poly, poucos) projetados na câmera: lista de Vector(x, y, z) como world_to_camera_view."""
+    import numpy as np
+    fr = cam.data.view_frame(scene=sc)
+    fx = [v.x / -v.z for v in fr]; fy = [v.y / -v.z for v in fr]
+    mx0, mx1, my0, my1 = min(fx), max(fx), min(fy), max(fy)
+    inv = np.array(cam.matrix_world.inverted())
+    out = []
+    for o in objs:
+        if o.name not in _VERT:
+            me = o.data
+            co = np.empty(len(me.vertices) * 3, dtype=np.float64)
+            me.vertices.foreach_get("co", co)
+            _VERT[o.name] = np.c_[co.reshape(-1, 3), np.ones(len(me.vertices))]
+        loc = _VERT[o.name]
+        if not len(loc):
+            continue
+        cc = (inv @ np.array(o.matrix_world) @ loc.T).T
+        z = -cc[:, 2]
+        ok = z > 1e-6
+        px = np.where(ok, cc[:, 0] / np.where(ok, z, 1), 0); py = np.where(ok, cc[:, 1] / np.where(ok, z, 1), 0)
+        xs = (px - mx0) / (mx1 - mx0); ys = (py - my0) / (my1 - my0)
+        out += [Vector((x, y, zz)) for x, y, zz in zip(xs, ys, z)]
     return out
 
 
@@ -127,6 +160,14 @@ def checar_cena(cena):
         zs = [p.z for p in pts]; xs = [p.x for p in pts]; ys = [p.y for p in pts]
         return max(zs) <= 0.13 and (max(xs) - min(xs) > 3 or max(ys) - min(ys) > 3)
     problemas = []
+    na_tela = []   # (quadro, x0, x1, y0, y1) de cada ator na tela, 0..1 com y=0 embaixo: escolhe a altura da legenda
+    # retângulo do texto de tela (em cima): algum vértice do foco dentro dele = o texto tampa o foco nesse quadro
+    ft = faixa_texto(cena.get("texto_tela", ""))
+    rt = None
+    if ft:
+        larg = min(1.0, (min(len(cena["texto_tela"]), LETRAS_LINHA) * 28 + 60) / 1080)
+        rt = (0.5 - larg / 2, 0.5 + larg / 2, 1 - ft[1] / 1920, 1 - ft[0] / 1920)
+    cobre_txt = set()
     hist = {k: [] for k in list(atores) + ["câmera"]}
     for i in range(n):
         t = i / FPS; u = min(1.0, t / dur)
@@ -147,8 +188,7 @@ def checar_cena(cena):
             hist[k].append((r.matrix_world.translation.copy(), r.matrix_world.to_euler(), max(esc), not oculto and bool(obs)))
             if oculto or not obs:
                 continue
-            pts = caixa_mundo(obs, dg)
-            v = [world_to_camera_view(sc, cam, p) for p in pts]
+            v = na_camera(obs, sc, cam)      # vértices de verdade: a caixa de peça inclinada exagera o tamanho
             frente = [q for q in v if q.z > 0]
             if not frente:
                 fr_dentro = 0.0; alt = 0.0
@@ -159,6 +199,10 @@ def checar_cena(cena):
                 ix = max(0.0, min(1.0, x1) - max(0.0, x0)); iy = max(0.0, min(1.0, y1) - max(0.0, y0))
                 fr_dentro = ix * iy / area
                 alt = max(0.0, min(1.0, y1) - max(0.0, y0))
+            if rt and any(rt[0] < q.x < rt[1] and rt[2] < q.y < rt[3] for q in frente):
+                cobre_txt.add(i)
+            if frente and fr_dentro > 0:
+                na_tela.append((i, max(0.0, x0), min(1.0, x1), max(0.0, y0), min(1.0, y1), k))
             if fr_dentro < MIN_DENTRO and not (k in sai and u >= sai[k]):
                 problemas.append(("FORA DO QUADRO", k, t, f"só {fr_dentro:.0%} do {k} no quadro"))
             if alt < MIN_ALTURA and fr_dentro > 0.5 and k not in cena.get("pequeno_ok", []):
@@ -242,7 +286,51 @@ def checar_cena(cena):
             loc = viz[len(viz) // 2] if viz else 0.0
             if a > PULO_PISO and a > PULO_POS * max(loc, 1.0) and h[i][3] and h[i + 2][3]:
                 problemas.append(("PULO", k, (i + 1) / FPS, f"{k} dá tranco (aceleração {a:.0f})"))
-    return n, problemas
+    # texto de tela em cima: não pode tampar o foco (cabeça do personagem, bicho)
+    cobre = sorted(cobre_txt)
+    if len(cobre) > MAX_COBRE_TEXTO * n:
+        for q in cobre:
+            problemas.append(("TEXTO COBRE", "texto", q / FPS, "o texto de tela (em cima) tampa o foco; abaixe o foco "
+                              "no quadro (mire a câmera mais alto ou afaste)"))
+    fixa = cena.get("legenda")      # (alinhamento, margem) decidido por quem fez a cena: só mede quanto cobre
+    return n, problemas, escolher_legenda(na_tela, n, (ft[1] + 20) if ft else 300, cena.get("legenda_evita", []),
+                                          [tuple(fixa)] if fixa else None)
+
+
+# Faixas candidatas da legenda karaokê (vídeo 1080x1920, letra 72 px): (alinhamento ASS, margem vertical em px).
+# 2 = embaixo (margem a partir de baixo), 8 = em cima (margem a partir de cima, logo abaixo do texto de tela).
+# Nunca abaixo de 430 px de baixo: ali ficam a descrição e os botões do TikTok, Reels e Shorts.
+FAIXAS_LEGENDA = [(2, 430), (2, 560), (8, None), (2, 700)]   # None = logo abaixo do texto de tela
+ALT_LEGENDA = 110 / 1920
+# Texto de tela (estilo T da montagem): em cima, margem 260 px, letra 70 px com caixa; ~30 letras por linha.
+LETRAS_LINHA = 30
+
+
+def faixa_texto(texto):
+    """(topo, base) em px a partir de cima da faixa que o texto de tela ocupa; None sem texto."""
+    if not texto:
+        return None
+    linhas = max(1, math.ceil(len(texto) / LETRAS_LINHA))
+    return 240, 260 + 85 * linhas + 25
+MAX_COBRE_TEXTO = 0.05     # o texto de tela pode passar por cima do foco em até 5% dos quadros
+
+
+def escolher_legenda(caixas, n, abaixo_do_texto=400, evita=(), faixas=None):
+    """A faixa onde a legenda cobre o foco no menor número de quadros (a primeira da lista desempata). Faixa que cobre
+    um ator de `evita` em mais de 5% dos quadros só entra se nenhuma outra servir."""
+    opc = []
+    for ordem, (al, m) in enumerate(faixas or FAIXAS_LEGENDA):
+        m = abaixo_do_texto if m is None else m
+        if al == 2:
+            b0 = m / 1920; b1 = b0 + ALT_LEGENDA
+        else:
+            b1 = 1 - m / 1920; b0 = b1 - ALT_LEGENDA
+        dentro = [(q, k) for q, x0, x1, y0, y1, k in caixas if x1 > 0.2 and x0 < 0.8 and y1 > b0 and y0 < b1]
+        pct = len({q for q, _ in dentro}) / max(1, n)
+        ruim = len({q for q, k in dentro if k in evita}) / max(1, n) > 0.05
+        opc.append((ruim, round(pct, 3), ordem, al, m))
+    ruim, pct, _, al, m = min(opc)
+    return {"alinhamento": al, "margem_v": m, "cobre_pct": pct}
 
 
 def resumir(probs):
@@ -270,18 +358,27 @@ if __name__ == "__main__":
     m = M.carregar(a.ep)
     rel = {"ep": a.ep, "canal": a.canal, "fps": FPS, "cenas": []}
     reprova = False
+    rot = os.path.join(M.EPISODIOS, a.ep, "roteiro.json")
+    textos = json.load(open(rot, encoding="utf-8")).get("texto_tela", []) if os.path.exists(rot) else []
     for c in m.CENAS():
         if a.so is not None and c["n"] != a.so:
             continue
-        n, probs = checar_cena(c)
+        c.setdefault("texto_tela", textos[c["n"] - 1] if c["n"] - 1 < len(textos) else "")
+        n, probs, leg = checar_cena(c)
         res = resumir(probs)
         reprova |= bool(res)
-        rel["cenas"].append({"n": c["n"], "quadros": n, "ok": not res, "problemas": res})
-        print(f"cena {c['n']}: {n} quadros · {'OK' if not res else str(len(res)) + ' problema(s)'}")
+        rel["cenas"].append({"n": c["n"], "quadros": n, "ok": not res, "problemas": res, "legenda": leg})
+        print(f"cena {c['n']}: {n} quadros · {'OK' if not res else str(len(res)) + ' problema(s)'}"
+              f" · legenda {'embaixo' if leg['alinhamento'] == 2 else 'em cima'} {leg['margem_v']} px"
+              + (f" (cobre o foco em {leg['cobre_pct']:.0%} dos quadros)" if leg["cobre_pct"] else ""))
         for p in res:
             print(f"   {p['tipo']:<15} {p['de_s']:5.2f}–{p['ate_s']:5.2f} s  ({p['quadros']} q)  {p['exemplo']}")
     d = os.path.join(M.EPISODIOS, a.ep, "qa"); os.makedirs(d, exist_ok=True)
-    if a.so is None:
-        json.dump(rel, open(os.path.join(d, "qa_cenas.json"), "w"), ensure_ascii=False, indent=1)
+    arq = os.path.join(d, "qa_cenas.json")
+    if a.so is not None and os.path.exists(arq):  # uma cena só: atualiza a entrada dela no relatório do episódio
+        velho = json.load(open(arq, encoding="utf-8"))
+        outras = [c for c in velho.get("cenas", []) if c["n"] != a.so]
+        rel["cenas"] = sorted(outras + rel["cenas"], key=lambda c: c["n"])
+    json.dump(rel, open(arq, "w"), ensure_ascii=False, indent=1)
     print("REPROVA" if reprova else "PASSA")
     sys.exit(1 if reprova else 0)

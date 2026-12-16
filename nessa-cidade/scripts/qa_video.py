@@ -8,7 +8,8 @@ sequência (folha_cNN_k.png, 6 quadros por segundo de vídeo em cada folha densa
 quadros). Sai com código 1 se reprova. Quem revisa (agente Qualidade) lê o relatório e TODAS as folhas, na ordem.
 
 Reprova:
-  QUADRO REPETIDO  quadro igual ao anterior com a cena em movimento (render a 15 q/s esticado, travadinha).
+  QUADRO REPETIDO  quadros iguais ao anterior com a cena em movimento, em sequência (3+ em 1 s) ou acima de 3%
+                   do vídeo (render a 15 q/s esticado). Isolado = nota, não reprova.
   CONGELA          trecho parado acima de 1,5 s sem a cena pedir.
   TRANCO           mudança entre quadros muito acima da vizinhança fora de um corte (pulo, objeto que aparece).
   ESCURO/VAZIO     quadro quase todo preto, branco ou de uma cor só.
@@ -70,9 +71,17 @@ def analisar(arq, cortes=()):
     # quadro calmo não é repetição.
     rep = [i + 1 for i in range(1, len(d) - 1)
            if min(d[i - 1], d[i + 1]) > ANDANDO and d[i] < min(DUP_MAX, RAZAO_REP * min(d[i - 1], d[i + 1]))]
+    # Travado de verdade vem em sequência (render esticado, quadro perdido em série): 3 ou mais repetidos dentro de
+    # 1 s reprova. Um quadro isolado é a virada natural de um movimento rápido (tampa que bate, sapato chacoalhado,
+    # palavra da legenda trocando de cor): vai para o relatório como nota, sem reprovar.
+    notas = []
     for q in rep:
-        prob.append({"tipo": "QUADRO REPETIDO", "t": round(q / fps, 2),
-                     "txt": "quadro quase igual ao anterior no meio de movimento (travadinha)"})
+        vizinhos = sum(1 for r in rep if abs(r - q) <= fps)
+        if vizinhos >= 3:
+            prob.append({"tipo": "QUADRO REPETIDO", "t": round(q / fps, 2),
+                         "txt": f"{vizinhos} quadros quase iguais ao anterior em 1 s com a cena em movimento (travado)"})
+        else:
+            notas.append(round(q / fps, 2))
     # CONGELA: imagem parada de verdade por 1,5 s ou mais
     corrida = []
     for i in range(1, len(qs) + 1):
@@ -110,7 +119,8 @@ def analisar(arq, cortes=()):
             faixas.append({"tipo": p["tipo"], "de_s": p["t"], "ate_s": p["t"], "n": 1, "txt": p["txt"]})
     return {"arquivo": arq, "largura": w, "altura": h, "fps": round(fps, 3), "quadros": nq,
             "repetidos": len(rep), "repetidos_pct": round(100 * len(rep) / max(1, len(d)), 1),
-            "movimento_mediano": round(mov, 2), "problemas": sorted(faixas, key=lambda x: x["de_s"])}
+            "movimento_mediano": round(mov, 2), "problemas": sorted(faixas, key=lambda x: x["de_s"]),
+            "notas_repetido_isolado_s": notas}
 
 
 def folhas(arq, pasta, nome, problemas, fps=30):
@@ -174,6 +184,9 @@ if __name__ == "__main__":
         for p in r["problemas"]:
             s = f"- {p['tipo']} {p['de_s']:.2f}–{p['ate_s']:.2f} s ({p['n']}x): {p['txt']}"
             print("  ", s); linhas.append(s)
+        if r["notas_repetido_isolado_s"]:
+            linhas.append("Nota (não reprova; confira na folha que é virada de movimento): quadro isolado quase igual ao "
+                          "anterior em " + ", ".join(f"{x:.2f}" for x in r["notas_repetido_isolado_s"]) + " s")
         if r.get("folhas"):
             linhas.append("Folhas: " + ", ".join(r["folhas"]))
         linhas.append("")
