@@ -16,7 +16,7 @@ Uso (da pasta nessa-cidade/):
   python scripts/montar_sem_voz.py --canal c2 EP01 --voz
 Saída: <episodios do canal>/EPxx/teste/EPxx_3d_sem_voz.mp4 (marcado TESTE · SEM VOZ) ou EPxx_3d_com_voz.mp4 (TESTE)
 """
-import argparse, json, os, re, shutil, subprocess, sys
+import argparse, json, math, os, re, shutil, subprocess, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
@@ -36,6 +36,46 @@ def ts(t):
 
 def esc(t):
     return t.replace("{", "(").replace("}", ")").replace("\n", "\\N")
+
+
+def dividir(pal, n):
+    """Divide as palavras em n partes seguidas com a maior parte o menor possível (linhas parecidas)."""
+    if n <= 1 or len(pal) <= 1:
+        return [pal]
+    melhor = None
+    for i in range(1, len(pal)):
+        resto = dividir(pal[i:], n - 1)
+        partes = [pal[:i]] + resto
+        maior = max(len(" ".join(x)) for x in partes)
+        if melhor is None or maior < melhor[0]:
+            melhor = (maior, partes)
+    return melhor[1]
+
+
+def blocos_legenda(pal, max_letras=28, alvo=20):
+    """Quebra a fala em blocos de uma linha: cada trecho entre pontuações vira um bloco; trecho longo é dividido
+    em partes de tamanho parecido (nada de "atendimento." sozinho, nem bloco que começa no fim da frase anterior)."""
+    trechos, atual = [], []
+    for w in pal:
+        atual.append(w)
+        if w.endswith((".", ",", "?", "!", ":", ";")):
+            trechos.append(atual); atual = []
+    if atual:
+        trechos.append(atual)
+    blocos = []
+    for tr in trechos:
+        tam = len(" ".join(tr))
+        if tam <= max_letras:
+            blocos.append(tr); continue
+        blocos += dividir(tr, math.ceil(tam / alvo))
+    # junta pedaço curto (vírgula de uma palavra) ao vizinho quando cabe numa linha
+    out = []
+    for b in blocos:
+        if out and len(" ".join(out[-1] + b)) <= max_letras and (len(b) == 1 or len(out[-1]) == 1):
+            out[-1] = out[-1] + b
+        else:
+            out.append(b)
+    return out
 
 
 def main():
@@ -108,13 +148,7 @@ def main():
         if a.sem_legenda:
             continue
         pal = fala.split()
-        blocos, atual = [], []
-        for w in pal:
-            atual.append(w)
-            if len(atual) >= 4 or (w.endswith((".", ",", "?", "!", ":")) and len(atual) >= 2):
-                blocos.append(atual); atual = []
-        if atual:
-            blocos.append(atual)
+        blocos = blocos_legenda(pal)
         if voz:
             # com voz: cada palavra acende quando a voz a diz e fica até a próxima; a 1ª entra no corte, a última
             # fica até o fim da cena
@@ -148,7 +182,7 @@ def main():
                     "--dur", f"{total + 1:.1f}", "-o", trilha], check=True)
     fx = os.path.join(aud, "efeitos")
     subprocess.run([py, os.path.join(AQUI, "som_sintetico.py"), "efeitos", "-o", fx + os.sep], check=True)
-    marcas = [("ding", 0.02)] + [("whoosh", max(0.0, i - 0.25)) for i in inis[1:]] + [("pop", inis[-1] + 0.15)]
+    marcas = ([] if voz else [("ding", 0.02)]) + [("whoosh", max(0.0, i - 0.25)) for i in inis[1:]] + [("pop", inis[-1] + 0.15)]
 
     lst = os.path.join(out, "_lista.txt")
     open(lst, "w").write("".join(f"file '{os.path.abspath(p).replace(os.sep, '/')}'\n" for p in clips))
