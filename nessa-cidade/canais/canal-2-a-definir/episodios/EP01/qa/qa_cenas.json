@@ -1,0 +1,49 @@
+{
+ "ep": "EP01",
+ "canal": "c2",
+ "fps": 30,
+ "cenas": [
+  {
+   "n": 1,
+   "quadros": 90,
+   "ok": true,
+   "problemas": []
+  },
+  {
+   "n": 2,
+   "quadros": 270,
+   "ok": true,
+   "problemas": []
+  },
+  {
+   "n": 3,
+   "quadros": 300,
+   "ok": true,
+   "problemas": []
+  },
+  {
+   "n": 4,
+   "quadros": 300,
+   "ok": true,
+   "problemas": []
+  },
+  {
+   "n": 5,
+   "quadros": 300,
+   "ok": true,
+   "problemas": []
+  },
+  {
+   "n": 6,
+   "quadros": 240,
+   "ok": true,
+   "problemas": []
+  },
+  {
+   "n": 7,
+   "quadros": 150,
+   "ok": true,
+   "problemas": []
+  }
+ ]
+}
