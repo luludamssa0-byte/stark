@@ -2,7 +2,7 @@
 tipo: spec
 slug: nessa-cidade-proximos-passos
 data: 2026-12-15
-status: em-processamento   # spec → em-processamento → concluído | bloqueado
+status: concluído   # spec → em-processamento → concluído | bloqueado
 neuronio: "[[2026-12-15_nessa-cidade-proximos-passos]]"
 projeto: "[[CLAUDE]]"
 tags: [token-max, spec]
@@ -73,4 +73,4 @@ Medir os 8 roteiros em código (voz real + checador) e escrever o diagnóstico c
 - [x] T2 — Reescrever Enredo e Qualidade (prompt + memória), alinhar régua, skills.md, Bíblia e checador (R4, R5)
 - [x] T3 — Projeto Cursor + Claude Code: CLAUDE.md, .claude/agents, skills, commands, settings, README Windows, scripts sem caminho Linux (R6, R7, R9)
 - [x] T4 — Automação da fila com `claude -p` + Agendador de Tarefas, sem publicar (R8, R9)
-- [ ] T5 — Teste: roteiro novo pelo sistema e comparação com um antigo (R10, R11)
+- [x] T5 — Teste: roteiro novo pelo sistema e comparação com um antigo (R10, R11)

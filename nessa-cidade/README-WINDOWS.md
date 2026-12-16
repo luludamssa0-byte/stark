@@ -118,3 +118,4 @@ Ver `automacao\LEIA.md`: uma rodada por dia com `claude -p`, agendada no Agendad
 | `ZoneInfoNotFoundError` | `python -m pip install tzdata` (o `quadro.py` também cai para UTC−3 sozinho). |
 | legenda sai com outra fonte | a Inter não está em `ferramentas\fontes\`. |
 | `yt-dlp` não acha views | o site mudou; atualize: `python -m pip install -U yt-dlp`. |
+| "Sign in to confirm you’re not a bot" | muitas consultas seguidas: espere um pouco ou use `--cookies-from-browser edge` (ou chrome) no `referencias.py`. |

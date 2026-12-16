@@ -2,7 +2,7 @@
 tipo: neuronio
 slug: nessa-cidade-proximos-passos
 data: 2026-12-15
-status: em-processamento   # em-processamento → concluído | bloqueado
+status: concluído   # em-processamento → concluído | bloqueado
 spec: "[[2026-12-15_nessa-cidade-proximos-passos.spec]]"
 tags: [token-max, rede-neural]
 ---
@@ -39,21 +39,34 @@ Hub: [[🧠 Rede Neural]] · Spec: [[2026-12-15_nessa-cidade-proximos-passos.spe
 - [[CLAUDE]] (reescrito), `.claude/agents/` (15), `.claude/commands/` (3), `.claude/skills/` (3), `.claude/settings.json`, [[README-WINDOWS]] — T3
 - scripts sem caminho Linux: `quadro.py` (trava msvcrt + fuso fixo), `motor_ep.py`/`bloco3d.py` (fonte), `blender_cena.py`/`motor_ep.py` (aceita `blender -b --python ... --`), `montar_com_voz.py`/`previa.py` (barra no filtro ass + fontsdir), `juntar_voz.py` — T3
 - `automacao/`: [[prompt-rodada]], `rodada.ps1`, `agendar.ps1`, [[LEIA]] — T4
+- [[EP11_que_calor]] e [[comparacao-2026-12-16]] — T5 (roteiro novo × EP08)
 
 ## Log de revisão
 | Task | Ciclo | Resultado | O que mudou |
 |------|-------|-----------|-------------|
 | T1 | 1 | ⚠️ | 2 afirmações não batiam com a medida ("Agora/Aí" 6/8 era 5/8; "mesmo número de palavras" era 110–121 × 109) |
 | T1 | 2 | ✅ | corrigidas; tabela medida, 8 EPs linha a linha, princípios citados (CP §, GC etapa) |
+| T2 | 1 | ✅ | prompts reescritos; grep das regras antigas vazio; portão testado em cópia do quadro (recusa EP02, aceita EP10) |
 | T3 | 1 | ⚠️ | `blender_cena.py` chamaria `blender.exe` como Python ao rodar dentro do Blender; e `motor_ep.py` não aceitava `--` |
 | T3 | 2 | ✅ | python do PATH quando o executável é o Blender; `parse_args` após `--`; 15 agentes, 3 comandos, settings JSON válido; scripts compilam |
 | T4 | 1 | ⚠️ | `--max-turns` não aparece no `claude --help` desta versão; prompt como argumento quebraria aspas no PowerShell 5.1 |
 | T4 | 2 | ✅ | flag tirada (limite de 4 h fica no Agendador); prompt via stdin em UTF-8; `.ps1` com BOM; ElevenLabs e Posty em `--disallowedTools` |
-| T2 | 1 | ✅ | prompts reescritos; grep das regras antigas vazio; portão testado em cópia do quadro (recusa EP02, aceita EP10) |
+| T5 | 1 | ⚠️ | relatório dizia "8 referências com views" (eram 7 + 1 guia), "~60 consultas" (não contado) e "~600 caracteres" (eram 526) |
+| T5 | 2 | ✅ | corrigidos com contagem em código; EP11 PASSOU (2 avisos: tamanho, referências PARCIAIS); EP08 REPROVOU (6 erros) |
 
 ## Revisão final
 | Critério | Status | Evidência |
 |----------|--------|-----------|
+| A1 diagnóstico medido, 8 EPs linha a linha | ✅ | `relatorios/diagnostico-roteiros-2026-12-15.md` + `scripts/medir_roteiros.py` |
+| A2 Enredo e Qualidade reescritos, grep das regras antigas vazio | ✅ | grep de "2,9 / 30 a 40 / 5 tempos / 110 palavras / fidelidade ao EP1" sem resultado |
+| A3 15 subagentes, 3 comandos, 3 skills, settings válido | ✅ | `ls .claude/agents` = 15; `json.tool` ok |
+| A4 README do Windows | ✅ | `README-WINDOWS.md` (winget, Claude Code, Blender `-b --python ... --`, solução de problemas) |
+| A5 scripts sem caminho Linux obrigatório | ✅ | caminho Linux só como uma das opções de fonte; trava msvcrt; ffmpeg com barra normal |
+| A6 automação sem publicar | ✅ | `rodada.ps1` com Posty, ElevenLabs, push e curl em `--disallowedTools`; `settings.json` nega Posty |
+| A7 roteiro v2 PASSA + comparação | ✅ | `EP11_que_calor.json` PASSOU; `comparacao-2026-12-16.md` |
+| A8 nada inventado | ⚠️ | views só as lidas no YouTube; média do perfil e transcrição em `[FALTA]`; referências do EP11 ficam PARCIAIS |
 
 ## Bloqueios
-- (nenhum ainda)
+- YouTube pediu "não sou robô" para o IP da nuvem: referências do EP10/EP11 PARCIAIS (sem média de perfil, sem transcrição, sem viral de fora do nicho). No PC: `referencias.py ... --cookies-from-browser edge`.
+- Não testado na nuvem: `motor_ep.py` dentro do Blender no Windows; `referencias.py` com links do TikTok/Instagram; `rodada.ps1`/`agendar.ps1` no PowerShell.
+- Decisões da Lulu: refazer EP06/EP08/EP02 (gasta voz) e armar a rotina diária.
