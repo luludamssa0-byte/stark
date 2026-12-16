@@ -10,8 +10,12 @@
    "quadros": 300,
    "repetidos": 0,
    "repetidos_pct": 0.0,
-   "movimento_mediano": 0.2,
-   "problemas": []
+   "movimento_mediano": 0.15,
+   "problemas": [],
+   "folhas": [
+    "folha_c04_01.png",
+    "folha_c04_02.png"
+   ]
   }
  ]
 }
