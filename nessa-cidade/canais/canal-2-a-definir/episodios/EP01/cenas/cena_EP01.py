@@ -329,11 +329,29 @@ def c4():  # frestas no rodapé e ao lado da tomada: massa ou silicone
 
 
 Y4 = 4.7
-P4 = [(0.0, -2.9, Y4, 0.34), (0.9, -2.9, Y4, 0.34), (5.4, 0.1, Y4, 0.34), (6.6, 1.35, Y4, 0.55), (7.0, 1.35, Y4, 0.55),
+P4 = [(0.0, -2.9, Y4, 0.34), (0.25, -2.9, Y4, 0.34), (5.4, 0.1, Y4, 0.34), (6.6, 1.35, Y4, 0.55), (7.0, 1.35, Y4, 0.55),
       (9.0, 1.35, Y4, 1.25), (10.0, 1.35, Y4, 1.25)]
 
 
+def _rampa(t, a, b, e=0.45):
+    """0..1 de a até b com velocidade constante no meio e arranque/freada suaves de e segundos (perfil trapézio)."""
+    if t <= a:
+        return 0.0
+    if t >= b:
+        return 1.0
+    v = 1.0 / (b - a - e)                   # velocidade de cruzeiro
+    if t < a + e:
+        return v * (t - a) ** 2 / (2 * e)
+    if t > b - e:
+        return 1.0 - v * (b - t) ** 2 / (2 * e)
+    return v * (e / 2 + (t - a - e))
+
+
 def _ponta4(t):
+    # rodapé: o bico corre em velocidade constante (o cordão aparece desde o começo); depois, o canto e a subida
+    if P4[1][0] <= t <= P4[2][0]:
+        k = _rampa(t, P4[1][0], P4[2][0])
+        return P4[1][1] + (P4[2][1] - P4[1][1]) * k, Y4, P4[1][3]
     x, y, z, _, _ = _interp([(a, b, c, d, 0, 0) for a, b, c, d in P4], t)
     return x, y, z
 

@@ -20,7 +20,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 
 PW, PH = 54, 96            # tamanho reduzido para medir diferença entre quadros
-ANDANDO = 0.12             # diferença média (0..255) entre quadros vizinhos acima disso = cena em movimento
+ANDANDO = 0.06             # diferença média (0..255) entre quadros vizinhos acima disso = cena em movimento
 RAZAO_REP = 0.35           # quadro com diferença menor que isso x a dos vizinhos = repetido
 PARADO = 0.02              # diferença abaixo disso = imagem parada
 CONGELA_S = 1.5
@@ -64,8 +64,10 @@ def analisar(arq, cortes=()):
     # QUADRO REPETIDO: quadro bem mais parecido com o anterior do que os vizinhos são entre si, com a cena andando
     # (assinatura do render a 15 q/s esticado: diferença 0, 2x, 0, 2x...). Câmera lenta dá diferença pequena mas
     # constante, e não conta. Medir por limite absoluto confundia as duas coisas.
+    # Os DOIS vizinhos precisam mudar (o menor deles serve de régua): um pico isolado do codificador ao lado de um
+    # quadro calmo não é repetição.
     rep = [i + 1 for i in range(1, len(d) - 1)
-           if max(d[i - 1], d[i + 1]) > ANDANDO and d[i] < RAZAO_REP * max(d[i - 1], d[i + 1])]
+           if min(d[i - 1], d[i + 1]) > ANDANDO and d[i] < RAZAO_REP * min(d[i - 1], d[i + 1])]
     for q in rep:
         prob.append({"tipo": "QUADRO REPETIDO", "t": round(q / fps, 2),
                      "txt": "quadro quase igual ao anterior no meio de movimento (travadinha)"})
