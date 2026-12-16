@@ -21,7 +21,21 @@ sys.path.insert(0, AQUI)
 import blender_cena as B  # noqa: E402
 
 W, H = 1080, 1920
-FONTE = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"
+def _achar_fonte(nome):
+    """Fonte da legenda/texto: variável NESSA_FONTE, depois ferramentas/fontes/ do projeto, depois as pastas do sistema."""
+    if os.environ.get("NESSA_FONTE"):
+        return os.environ["NESSA_FONTE"]
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for d in (os.path.join(raiz, "ferramentas", "fontes"), "/usr/share/fonts/opentype/inter",
+              os.path.join(os.environ.get("WINDIR", "C:\\Windows"), "Fonts"),
+              os.path.join(os.environ.get("LOCALAPPDATA", ""), "Microsoft", "Windows", "Fonts")):
+        p = os.path.join(d, nome)
+        if os.path.exists(p):
+            return p
+    raise SystemExit(f"fonte {nome} não encontrada: baixe a Inter (grátis) em ferramentas/fontes/ ou defina NESSA_FONTE")
+
+
+FONTE = None  # resolvida na primeira vez que um texto 3D é criado
 rad = math.radians
 
 
@@ -279,7 +293,7 @@ _FONTE = None
 def texto(nome, c, corpo, tam=0.5, cor=(20, 20, 25), rot=(90, 0, 0), emit=0.0, extr=0.03):
     global _FONTE
     if _FONTE is None:
-        _FONTE = bpy.data.fonts.load(FONTE)
+        _FONTE = bpy.data.fonts.load(FONTE or _achar_fonte("InterDisplay-Bold.otf"))
     bpy.ops.object.text_add(location=c, rotation=tuple(rad(a) for a in rot))
     o = bpy.context.active_object; o.name = nome
     o.data.body = corpo; o.data.font = _FONTE; o.data.size = tam
@@ -552,7 +566,7 @@ if __name__ == "__main__":
     a.add_argument("ep"); a.add_argument("--amostras", type=int, default=8); a.add_argument("--fps", type=int, default=15)
     a.add_argument("--so", type=int); a.add_argument("--quadro", type=int); a.add_argument("--t", type=float, default=1.0)
     a.add_argument("--refazer", action="store_true")
-    a = a.parse_args()
+    a = a.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else None)  # aceita "blender -b --python script.py -- args"
     os.environ["AMOSTRAS"] = str(a.amostras)
     m = carregar(a.ep)
     saida = os.path.join("episodios", a.ep, "cenas")

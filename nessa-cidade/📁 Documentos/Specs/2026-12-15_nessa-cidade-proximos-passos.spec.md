@@ -71,6 +71,6 @@ Medir os 8 roteiros em código (voz real + checador) e escrever o diagnóstico c
 ## Tasks
 - [x] T1 — Diagnóstico medido dos roteiros EP02–EP09 com exemplos linha a linha (R1, R2, R3)
 - [x] T2 — Reescrever Enredo e Qualidade (prompt + memória), alinhar régua, skills.md, Bíblia e checador (R4, R5)
-- [ ] T3 — Projeto Cursor + Claude Code: CLAUDE.md, .claude/agents, skills, commands, settings, README Windows, scripts sem caminho Linux (R6, R7, R9)
-- [ ] T4 — Automação da fila com `claude -p` + Agendador de Tarefas, sem publicar (R8, R9)
+- [x] T3 — Projeto Cursor + Claude Code: CLAUDE.md, .claude/agents, skills, commands, settings, README Windows, scripts sem caminho Linux (R6, R7, R9)
+- [x] T4 — Automação da fila com `claude -p` + Agendador de Tarefas, sem publicar (R8, R9)
 - [ ] T5 — Teste: roteiro novo pelo sistema e comparação com um antigo (R10, R11)

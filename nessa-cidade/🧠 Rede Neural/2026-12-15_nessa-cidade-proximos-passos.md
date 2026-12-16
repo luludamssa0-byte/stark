@@ -36,12 +36,19 @@ Hub: [[🧠 Rede Neural]] · Spec: [[2026-12-15_nessa-cidade-proximos-passos.spe
 - [[prompt|agentes/qualidade/prompt.md]] e [[memoria|agentes/qualidade/memoria.md]] — T2
 - [[regua-roteiro]], [[skills]], [[COMO-USAR]], [[biblia-do-canal]] §2 — T2 (alinhados)
 - [[checar_roteiro.py]] (avisos novos), [[quadro.py]] (portão `Roteiro aprovado`, trava no Windows), [[referencias.py]] (views/média/legenda via yt-dlp) — T2
+- [[CLAUDE]] (reescrito), `.claude/agents/` (15), `.claude/commands/` (3), `.claude/skills/` (3), `.claude/settings.json`, [[README-WINDOWS]] — T3
+- scripts sem caminho Linux: `quadro.py` (trava msvcrt + fuso fixo), `motor_ep.py`/`bloco3d.py` (fonte), `blender_cena.py`/`motor_ep.py` (aceita `blender -b --python ... --`), `montar_com_voz.py`/`previa.py` (barra no filtro ass + fontsdir), `juntar_voz.py` — T3
+- `automacao/`: [[prompt-rodada]], `rodada.ps1`, `agendar.ps1`, [[LEIA]] — T4
 
 ## Log de revisão
 | Task | Ciclo | Resultado | O que mudou |
 |------|-------|-----------|-------------|
 | T1 | 1 | ⚠️ | 2 afirmações não batiam com a medida ("Agora/Aí" 6/8 era 5/8; "mesmo número de palavras" era 110–121 × 109) |
 | T1 | 2 | ✅ | corrigidas; tabela medida, 8 EPs linha a linha, princípios citados (CP §, GC etapa) |
+| T3 | 1 | ⚠️ | `blender_cena.py` chamaria `blender.exe` como Python ao rodar dentro do Blender; e `motor_ep.py` não aceitava `--` |
+| T3 | 2 | ✅ | python do PATH quando o executável é o Blender; `parse_args` após `--`; 15 agentes, 3 comandos, settings JSON válido; scripts compilam |
+| T4 | 1 | ⚠️ | `--max-turns` não aparece no `claude --help` desta versão; prompt como argumento quebraria aspas no PowerShell 5.1 |
+| T4 | 2 | ✅ | flag tirada (limite de 4 h fica no Agendador); prompt via stdin em UTF-8; `.ps1` com BOM; ElevenLabs e Posty em `--disallowedTools` |
 | T2 | 1 | ✅ | prompts reescritos; grep das regras antigas vazio; portão testado em cópia do quadro (recusa EP02, aceita EP10) |
 
 ## Revisão final

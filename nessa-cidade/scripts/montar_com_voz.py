@@ -125,7 +125,9 @@ mj = json.loads(med[med.rindex("{"):med.rindex("}") + 1])
 ln = ("loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:measured_I={input_i}:measured_TP={input_tp}:measured_LRA={input_lra}:"
       "measured_thresh={input_thresh}:offset={target_offset}").format(**mj)
 filtros.append(f"[pre]{ln},alimiter=limit=0.84:level=false[a]")
-filtros.append(f"[0:v]ass={ass_p}[v]")
+# no Windows o filtro do ffmpeg quer barra normal; fontes do projeto em ferramentas/fontes/ (Inter), se existirem
+_fd = ":fontsdir=ferramentas/fontes" if os.path.isdir(os.path.join("ferramentas", "fontes")) else ""
+filtros.append(f"[0:v]ass={ass_p.replace(os.sep, '/')}{_fd}[v]")
 saida = os.path.join(fin, f"{ep}_youtube.mp4") if a.mp3 else os.path.join(cen, f"{ep}_montagem_tempo_da_voz.mp4")
 os.makedirs(os.path.dirname(saida), exist_ok=True)
 subprocess.run(cmd + ["-filter_complex", ";".join(filtros), "-map", "[v]", "-map", "[a]", "-c:v", "libx264",

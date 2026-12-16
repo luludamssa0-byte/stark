@@ -5,7 +5,7 @@ Rodar da pasta nessa-cidade/, com o Blender guardado na pasta do canal:
 Personagens, cenário e nuvem são funções reaproveitáveis; a cena de cada episódio é nova.
 Coordenadas: Blender usa Z para cima. Unidade: 1 bloco ~ 0,5 m.
 """
-import argparse, math, os, subprocess, sys, tempfile
+import argparse, math, os, shutil, subprocess, sys, tempfile
 import bpy
 from mathutils import Vector, Euler
 
@@ -201,14 +201,15 @@ def legenda_png(png, t):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", png, "-vf", f"scale={W}:{H}:flags=lanczos", png + ".tmp.png"], check=True)
         os.replace(png + ".tmp.png", png)
     aqui = os.path.dirname(os.path.abspath(__file__))
-    subprocess.run(["/usr/bin/python3", os.path.join(aqui, "legenda_quadro.py"), png, str(t)], check=True, cwd=aqui,
+    py = os.environ.get("NESSA_PYTHON") or (shutil.which("python") or shutil.which("python3") if "blender" in os.path.basename(sys.executable).lower() else sys.executable)
+    subprocess.run([py, os.path.join(aqui, "legenda_quadro.py"), png, str(t)], check=True, cwd=aqui,
                    env={k: v for k, v in os.environ.items() if k != "PYTHONPATH"})
 
 
 if __name__ == "__main__":
     a = argparse.ArgumentParser(); a.add_argument("--frame", type=float); a.add_argument("--clip", type=float)
     a.add_argument("--out", required=True); a.add_argument("--amostras", type=int, default=24)
-    a = a.parse_args()
+    a = a.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else None)  # aceita "blender -b --python script.py -- args"
     c = montar()
     bpy.context.scene.cycles.samples = a.amostras
     if a.frame is not None:

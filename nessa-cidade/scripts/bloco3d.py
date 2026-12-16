@@ -7,7 +7,21 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, SS = 1080, 1920, 2
-FONTE = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
+def _achar_fonte(nome):
+    """Fonte da legenda/texto: variável NESSA_FONTE, depois ferramentas/fontes/ do projeto, depois as pastas do sistema."""
+    if os.environ.get("NESSA_FONTE"):
+        return os.environ["NESSA_FONTE"]
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for d in (os.path.join(raiz, "ferramentas", "fontes"), "/usr/share/fonts/opentype/inter",
+              os.path.join(os.environ.get("WINDIR", "C:\\Windows"), "Fonts"),
+              os.path.join(os.environ.get("LOCALAPPDATA", ""), "Microsoft", "Windows", "Fonts")):
+        p = os.path.join(d, nome)
+        if os.path.exists(p):
+            return p
+    raise SystemExit(f"fonte {nome} não encontrada: baixe a Inter (grátis) em ferramentas/fontes/ ou defina NESSA_FONTE")
+
+
+FONTE = None
 rng = np.random.default_rng(7)
 
 
@@ -180,7 +194,7 @@ def chuva_2d(img, t, cam, centro, largura=3.2, seed=3):
 def legenda(img, palavras, ativa, y=1340):
     """Legenda estilo karaokê: bloco curto, palavra ativa destacada (padrão do EP1)."""
     d = ImageDraw.Draw(img)
-    f = ImageFont.truetype(FONTE, 76)
+    f = ImageFont.truetype(FONTE or _achar_fonte("Inter-ExtraBold.otf"), 76)
     linhas, atual = [], []
     for i, p in enumerate(palavras):
         teste = " ".join(palavras[j] for j in atual + [i])

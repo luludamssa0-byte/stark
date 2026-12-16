@@ -116,7 +116,9 @@ mj = json.loads(med[med.rindex("{"):med.rindex("}") + 1])
 ln = ("loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:measured_I={input_i}:measured_TP={input_tp}:measured_LRA={input_lra}:"
       "measured_thresh={input_thresh}:offset={target_offset}").format(**mj)
 filtros.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0,{ln},alimiter=limit=0.84:level=false[a]")
-filtros.append(f"[0:v]ass={ass_p}[v]")
+# no Windows o filtro do ffmpeg quer barra normal; fontes do projeto em ferramentas/fontes/ (Inter), se existirem
+_fd = ":fontsdir=ferramentas/fontes" if os.path.isdir(os.path.join("ferramentas", "fontes")) else ""
+filtros.append(f"[0:v]ass={ass_p.replace(os.sep, '/')}{_fd}[v]")
 saida = os.path.join(cen, f"{ep}_previa_sem_voz.mp4")
 cmd += ["-filter_complex", ";".join(filtros), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p",
         "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-t", "%.2f" % total, saida]
