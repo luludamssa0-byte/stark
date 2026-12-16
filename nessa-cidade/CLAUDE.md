@@ -6,7 +6,7 @@ Uma orquestra de agentes produz os **4 canais** de vídeo da Lulu. Cada comando 
 | id | Canal | Situação | Onde |
 |---|---|---|---|
 | c1 | Biografias (YouTube; fatos com fonte, voz central) | rascunho: formato, régua, voz e motor `[FALTA]` | `canais/canal-1-biografias/` |
-| c2 | Casa em Ribeirão: governança do Luigi (vertical até 60 s, filmado no celular, narração grátis; a Michele revisa antes de gravar) | ativo; falta só plataformas | `canais/canal-2-a-definir/` (a pasta manteve o nome antigo) |
+| c2 | Casa em Ribeirão: governança do Luigi (vertical até 60 s, filmado no celular, narração grátis; a Michele revisa antes de gravar) | ativo (Instagram e TikTok) | `canais/canal-2-a-definir/` (a pasta manteve o nome antigo) |
 | c3 | Nessa Cidade (Shorts/Reels/TikTok, "Nessa cidade, [regra absurda]") | ativo | `canais/canal-3-nessa-cidade/canal.json` → pastas de sempre (`biblia/`, `episodios/`, `quadro/`, `agentes/<papel>/memoria.md`) |
 | c4 | RPG de progressão (YouTube; bíblia da série) | rascunho | `canais/canal-4-rpg-progressao/` |
 
@@ -49,7 +49,7 @@ Antes de mexer num episódio, o agente reserva (`proximo`/`pegar`); outra sessã
 - c1, c4: só o registro. Do board "Orquestra dos Canais" (Miro) foram lidos só trechos; o resto está `[FALTA]` em cada `canal.json`.
 
 ## Próximos passos
-1. Lulu: preencher o que falta dos canais 1 e 4 (`python scripts/canal.py validar`): formato e duração, régua, voz, motor de imagem; personagens iniciais da série do Canal 4. No c2, só as plataformas.
+1. Lulu: preencher o que falta dos canais 1 e 4 (`python scripts/canal.py validar`): formato e duração, régua, voz, motor de imagem; personagens iniciais da série do Canal 4.
 2. Michele: revisar EP01–EP05 do c2 (registrar em `revisao` do `roteiro.json`); depois `quadro.py --canal c2 desbloquear`.
 3. Lulu: assistir ao teste do c3, decidir se refaz EP06/EP08/EP02 pelo método novo (gasta voz) e quais rodadas agendar.
 4. Testar no PC: `motor_ep.py` via `blender -b --python ... --`, `referencias.py` com TikTok/Instagram, `rodada.ps1 -Canal c3`, duas sessões em paralelo seguindo `PARALELO.md`.

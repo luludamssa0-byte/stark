@@ -11,7 +11,7 @@ Só fatos, cada um com fonte. Fonte principal: doc "Canal 2: nicho, temas e rote
 | Nicho | A casa no clima e nos bichos de Ribeirão: escorpião, dengue, cupim na chuva; poeira vermelha e cinza de queimada na seca | doc |
 | Formato | Vertical, até 60 s, filmado no celular com narração por cima; problema real nos 3 primeiros segundos; um problema por vídeo; texto na tela por passo; fecha pedindo salvar/seguir | mensagem da Lulu, doc |
 | Responsável técnica | Michele revisa a técnica antes de gravar (a base dela ainda está vazia: a entrevista não começou) | doc |
-| Plataformas | [FALTA] | |
+| Plataformas | Instagram e TikTok | mensagem da Lulu, 16/12/2026 |
 | Voz | fluxo grátis (sem ElevenLabs nem Higgsfield); voz exata [FALTA] | mensagem da Lulu |
 
 ## 2. Regras de conteúdo (do doc)

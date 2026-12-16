@@ -22,9 +22,13 @@
     "tipo": "curto-vertical: vídeo real filmado no celular, narração por cima; um problema por vídeo; texto na tela por passo",
     "duracao_max_s": 60,
     "resolucao": "[FALTA: não informada; vertical]",
-    "plataformas": "[FALTA: não informadas (só 'vertical até 60 s')]",
+    "plataformas": [
+      "instagram",
+      "tiktok"
+    ],
     "idioma": "pt-BR",
-    "cadencia": "[FALTA]"
+    "cadencia": "[FALTA]",
+    "fonte_plataformas": "mensagem da Lulu (outra sessão), 16/12/2026 13:08 UTC"
   },
   "caminhos": {
     "biblia": "canais/canal-2-a-definir/biblia.md",

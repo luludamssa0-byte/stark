@@ -5,7 +5,6 @@
   "atualizado_em": "2026-12-16T10:06:09-03:00",
   "config": {
     "redes": [
-      "youtube",
       "instagram",
       "tiktok"
     ],
@@ -40,7 +39,6 @@
       "cenas": {},
       "edicao": {},
       "resultado": {
-        "youtube": null,
         "instagram": null,
         "tiktok": null
       },
@@ -50,18 +48,6 @@
         "lulu": null
       },
       "postagem": {
-        "youtube": {
-          "status": "pendente",
-          "titulo": null,
-          "descricao": null,
-          "hashtags": [],
-          "capa": null,
-          "horario": null,
-          "data": null,
-          "link": null,
-          "views": null,
-          "metricas": {}
-        },
         "instagram": {
           "status": "pendente",
           "titulo": null,
@@ -128,7 +114,6 @@
       "cenas": {},
       "edicao": {},
       "resultado": {
-        "youtube": null,
         "instagram": null,
         "tiktok": null
       },
@@ -138,18 +123,6 @@
         "lulu": null
       },
       "postagem": {
-        "youtube": {
-          "status": "pendente",
-          "titulo": null,
-          "descricao": null,
-          "hashtags": [],
-          "capa": null,
-          "horario": null,
-          "data": null,
-          "link": null,
-          "views": null,
-          "metricas": {}
-        },
         "instagram": {
           "status": "pendente",
           "titulo": null,
@@ -216,7 +189,6 @@
       "cenas": {},
       "edicao": {},
       "resultado": {
-        "youtube": null,
         "instagram": null,
         "tiktok": null
       },
@@ -226,18 +198,6 @@
         "lulu": null
       },
       "postagem": {
-        "youtube": {
-          "status": "pendente",
-          "titulo": null,
-          "descricao": null,
-          "hashtags": [],
-          "capa": null,
-          "horario": null,
-          "data": null,
-          "link": null,
-          "views": null,
-          "metricas": {}
-        },
         "instagram": {
           "status": "pendente",
           "titulo": null,
@@ -304,7 +264,6 @@
       "cenas": {},
       "edicao": {},
       "resultado": {
-        "youtube": null,
         "instagram": null,
         "tiktok": null
       },
@@ -314,18 +273,6 @@
         "lulu": null
       },
       "postagem": {
-        "youtube": {
-          "status": "pendente",
-          "titulo": null,
-          "descricao": null,
-          "hashtags": [],
-          "capa": null,
-          "horario": null,
-          "data": null,
-          "link": null,
-          "views": null,
-          "metricas": {}
-        },
         "instagram": {
           "status": "pendente",
           "titulo": null,
@@ -392,7 +339,6 @@
       "cenas": {},
       "edicao": {},
       "resultado": {
-        "youtube": null,
         "instagram": null,
         "tiktok": null
       },
@@ -402,18 +348,6 @@
         "lulu": null
       },
       "postagem": {
-        "youtube": {
-          "status": "pendente",
-          "titulo": null,
-          "descricao": null,
-          "hashtags": [],
-          "capa": null,
-          "horario": null,
-          "data": null,
-          "link": null,
-          "views": null,
-          "metricas": {}
-        },
         "instagram": {
           "status": "pendente",
           "titulo": null,
