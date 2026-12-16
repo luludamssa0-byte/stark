@@ -51,6 +51,7 @@ Régua: nível alto, extremo (Lulu, 16/12/2026). Um item reprovado já devolve. 
    - qualquer "não" é devolução com cena e segundo; não aprove "porque o script passou".
 1. Assista aos 3 arquivos e rode o checklist:
    - **retenção:** o primeiro quadro já mostra a regra acontecendo; nenhum plano parado acima de ~4 s; a fala em que você rolaria no roteiro foi resolvida;
+   - **imagem (folha por folha):** o assunto da fala ocupa o meio do quadro e tem tamanho para ler no celular (nada de 40% de chão vazio); objeto na mão se lê como o objeto (de perfil, não um bloco); nenhum trecho acima de ~1,5 s em que nada da história acontece (só câmera andando não conta como ação); cabeça e olhar do personagem vão para onde está a ação;
    - **tempo real:** `python scripts/medir_roteiros.py EPxx` (voz real): gancho falado até ~4,5 s e conflito até ~8 s;
    - **originalidade:** ideia, cenário e texto diferentes dos episódios da Bíblia; nada reciclado;
    - **continuidade de personagem** com a ficha da Bíblia;

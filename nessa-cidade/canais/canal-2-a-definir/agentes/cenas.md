@@ -10,3 +10,8 @@
   - para esconder, esconda cada peça (`mostrar(g, False)`): esconder o grupo não esconde os filhos no Blender;
   - caixa do motor nasce com a origem no mundo: peça que gira ou cresce precisa de `origem(o, pivô)`;
   - o foco termina a cena dentro do quadro (o checador mede).
+  - enquadramento: o assunto no meio do quadro e grande (cena 5 do EP01 tinha 40% de chão vazio; câmera mais baixa e perto);
+  - objeto na mão virado de perfil para a câmera (o sapato de frente virava um bloco preto);
+  - toda a duração da fala tem ação: o bicho foge e sai do quadro (`sai`), o personagem acompanha com a cabeça e relaxa; nada de 4 s parado;
+  - movimento longo (bico do silicone no rodapé) em velocidade constante com arranque e freada curtos (`_rampa`), não `suave` em 5 s, que parece parado no começo;
+  - tremor e batida com seno ao quadrado (sobe e desce suave), não `abs(sin)`, que trava um quadro a cada batida.
