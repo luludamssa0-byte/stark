@@ -6,7 +6,7 @@ eps=""
 while read ep n; do
   [ -z "$ep" ] && continue
   cd /mnt/project-files/nessa-cidade; echo "$(date +%T) refazer $ep cena $n" >> relatorios/render.log
-  ESCALA=60 PYTHONPATH=ferramentas/blender-py python3 scripts/motor_ep.py $ep --amostras 6 --fps 15 --so $n --refazer < /dev/null 2>&1 \
+  ESCALA=60 PYTHONPATH=ferramentas/blender-py python3 scripts/motor_ep.py $ep --amostras 6 --so $n --refazer < /dev/null 2>&1 \
     | grep --line-buffered -E "ok |Error|Traceback" >> relatorios/render.log
   eps="$eps $ep"
 done < relatorios/cenas-a-refazer.txt

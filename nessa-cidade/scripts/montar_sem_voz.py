@@ -38,6 +38,7 @@ def main():
     ap.add_argument("ep"); ap.add_argument("--canal")
     ap.add_argument("--sem-legenda", action="store_true", help="só o texto na tela, sem a fala escrita")
     ap.add_argument("--semente", type=int, default=2); ap.add_argument("--bpm", type=float, default=104)
+    ap.add_argument("--rascunho", action="store_true", help="aceita cenas abaixo de 30 q/s (só prévia, nunca para postar)")
     a = ap.parse_args()
     c = canais.resolver(a.canal)
     ep = a.ep.upper()
@@ -51,6 +52,15 @@ def main():
     if faltam:
         sys.exit("faltam cenas renderizadas: " + ", ".join(os.path.basename(p) for p in faltam)
                  + f"\nrode antes: python scripts/motor_ep.py {ep} --canal {c['id']}")
+    rasc = []
+    for p in clips:
+        j = p[:-4] + ".json"
+        info = json.load(open(j, encoding="utf-8")) if os.path.isfile(j) else {}
+        if info.get("fps_render", 30) < 30:
+            rasc.append(os.path.basename(p))
+    if rasc and not a.rascunho:
+        sys.exit("cenas renderizadas abaixo de 30 q/s (quadro repetido = vídeo travado): " + ", ".join(rasc)
+                 + f"\nrefaça: python scripts/motor_ep.py {ep} --canal {c['id']} --refazer (ou --rascunho para uma prévia)")
     os.makedirs(out, exist_ok=True)
     durs = [dur(p) for p in clips]
     inis = [sum(durs[:i]) for i in range(len(durs))]
@@ -123,6 +133,11 @@ def main():
                           "-movflags", "+faststart", "-t", f"{total:.2f}", saida], check=True)
     os.remove(lst)
     print(saida, f"{total:.1f} s", "cenas:", " ".join(f"{d:.1f}" for d in durs))
+    # qualidade quadro a quadro do vídeo montado (os cortes entre cenas não contam como tranco)
+    q = subprocess.run([sys.executable, os.path.join(AQUI, "qa_video.py"), "--canal", c["id"], ep, "--arquivo",
+                        os.path.relpath(saida, base)], capture_output=True, text=True)
+    print(q.stdout.strip().splitlines()[-1] if q.stdout.strip() else q.stderr.strip()[-300:],
+          "· relatório em", os.path.join(base, "qa"))
 
 
 if __name__ == "__main__":

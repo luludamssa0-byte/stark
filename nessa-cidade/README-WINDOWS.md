@@ -67,7 +67,7 @@ python -m pip install -U numpy pillow yt-dlp tzdata
 - Jeito A, mais simples (usa o Blender instalado pelo winget). Rode de dentro da pasta do projeto; o `--` separa os argumentos do Blender dos do script:
 
 ```bash
-blender -b --python scripts/motor_ep.py -- EP02 --amostras 8 --fps 15
+blender -b --python scripts/motor_ep.py -- EP02 --amostras 8
 ```
 
   Se o `blender` não for achado, use o caminho completo, algo como `"C:\Program Files\Blender Foundation\Blender 4.x\blender.exe"` (confira a versão instalada).
@@ -111,13 +111,25 @@ python scripts/medir_roteiros.py
 
 Todos os canais usam o mesmo motor 3D low poly (Blender); o que muda de canal para canal é o roteiro. Não gasta crédito e não posta.
 
-1. Renderize as cenas do episódio (a decupagem fica em `<episodios do canal>\EPxx\cenas\cena_EPxx.py`):
+1. Confira as cenas antes de renderizar (todos os quadros, sem render, uns 30 s). Tem que terminar em PASSA:
 
 ```powershell
-blender -b --python scripts/motor_ep.py -- EP01 --canal c2 --amostras 8 --fps 15
+blender -b --python scripts/qa_cenas.py -- EP01 --canal c2
 ```
 
-2. Monte o vídeo sem voz (texto na tela, legenda, trilha e efeitos gerados por código):
+2. Renderize as cenas a 30 quadros por segundo de verdade (a decupagem fica em `<episodios do canal>\EPxx\cenas\cena_EPxx.py`). Com placa de vídeo, ponha `ESCALA=100` para a resolução cheia:
+
+```powershell
+blender -b --python scripts/motor_ep.py -- EP01 --canal c2 --amostras 8
+```
+
+3. Confira o vídeo quadro a quadro (quadro repetido, travado, tranco). Tem que terminar em PASSA; as folhas ficam em `EPxx\qa\`:
+
+```powershell
+python scripts/qa_video.py --canal c2 EP01
+```
+
+4. Monte o vídeo sem voz (texto na tela, legenda, trilha e efeitos gerados por código):
 
 ```powershell
 python scripts/montar_sem_voz.py --canal c2 EP01

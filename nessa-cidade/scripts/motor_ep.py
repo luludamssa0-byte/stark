@@ -8,8 +8,11 @@ Este arquivo guarda só peças reaproveitáveis (personagens das fichas, cenári
 episódio é nova.
 
 Rodar da pasta nessa-cidade/:
-  ESCALA=66 PYTHONPATH=ferramentas/blender-py python3 scripts/motor_ep.py EP02 --amostras 8 --fps 15
+  ESCALA=66 PYTHONPATH=ferramentas/blender-py python3 scripts/motor_ep.py EP02 --amostras 8
   (--so 3 renderiza só a cena 3; --quadro 3 --t 1.0 tira um quadro de teste da cena 3)
+  Sempre 30 quadros por segundo DE VERDADE (padrão). --fps 15 é só rascunho: cada quadro sai repetido e o vídeo trava.
+  Antes do render: python scripts/qa_cenas.py EPxx --canal <canal> (todos os quadros, sem renderizar) tem que passar.
+  Depois do render: python scripts/qa_video.py --canal <canal> EPxx (quadro a quadro) tem que passar.
   Outro canal: --canal c2 (lê a cena em canais/<slug>/episodios/EPxx/cenas/). Todos os canais usam este motor 3D low poly.
 Saída: episodios/EPxx/cenas/cNN.mp4 (1080x1920, 30 fps, sem som, sem legenda) + cNN.json (duração).
 """
@@ -47,6 +50,9 @@ def base(ceu=(0.35, 0.55, 0.85), forca=1.2, sol=3.0, sol_rot=(50, 15, -35), noit
     sc = bpy.context.scene
     sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"
     sc.cycles.samples = int(os.environ.get("AMOSTRAS", "8")); sc.cycles.use_denoising = True
+    # filtro de ruído rápido: mesma imagem no low poly, metade do tempo (medido 16/12: 8,2 s → 4,5 s por quadro)
+    sc.cycles.denoising_prefilter = "FAST"; sc.cycles.denoising_quality = "FAST"
+    sc.cycles.seed = 0; sc.cycles.use_animated_seed = False  # ruído igual entre quadros: sem cintilar
     sc.cycles.max_bounces = 3; sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 1
     sc.cycles.transmission_bounces = 0; sc.cycles.volume_bounces = 0; sc.cycles.transparent_max_bounces = 2
     sc.render.use_persistent_data = True
@@ -562,12 +568,14 @@ def render_cena(ep, cena, fps, saida_dir, quadro_t=None):
             pos(ctx, t, min(1.0, t / dur))
         bpy.context.scene.render.filepath = os.path.join(d, f"f_{i:05d}.png")
         bpy.ops.render.render(write_still=True)
+    if fps != 30:
+        print(f"  aviso: render a {fps} q/s é RASCUNHO (quadro repetido = vídeo travado); o final é --fps 30", flush=True)
     clip = os.path.join(saida_dir, f"c{cena['n']:02d}.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(fps), "-i", os.path.join(d, "f_%05d.png"),
                     "-vf", f"scale={W}:{H}:flags=lanczos,fps=30", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18",
                     "-movflags", "+faststart", clip], check=True)
     shutil.rmtree(d, ignore_errors=True)
-    info = {"cena": cena["n"], "frase": cena["frase"], "dur_s": dur, "quadros": n, "fps_render": fps,
+    info = {"cena": cena["n"], "frase": cena["frase"], "dur_s": dur, "quadros": n, "fps_render": fps, "rascunho": fps != 30,
             "seg_por_quadro": round((time.time() - t0) / n, 2), "arquivo": os.path.relpath(clip).replace(os.sep, "/")}
     json.dump(info, open(clip.replace(".mp4", ".json"), "w"), ensure_ascii=False, indent=1)
     return clip
@@ -575,7 +583,7 @@ def render_cena(ep, cena, fps, saida_dir, quadro_t=None):
 
 if __name__ == "__main__":
     a = argparse.ArgumentParser()
-    a.add_argument("ep"); a.add_argument("--amostras", type=int, default=8); a.add_argument("--fps", type=int, default=15)
+    a.add_argument("ep"); a.add_argument("--amostras", type=int, default=8); a.add_argument("--fps", type=int, default=30)
     a.add_argument("--so", type=int); a.add_argument("--quadro", type=int); a.add_argument("--t", type=float, default=1.0)
     a.add_argument("--refazer", action="store_true")
     a.add_argument("--canal", help="c1..c4 ou apelido; sem ele, Canal 3 (episodios/)")

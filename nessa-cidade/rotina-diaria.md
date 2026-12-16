@@ -58,7 +58,7 @@ Cada subagente começa do zero e só lê o próprio prompt e a própria memória
 
 ## Quanto tempo leva
 
-Render no Blender, modo rápido: cerca de 54 min de máquina para um episódio de 40 s renderizado a 15 quadros por segundo (medido no teste, ver `testes/QUALIDADE-TESTE.md`). Por isso cada rodada leva no máximo 2 episódios até o fim da Cenas; o resto espera a próxima rodada.
+Render no Blender, modo rápido: cerca de 1 h 30 min de máquina (CPU de 4 núcleos) para um episódio de 40 s a 30 quadros por segundo de verdade (4,5 s por quadro com o filtro de ruído rápido, medido em 16/12/2026). Nunca 15 quadros dobrados: o vídeo trava. Por isso cada rodada leva no máximo 2 episódios até o fim da Cenas; o resto espera a próxima rodada.
 
 ## Aprovação da Lulu (fase de confiança)
 

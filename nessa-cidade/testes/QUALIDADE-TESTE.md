@@ -41,7 +41,7 @@ A Lulu escolheu instalar o Blender (grátis). Instalei o pacote oficial `bpy` 5.
 - **Melhorou:** luz de sol com sombra de verdade, céu de chuva, blocos com borda arredondada, olhos com brilho, tela do celular acesa, profundidade na rua. Fica bem mais perto do visual de jogo blocado.
 - **Continua igual:** animação escrita em código, boca sem sincronia, sem textura pintada.
 - **Tempo (medido):** qualidade cheia (1080×1920, 16 amostras) = 19,6 s por quadro; o clipe de 3 s levou 29 min. Modo rápido (render em 720×1280, 8 amostras, ampliado para 1080×1920) = 5,3 s por quadro, com diferença pequena a olho.
-- **Conta de um episódio de 40 s no modo rápido:** 1.200 quadros × 5,3 s ≈ 1 h 47 min. Renderizando a 15 quadros por segundo e repetindo cada quadro no vídeo de 30 fps, cai para ≈ 54 min.
+- **Conta de um episódio de 40 s no modo rápido:** 1.200 quadros × 5,3 s ≈ 1 h 47 min. Renderizando a 15 quadros por segundo e repetindo cada quadro no vídeo de 30 fps, cai para ≈ 54 min. **Reprovado (Lulu, 16/12/2026): o vídeo sai travado. Hoje é sempre 30 q/s de verdade; o filtro de ruído rápido baixou o quadro para ≈ 4,5 s.**
 - O Eevee (motor rápido do Blender) não roda aqui: precisa de placa de vídeo.
 - O Blender ficou guardado em `ferramentas/blender-py/` (1,1 GB), para as próximas sessões usarem sem instalar de novo: `PYTHONPATH=ferramentas/blender-py python3 scripts/blender_cena.py ...`. Testado a partir da pasta do canal.
 

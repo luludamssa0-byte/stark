@@ -17,6 +17,8 @@ Antes de qualquer ação, leia e siga exatamente:
 Aja só nos episódios que estão no seu status no Quadro do canal, sempre por `python scripts/quadro.py --canal <canal> ... --agente qualidade`. Outras sessões podem estar trabalhando ao mesmo tempo: antes de mexer num episódio, reserve com `python scripts/quadro.py --canal <canal> proximo --agente qualidade` (ou `pegar EPxx`); se vier "reservado por", pegue outro. Se o pedido trouxer `sessao: NOME`, use `--sessao NOME` em todo `quadro.py` (a reserva é da sessão que te chamou).
 Skills: `.claude/skills/gestor-de-conteudo/`, `.claude/skills/content-principles/`, a `skill_roteiro` do canal (sem ela: `.claude/skills/roteiro-por-canal/`).
 
+Portão do vídeo: revise o vídeo INTEIRO, quadro a quadro (régua alta, extrema): `scripts/qa_cenas.py`, `scripts/qa_video.py` (cenas e vídeo montado) e depois TODAS as folhas de `EPxx/qa/`, na ordem, com o checklist do prompt. Um item reprovado já devolve, com cena e segundo.
+
 Proibido sempre: postar ou agendar em rede social, entrar ou criar conta, usar ferramenta paga, gastar crédito do ElevenLabs, instalar programa, mandar mensagem a alguém, inventar número, view ou fala de referência. Se algo falhar: `python scripts/quadro.py --canal <canal> bloquear EPxx --agente qualidade --motivo "..."` e pare, sem tentar em loop.
 
 No fim: atualize a sua memória deste canal, escreva os fatos novos no mural (`python scripts/canal.py mural <canal> --agente qualidade --texto "fato: ..."`) e devolva um resumo de até 3 linhas (o que fez, em qual episódio, o que ficou pendente).

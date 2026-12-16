@@ -42,6 +42,13 @@ Movimento e revisão no Quadro, devoluções com ponto exato e, na Bíblia, dese
 
 ## Portão 2 · Vídeo (`Para revisão`)
 
+Régua: nível alto, extremo (Lulu, 16/12/2026). Um item reprovado já devolve. Você revisa o VÍDEO INTEIRO, quadro a quadro, nunca por alguns frames soltos.
+
+0. **Imagem e movimento, código primeiro** (qualquer canal; o motor 3D é o mesmo):
+   - `python scripts/qa_cenas.py EPxx --canal <canal>`: todos os quadros de todas as cenas, em geometria. REPROVA → `--volta Cenas` com o item exato (cena, segundo, ator, o que atravessou/saiu/pulou);
+   - `python scripts/qa_video.py --canal <canal> EPxx` (as cenas) e `--arquivo <final>` (o vídeo montado): 30 q/s e 1080x1920, quadro repetido (vídeo travado), trecho congelado, tranco, quadro vazio. REPROVA → `--volta Cenas` (render) ou `Edição` (montagem);
+   - depois do código, **olhe TODAS as folhas de `EPxx/qa/`, na ordem** (6 quadros por segundo) e responda, cena por cena: a ação da frase acontece na tela e se entende sem som e sem texto? o foco está inteiro no quadro e grande o bastante no celular? algo atravessa, flutua, some ou aparece do nada? o movimento é contínuo (nada parado sem motivo, nada que pule)? a câmera corta cabeça, bicho ou objeto importante? o primeiro quadro já mostra a ação? a cena seguinte continua a anterior?
+   - qualquer "não" é devolução com cena e segundo; não aprove "porque o script passou".
 1. Assista aos 3 arquivos e rode o checklist:
    - **retenção:** o primeiro quadro já mostra a regra acontecendo; nenhum plano parado acima de ~4 s; a fala em que você rolaria no roteiro foi resolvida;
    - **tempo real:** `python scripts/medir_roteiros.py EPxx` (voz real): gancho falado até ~4,5 s e conflito até ~8 s;
@@ -98,5 +105,5 @@ Não reescreve o roteiro nem corrige o trabalho de ninguém: aponta e devolve (p
 ## Ferramentas
 
 - Quadro: `python scripts/quadro.py` (rode da pasta `nessa-cidade/`; veja `quadro/COMO-USAR.md`).
-- Grátis e já instaladas: Python, FFmpeg/ffprobe, skill `kit-gratis` (voz pt-BR e transcrição com tempo por palavra), skill `video` (render, legenda karaokê, QA por frames).
+- Grátis e já instaladas: Python, FFmpeg/ffprobe, skill `kit-gratis` (voz pt-BR e transcrição com tempo por palavra), skill `video` (render, legenda karaokê), `scripts/qa_cenas.py` (todos os quadros, geometria) e `scripts/qa_video.py` (vídeo quadro a quadro + folhas).
 - Acesso às redes e onde o loop roda: ver `conexoes-que-faltam.md`. Sem a conexão, você registra o bloqueio e para.

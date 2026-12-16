@@ -15,6 +15,7 @@ Apelidos aceitos: `c1`/`1`/`biografias`, `c2`/`2`/`casa`/`governanca`/`ribeirao`
 
 ## Regras duras
 - Todo canal é feito no mesmo 3D low poly (motor Blender do projeto). O que muda de canal para canal é o roteiro, não o jeito de fazer o conteúdo (Lulu, 16/12/2026).
+- Vídeo fluido e revisado inteiro: render sempre a 30 quadros por segundo de verdade (nunca 15 dobrado), `scripts/qa_cenas.py` PASSA antes do render, `scripts/qa_video.py` PASSA depois, e a Qualidade olha TODAS as folhas de `EPxx/qa/` (régua alta, extrema; Lulu, 16/12/2026).
 - Não gastar crédito de voz (ElevenLabs) sem a Lulu pedir na conversa. A conta é uma só para os 4 canais (≈ 1 crédito por caractere, medido no Canal 3).
 - Não postar nem agendar em rede social. O pacote pronto fica em `<episodios do canal>/EPxx/final/` e a Lulu posta.
 - Nunca inventar views, média de perfil, falas de referência, transcrição, fato, data, nível, poder ou número. Faltou: `[FALTA: ...]`. Isso vale também para dado de canal: o que não está no `canal.json` nem na bíblia, pergunte.
@@ -34,7 +35,7 @@ Apelidos aceitos: `c1`/`1`/`biografias`, `c2`/`2`/`casa`/`governanca`/`ribeirao`
 - `.claude/agents/` — um subagente por papel; recebe `canal:` (e `sessao:`) no pedido e lê os caminhos do canal. Subagente não chama subagente: quem dispara é a sessão principal.
 - `.claude/skills/` — `gestor-de-conteudo` (método), `content-principles` (psicologia, em silêncio), `roteiro-por-canal` (qualquer canal), `roteiro-nessa-cidade` (só c3).
 - `.claude/commands/` — os 4 comandos acima. `.claude/settings.json` — permissões (Posty bloqueado, ElevenLabs pede confirmação).
-- `scripts/` — `canal.py` (registro dos canais, mural), `quadro.py` (estado, travas, reservas), `checar_roteiro.py` (régua do canal em código, fatos com fonte, continuidade), `medir_roteiros.py`, `referencias.py` (views, média do perfil e legenda via yt-dlp); motor 3D low poly de **todos os canais**: `motor_ep.py --canal <canal>` + `blender_cena.py`; montagem `montar_com_voz.py` (Canal 3, voz ElevenLabs) e `montar_sem_voz.py --canal <canal>` (texto na tela, legenda, trilha por código).
+- `scripts/` — `canal.py` (registro dos canais, mural), `quadro.py` (estado, travas, reservas), `checar_roteiro.py` (régua do canal em código, fatos com fonte, continuidade), `medir_roteiros.py`, `referencias.py` (views, média do perfil e legenda via yt-dlp); motor 3D low poly de **todos os canais**: `motor_ep.py --canal <canal>` + `blender_cena.py`; qualidade `qa_cenas.py` (todos os quadros em geometria, antes do render) e `qa_video.py` (vídeo quadro a quadro + folhas, depois); montagem `montar_com_voz.py` (Canal 3, voz ElevenLabs) e `montar_sem_voz.py --canal <canal>` (texto na tela, legenda, trilha por código).
 - `automacao/` — rodada diária por canal com `claude -p` no Agendador do Windows (`LEIA.md`). Não publica.
 - `PARALELO.md` — várias sessões ao mesmo tempo no Cursor.
 - `relatorios/`, `testes/roteiro-v2/` (método v2 no c3), `testes/multicanal/` (fixtures do checador por canal).

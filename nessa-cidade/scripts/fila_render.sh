@@ -7,7 +7,7 @@ for ep in "$@"; do
   n=0; while [ ! -f episodios/$ep/cenas/cena_$ep.py ] && [ $n -lt 720 ]; do sleep 15; n=$((n+1)); done
   cd /mnt/attach/project-files/nessa-cidade 2>/dev/null || cd /mnt/project-files/nessa-cidade
   echo "$(date +%T) inicio $ep" >> relatorios/render.log
-  ESCALA=60 PYTHONPATH=ferramentas/blender-py python3 scripts/motor_ep.py $ep --amostras 6 --fps 15 2>&1 \
+  ESCALA=60 PYTHONPATH=ferramentas/blender-py python3 scripts/motor_ep.py $ep --amostras 6 2>&1 \
     | grep --line-buffered -E "cena|ok |já existe|Error|Traceback|line [0-9]" >> relatorios/render.log
   echo "$(date +%T) fim $ep" >> relatorios/render.log
 done
