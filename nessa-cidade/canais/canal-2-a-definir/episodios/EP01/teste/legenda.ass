@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,0,2,70,70,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:01.02,L,,0,0,0,,Em Ribeirão,
+Dialogue: 0,0:00:01.02,0:00:02.36,L,,0,0,0,,o escorpião entra por
+Dialogue: 0,0:00:02.36,0:00:02.68,L,,0,0,0,,aqui.
+Dialogue: 0,0:00:03.25,0:00:04.35,L,,0,0,0,,Ralo de banheiro,
+Dialogue: 0,0:00:04.35,0:00:05.32,L,,0,0,0,,cozinha e área:
+Dialogue: 0,0:00:05.32,0:00:06.48,L,,0,0,0,,tampa que fecha ou
+Dialogue: 0,0:00:06.48,0:00:07.12,L,,0,0,0,,tela fina.
+Dialogue: 0,0:00:07.12,0:00:07.64,L,,0,0,0,,À noite,
+Dialogue: 0,0:00:07.64,0:00:08.16,L,,0,0,0,,fechado.
+Dialogue: 0,0:00:12.25,0:00:13.30,L,,0,0,0,,O vão embaixo da
+Dialogue: 0,0:00:13.30,0:00:14.42,L,,0,0,0,,porta é a segunda
+Dialogue: 0,0:00:14.42,0:00:14.94,L,,0,0,0,,entrada.
+Dialogue: 0,0:00:14.94,0:00:16.59,L,,0,0,0,,Um veda-porta de borracha
+Dialogue: 0,0:00:16.59,0:00:17.11,L,,0,0,0,,resolve.
+Dialogue: 0,0:00:22.25,0:00:23.45,L,,0,0,0,,Frestas na parede,
+Dialogue: 0,0:00:23.45,0:00:24.38,L,,0,0,0,,no rodapé e no
+Dialogue: 0,0:00:24.38,0:00:24.91,L,,0,0,0,,batente:
+Dialogue: 0,0:00:24.91,0:00:26.05,L,,0,0,0,,veda com massa ou
+Dialogue: 0,0:00:26.05,0:00:26.64,L,,0,0,0,,silicone.
+Dialogue: 0,0:00:32.25,0:00:33.68,L,,0,0,0,,Escorpião come barata.
+Dialogue: 0,0:00:33.68,0:00:35.10,L,,0,0,0,,Lixo fechado e quintal
+Dialogue: 0,0:00:35.10,0:00:36.34,L,,0,0,0,,sem entulho tiram a
+Dialogue: 0,0:00:36.34,0:00:37.11,L,,0,0,0,,comida dele.
+Dialogue: 0,0:00:42.25,0:00:43.68,L,,0,0,0,,E sacode o sapato
+Dialogue: 0,0:00:43.68,0:00:45.02,L,,0,0,0,,antes de calçar.
+Dialogue: 0,0:00:45.02,0:00:46.44,L,,0,0,0,,Só até outubro de
+Dialogue: 0,0:00:46.44,0:00:46.86,L,,0,0,0,,2025,
+Dialogue: 0,0:00:46.86,0:00:48.62,L,,0,0,0,,Ribeirão teve mais de
+Dialogue: 0,0:00:48.62,0:00:49.63,L,,0,0,0,,1.500 casos.
+Dialogue: 0,0:00:50.25,0:00:50.72,L,,0,0,0,,Picada,
+Dialogue: 0,0:00:50.72,0:00:52.46,L,,0,0,0,,principalmente em criança,
+Dialogue: 0,0:00:52.46,0:00:53.73,L,,0,0,0,,é direto pro pronto
+Dialogue: 0,0:00:53.73,0:00:54.53,L,,0,0,0,,atendimento.
+Dialogue: 0,0:00:54.53,0:00:55.67,L,,0,0,0,,Salva e manda pra
+Dialogue: 0,0:00:55.67,0:00:56.67,L,,0,0,0,,quem mora aqui.

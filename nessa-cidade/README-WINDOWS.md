@@ -106,6 +106,30 @@ python scripts/checar_roteiro.py episodios/EP0*/roteiro.json
 python scripts/medir_roteiros.py
 ```
 
+
+## Vídeo teste de um roteiro (grátis)
+
+Para ver como fica um roteiro antes de filmar ou renderizar: voz grátis (Kokoro), texto na tela e legenda, com um quadro de "cena para filmar" no lugar de cada cena. Não gasta crédito e não posta.
+
+Uma vez só, no terminal do Cursor (PowerShell), instale a voz e a conferência grátis (~850 MB):
+
+```powershell
+pip install kokoro-onnx sherpa-onnx soundfile pillow numpy
+$K = "$HOME\kit-livre\modelos"; New-Item -ItemType Directory -Force $K | Out-Null; Set-Location $K
+curl.exe -L -o kokoro-v1.0.fp16.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.fp16.onnx
+curl.exe -L -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+curl.exe -L -o parakeet.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2
+tar -xjf parakeet.tar.bz2; Remove-Item parakeet.tar.bz2
+```
+
+Depois, da pasta do projeto:
+
+```powershell
+python scripts/video_teste.py --canal c2 EP01 --voz alex
+```
+
+Sai em `canais/canal-2-a-definir/episodios/EP01/teste/` (`video_teste.mp4` e `relatorio.md`, com o tempo de cada fala e a conferência da voz). Vozes: `alex`, `dora`, `santa`.
+
 ## 4. O que o projeto nunca faz sozinho
 
 - Postar ou agendar em rede social. O pacote pronto fica em `episodios\EPxx\final\` e você posta.
