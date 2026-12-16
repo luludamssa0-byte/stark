@@ -19,7 +19,7 @@
   "descricao": "Canal de vendas da empresa de governança (cuidado e limpeza de casa) do Luigi. A casa no clima e nos bichos de Ribeirão Preto (SP): escorpião, dengue e cupim na chuva; poeira vermelha e cinza de queimada na seca. Foco no 'como' (técnica e produto). Michele é a responsável técnica e revisa antes de gravar.",
   "fonte": "mensagem da Lulu (outra sessão, 16/12/2026) e doc 'Canal 2: nicho, temas e roteiros para Ribeirão Preto' (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6)",
   "formato": {
-    "tipo": "curto-vertical: vídeo real filmado no celular, narração por cima; um problema por vídeo; texto na tela por passo",
+    "tipo": "curto-vertical em 3D low poly (o mesmo motor dos outros canais); um problema por vídeo; texto na tela por passo",
     "duracao_max_s": 60,
     "resolucao": "[FALTA: não informada; vertical]",
     "plataformas": [
@@ -97,8 +97,8 @@
     "fonte": "doc do Canal 2, seção 'Regras de conteúdo e régua antes de postar'; mensagem da Lulu de 16/12"
   },
   "voz": {
-    "provedor": "grátis: fluxo de voz grátis do projeto (scripts/voz_nessa.py, Kokoro offline; ou a skill kit-gratis). Sem ElevenLabs nem Higgsfield",
-    "nome": "[FALTA: escolher a voz grátis]",
+    "provedor": "sem voz por enquanto (Lulu, 16/12: \"esquece a voz\"): trilha e efeitos por código, texto na tela e legenda. Sem ElevenLabs nem Higgsfield",
+    "nome": "[FALTA: voz a decidir pela Lulu; o Kokoro já foi reprovado no Canal 3]",
     "voice_id": null,
     "modelo": null,
     "creditos_por_caractere": 0,
@@ -106,9 +106,9 @@
     "fonte": "mensagem da Lulu, 16/12/2026"
   },
   "producao": {
-    "imagem": "vídeo real filmado no celular (sujeira real; não usar animação nem geração paga)",
-    "montagem": "narração e legenda por cima do vídeo filmado, pelo fluxo de voz e legenda do Nessa Cidade (scripts/montar_com_voz.py) [não testado com vídeo filmado]",
-    "fonte": "doc do Canal 2"
+    "imagem": "3D low poly no Blender (grátis, sem GPU), motor do Nessa Cidade: scripts/motor_ep.py --canal c2; cena de cada episódio em episodios/EPxx/cenas/cena_EPxx.py. Sem geração paga",
+    "montagem": "scripts/montar_sem_voz.py --canal c2 EPxx: cenas 3D + texto na tela + legenda + trilha e efeitos por código, -14 LUFS",
+    "fonte": "Lulu, 16/12/2026 (corrigido): \"é 3D low poly, como todos os outros; o que muda é o roteiro\""
   },
   "referencias": {
     "nicho_min": 3,

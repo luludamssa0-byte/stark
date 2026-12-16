@@ -5,8 +5,8 @@ Uma orquestra de agentes produz os **4 canais** de vídeo da Lulu. Cada comando 
 ## Os canais
 | id | Canal | Situação | Onde |
 |---|---|---|---|
-| c1 | Biografias (YouTube; fatos com fonte, voz central) | rascunho: formato, régua, voz e motor `[FALTA]` | `canais/canal-1-biografias/` |
-| c2 | Casa em Ribeirão: governança do Luigi (vertical até 60 s, filmado no celular, narração grátis; a Michele revisa antes de gravar) | ativo (YouTube, Instagram e TikTok) | `canais/canal-2-a-definir/` (a pasta manteve o nome antigo) |
+| c1 | Biografias (YouTube; fatos com fonte, voz central) | rascunho: formato, régua e voz `[FALTA]`; imagem 3D low poly como todos | `canais/canal-1-biografias/` |
+| c2 | Casa em Ribeirão: governança do Luigi (vertical até 60 s, 3D low poly como os outros, sem voz por enquanto; a Michele revisa o roteiro) | ativo (YouTube, Instagram e TikTok) | `canais/canal-2-a-definir/` (a pasta manteve o nome antigo) |
 | c3 | Nessa Cidade (Shorts/Reels/TikTok, "Nessa cidade, [regra absurda]") | ativo | `canais/canal-3-nessa-cidade/canal.json` → pastas de sempre (`biblia/`, `episodios/`, `quadro/`, `agentes/<papel>/memoria.md`) |
 | c4 | RPG de progressão (YouTube; bíblia da série) | rascunho | `canais/canal-4-rpg-progressao/` |
 
@@ -14,6 +14,7 @@ Uma orquestra de agentes produz os **4 canais** de vídeo da Lulu. Cada comando 
 Apelidos aceitos: `c1`/`1`/`biografias`, `c2`/`2`/`casa`/`governanca`/`ribeirao`, `c3`/`3`/`nessa`, `c4`/`4`/`rpg`.
 
 ## Regras duras
+- Todo canal é feito no mesmo 3D low poly (motor Blender do projeto). O que muda de canal para canal é o roteiro, não o jeito de fazer o conteúdo (Lulu, 16/12/2026).
 - Não gastar crédito de voz (ElevenLabs) sem a Lulu pedir na conversa. A conta é uma só para os 4 canais (≈ 1 crédito por caractere, medido no Canal 3).
 - Não postar nem agendar em rede social. O pacote pronto fica em `<episodios do canal>/EPxx/final/` e a Lulu posta.
 - Nunca inventar views, média de perfil, falas de referência, transcrição, fato, data, nível, poder ou número. Faltou: `[FALTA: ...]`. Isso vale também para dado de canal: o que não está no `canal.json` nem na bíblia, pergunte.
@@ -33,7 +34,7 @@ Apelidos aceitos: `c1`/`1`/`biografias`, `c2`/`2`/`casa`/`governanca`/`ribeirao`
 - `.claude/agents/` — um subagente por papel; recebe `canal:` (e `sessao:`) no pedido e lê os caminhos do canal. Subagente não chama subagente: quem dispara é a sessão principal.
 - `.claude/skills/` — `gestor-de-conteudo` (método), `content-principles` (psicologia, em silêncio), `roteiro-por-canal` (qualquer canal), `roteiro-nessa-cidade` (só c3).
 - `.claude/commands/` — os 4 comandos acima. `.claude/settings.json` — permissões (Posty bloqueado, ElevenLabs pede confirmação).
-- `scripts/` — `canal.py` (registro dos canais, mural), `quadro.py` (estado, travas, reservas), `checar_roteiro.py` (régua do canal em código, fatos com fonte, continuidade), `medir_roteiros.py`, `referencias.py` (views, média do perfil e legenda via yt-dlp); `video_teste.py` (vídeo teste grátis de qualquer roteiro: voz Kokoro, texto na tela, legenda); motor do Canal 3: `motor_ep.py` + `blender_cena.py`, `montar_com_voz.py`.
+- `scripts/` — `canal.py` (registro dos canais, mural), `quadro.py` (estado, travas, reservas), `checar_roteiro.py` (régua do canal em código, fatos com fonte, continuidade), `medir_roteiros.py`, `referencias.py` (views, média do perfil e legenda via yt-dlp); motor 3D low poly de **todos os canais**: `motor_ep.py --canal <canal>` + `blender_cena.py`; montagem `montar_com_voz.py` (Canal 3, voz ElevenLabs) e `montar_sem_voz.py --canal <canal>` (texto na tela, legenda, trilha por código).
 - `automacao/` — rodada diária por canal com `claude -p` no Agendador do Windows (`LEIA.md`). Não publica.
 - `PARALELO.md` — várias sessões ao mesmo tempo no Cursor.
 - `relatorios/`, `testes/roteiro-v2/` (método v2 no c3), `testes/multicanal/` (fixtures do checador por canal).
@@ -45,7 +46,7 @@ Antes de mexer num episódio, o agente reserva (`proximo`/`pegar`); outra sessã
 
 ## Estado (16/12/2026)
 - c3: EP02 a EP09 prontos com voz em "Para revisão", nada postado; os 8 reprovam na régua v2 (refazer primeiro EP06, EP08, EP02). EP11 "que calor" escrito como teste do método (referências PARCIAIS). Voz: ElevenLabs "Fabio Oliveira - Deep Portuguese" (`Dps47AVoFamqqkDShRDS`, `eleven_v3`); ~1.056 créditos em 15/12.
-- c2: EP01–EP05 com os roteiros do doc do Canal 2, em "Enredo pronto" e bloqueados: aguardando revisão da Michele antes de gravar. Nada filmado. EP01 tem um vídeo TESTE (voz grátis, quadros no lugar das cenas) em `episodios/EP01/teste/`, pedido pela Lulu para avaliar a qualidade.
+- c2: EP01–EP05 com os roteiros do doc do Canal 2, em "Enredo pronto" e bloqueados: aguardando revisão da Michele. Formato: **3D low poly como todos os canais (só o roteiro muda)**, sem voz por enquanto (Lulu, 16/12). EP01 tem cenas 3D (`episodios/EP01/cenas/cena_EP01.py`) e um vídeo TESTE em `episodios/EP01/teste/EP01_3d_sem_voz.mp4`.
 - c1, c4: só o registro. Do board "Orquestra dos Canais" (Miro) foram lidos só trechos; o resto está `[FALTA]` em cada `canal.json`.
 
 ## Próximos passos

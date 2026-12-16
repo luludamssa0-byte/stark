@@ -107,28 +107,23 @@ python scripts/medir_roteiros.py
 ```
 
 
-## Vídeo teste de um roteiro (grátis)
+## Vídeo 3D low poly de qualquer canal (grátis)
 
-Para ver como fica um roteiro antes de filmar ou renderizar: voz grátis (Kokoro), texto na tela e legenda, com um quadro de "cena para filmar" no lugar de cada cena. Não gasta crédito e não posta.
+Todos os canais usam o mesmo motor 3D low poly (Blender); o que muda de canal para canal é o roteiro. Não gasta crédito e não posta.
 
-Uma vez só, no terminal do Cursor (PowerShell), instale a voz e a conferência grátis (~850 MB):
-
-```powershell
-pip install kokoro-onnx sherpa-onnx soundfile pillow numpy
-$K = "$HOME\kit-livre\modelos"; New-Item -ItemType Directory -Force $K | Out-Null; Set-Location $K
-curl.exe -L -o kokoro-v1.0.fp16.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.fp16.onnx
-curl.exe -L -o voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
-curl.exe -L -o parakeet.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8.tar.bz2
-tar -xjf parakeet.tar.bz2; Remove-Item parakeet.tar.bz2
-```
-
-Depois, da pasta do projeto:
+1. Renderize as cenas do episódio (a decupagem fica em `<episodios do canal>\EPxx\cenas\cena_EPxx.py`):
 
 ```powershell
-python scripts/video_teste.py --canal c2 EP01 --voz alex
+blender -b --python scripts/motor_ep.py -- EP01 --canal c2 --amostras 8 --fps 15
 ```
 
-Sai em `canais/canal-2-a-definir/episodios/EP01/teste/` (`video_teste.mp4` e `relatorio.md`, com o tempo de cada fala e a conferência da voz). Vozes: `alex`, `dora`, `santa`.
+2. Monte o vídeo sem voz (texto na tela, legenda, trilha e efeitos gerados por código):
+
+```powershell
+python scripts/montar_sem_voz.py --canal c2 EP01
+```
+
+Sai em `canais\canal-2-a-definir\episodios\EP01\teste\EP01_3d_sem_voz.mp4`. Para um quadro só de uma cena (conferir antes de renderizar tudo): `blender -b --python scripts/motor_ep.py -- EP01 --canal c2 --quadro 3 --t 2.0`.
 
 ## 4. O que o projeto nunca faz sozinho
 

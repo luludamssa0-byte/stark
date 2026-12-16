@@ -69,8 +69,9 @@
     "fonte": "board: 'A voz é a peça central'"
   },
   "producao": {
-    "imagem": "imagens com áudio ([FALTA: ferramenta])",
-    "montagem": "[FALTA: definir com a Lulu; o board 'Orquestra dos Canais' não foi lido inteiro]"
+    "imagem": "3D low poly no Blender, o mesmo motor de todos os canais (scripts/motor_ep.py --canal c1); cena de cada episódio em episodios/EPxx/cenas/cena_EPxx.py",
+    "montagem": "scripts/montar_sem_voz.py --canal c1 (texto na tela, legenda, trilha por código); com voz, decidir com a Lulu",
+    "fonte": "Lulu, 16/12/2026: \"é 3D low poly, como todos os outros; o que muda é o roteiro\""
   },
   "referencias": {
     "nicho_min": 3,

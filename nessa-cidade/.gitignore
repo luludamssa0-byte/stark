@@ -1,5 +1,3 @@
 __pycache__/
 *.lock
-canais/*/episodios/*/teste/narracao.wav
-canais/*/episodios/*/teste/quadros/
-canais/*/episodios/*/teste/quadros.txt
+canais/*/episodios/*/teste/audio/

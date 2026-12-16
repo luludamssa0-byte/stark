@@ -10,6 +10,7 @@ episódio é nova.
 Rodar da pasta nessa-cidade/:
   ESCALA=66 PYTHONPATH=ferramentas/blender-py python3 scripts/motor_ep.py EP02 --amostras 8 --fps 15
   (--so 3 renderiza só a cena 3; --quadro 3 --t 1.0 tira um quadro de teste da cena 3)
+  Outro canal: --canal c2 (lê a cena em canais/<slug>/episodios/EPxx/cenas/). Todos os canais usam este motor 3D low poly.
 Saída: episodios/EPxx/cenas/cNN.mp4 (1080x1920, 30 fps, sem som, sem legenda) + cNN.json (duração).
 """
 import argparse, importlib.util, json, math, os, random, shutil, subprocess, sys, tempfile, time
@@ -520,8 +521,19 @@ def ponto(numero="47"):
 
 
 # ---------------------------------------------------------------- render
+EPISODIOS = "episodios"  # pasta de episódios do canal; --canal troca (padrão: Canal 3, pastas de sempre)
+
+
+def pasta_episodios(nome_canal=None):
+    """Pasta de episódios do canal pedido (canais/<slug>/canal.json). Sem canal: a do Canal 3, como sempre."""
+    if not nome_canal:
+        return "episodios"
+    import canal as canais
+    return canais.caminho(canais.resolver(nome_canal), "episodios")
+
+
 def carregar(ep):
-    p = os.path.join("episodios", ep, "cenas", f"cena_{ep}.py")
+    p = os.path.join(EPISODIOS, ep, "cenas", f"cena_{ep}.py")
     spec = importlib.util.spec_from_file_location(f"cena_{ep}", p)
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     return m
@@ -566,10 +578,12 @@ if __name__ == "__main__":
     a.add_argument("ep"); a.add_argument("--amostras", type=int, default=8); a.add_argument("--fps", type=int, default=15)
     a.add_argument("--so", type=int); a.add_argument("--quadro", type=int); a.add_argument("--t", type=float, default=1.0)
     a.add_argument("--refazer", action="store_true")
+    a.add_argument("--canal", help="c1..c4 ou apelido; sem ele, Canal 3 (episodios/)")
     a = a.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else None)  # aceita "blender -b --python script.py -- args"
     os.environ["AMOSTRAS"] = str(a.amostras)
+    EPISODIOS = pasta_episodios(a.canal)
     m = carregar(a.ep)
-    saida = os.path.join("episodios", a.ep, "cenas")
+    saida = os.path.join(EPISODIOS, a.ep, "cenas")
     for c in m.CENAS():
         if a.quadro is not None:
             if c["n"] == a.quadro:

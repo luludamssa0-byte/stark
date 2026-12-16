@@ -9,7 +9,7 @@ Só fatos, cada um com fonte. Fonte principal: doc "Canal 2: nicho, temas e rote
 | Público | Ribeirão Preto (SP) | mensagem da Lulu |
 | Promessa | Resolver um problema de casa de Ribeirão mostrando o "como" (técnica e produto) | doc, regras do canal |
 | Nicho | A casa no clima e nos bichos de Ribeirão: escorpião, dengue, cupim na chuva; poeira vermelha e cinza de queimada na seca | doc |
-| Formato | Vertical, até 60 s, filmado no celular com narração por cima; problema real nos 3 primeiros segundos; um problema por vídeo; texto na tela por passo; fecha pedindo salvar/seguir | mensagem da Lulu, doc |
+| Formato | Vertical, até 60 s, em **3D low poly como os outros canais** (motor Blender do Nessa Cidade; só o roteiro muda); sem voz por enquanto; problema real nos 3 primeiros segundos; um problema por vídeo; texto na tela por passo; fecha pedindo salvar/seguir | mensagem da Lulu, doc; correção da Lulu em 16/12: 3D low poly, sem voz |
 | Responsável técnica | Michele revisa a técnica antes de gravar (a base dela ainda está vazia: a entrevista não começou) | doc |
 | Plataformas | YouTube, Instagram e TikTok | mensagem da Lulu, 16/12/2026 (corrigida às 13:09 UTC) |
 | Voz | fluxo grátis (sem ElevenLabs nem Higgsfield); voz exata [FALTA] | mensagem da Lulu |
