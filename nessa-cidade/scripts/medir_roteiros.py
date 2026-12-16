@@ -8,7 +8,10 @@ Uso (da pasta nessa-cidade/):
   python scripts/medir_roteiros.py EP05 EP06       # só esses
   python scripts/medir_roteiros.py --json          # saída em JSON
 """
-import argparse, glob, json, os, re, statistics as st
+import argparse, glob, json, os, re, statistics as st, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import canal as canais  # noqa: E402
+BASE = "episodios"  # pasta de episódios do canal (main troca por --canal)
 
 NUMEROS = set("um uma dois duas três tres quatro cinco seis sete oito nove dez onze doze treze quatorze catorze quinze "
               "vinte trinta quarenta cinquenta sessenta setenta oitenta noventa cem cento mil".split())
@@ -21,7 +24,7 @@ def limpa(w):
 
 
 def medir(ep):
-    base = os.path.join("episodios", ep)
+    base = os.path.join(BASE, ep)
     r = json.load(open(os.path.join(base, "roteiro.json"), encoding="utf-8"))
     v = json.load(open(os.path.join(base, "audio", "voz_elevenlabs.json"), encoding="utf-8"))
     ws = v["words"]
@@ -70,8 +73,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("eps", nargs="*")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--canal", help="c1..c4; sem ele, $CANAL ou c3")
     a = ap.parse_args()
-    eps = a.eps or sorted(p.split(os.sep)[-3] for p in glob.glob("episodios/EP*/audio/voz_elevenlabs.json"))
+    global BASE
+    BASE = canais.caminho(canais.resolver(a.canal), "episodios", absoluto=False)
+    eps = a.eps or sorted(p.split(os.sep)[-3] for p in glob.glob(os.path.join(BASE, "EP*", "audio", "voz_elevenlabs.json")))
+    if not eps:
+        print(f"nenhum episódio narrado em {BASE}/ (precisa de EPxx/audio/voz_elevenlabs.json)")
+        return
     rs = [medir(e) for e in eps]
     if a.json:
         print(json.dumps(rs, ensure_ascii=False, indent=1))

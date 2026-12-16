@@ -1,0 +1,55 @@
+{
+ "_leia": "FIXTURE DE TESTE do checador por canal. Conteúdo de mentira, só para testar a régua; não é roteiro nem fato.",
+ "id": "C4-TESTE-continuidade",
+ "canal": "c4",
+ "frases": [
+  [
+   "gancho",
+   "",
+   "[teste] Fala um."
+  ],
+  [
+   "desfecho",
+   "",
+   "[teste] Fala dois."
+  ]
+ ],
+ "continuidade": {
+  "personagens": [
+   "Heroi",
+   "Estranho"
+  ],
+  "niveis": {
+   "Heroi": 3
+  },
+  "poderes": {
+   "Heroi": [
+    "chama",
+    "voo"
+   ]
+  },
+  "novos_poderes": {}
+ },
+ "ganchos_candidatos": [
+  {
+   "texto": "0"
+  },
+  {
+   "texto": "1"
+  },
+  {
+   "texto": "2"
+  },
+  {
+   "texto": "3"
+  },
+  {
+   "texto": "4"
+  }
+ ],
+ "referencias": {
+  "nicho": [
+   "https://exemplo.invalid/ref"
+  ]
+ }
+}

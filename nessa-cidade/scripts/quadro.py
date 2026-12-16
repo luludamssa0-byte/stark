@@ -1,11 +1,23 @@
 #!/usr/bin/env python3
-"""quadro.py — leitura e escrita do Quadro de Episódios do Nessa Cidade.
+"""quadro.py — leitura e escrita do Quadro de Episódios de cada canal da orquestra.
 
 Todo agente mexe no Quadro SÓ por aqui. O script aplica as regras da orquestra:
 quem pode mover qual status, o portão do Aprovado, o limite de 1 post por dia por rede,
 o buffer e os itens parados. Contas e datas são calculadas aqui, nunca de cabeça.
 
-Uso (rode da pasta nessa-cidade/):
+Canal: --canal c1..c4 (ou apelido) em qualquer posição; sem ele, $CANAL; sem os dois, c3 (Nessa Cidade).
+Cada canal tem o próprio quadro (caminho em canais/<slug>/canal.json). Várias sessões podem rodar juntas:
+o arquivo é travado a cada escrita e um agente reserva o episódio em que está trabalhando
+(pegar/proximo/soltar). Com --sessao NOME (ou a variável SESSAO) a reserva é da sessão: todos os papéis
+que ela chamar com o mesmo nome passam, e ela dura até 'soltar' ou vencer. Sem sessão, a reserva é do
+papel e acaba quando o status muda.
+
+Uso (rode da raiz do projeto, a pasta que tem CLAUDE.md):
+  python scripts/quadro.py --canal c1 iniciar --agente orquestrador   # cria o quadro de um canal novo
+  python scripts/quadro.py --canal c3 proximo --agente enredo         # reserva o próximo EP do papel e devolve o id
+  python scripts/quadro.py pegar EP02 --agente visual [--horas 2]     # reserva um EP específico
+  python scripts/quadro.py soltar EP02 --agente visual                 # solta (mover/devolver já soltam sozinhos)
+  python3 scripts/quadro.py reservas
   python3 scripts/quadro.py listar
   python3 scripts/quadro.py mostrar EP02
   python3 scripts/quadro.py fila                       # quem age agora em cada episódio
@@ -25,7 +37,7 @@ Uso (rode da pasta nessa-cidade/):
   python3 scripts/quadro.py buffer
   python3 scripts/quadro.py parados
 """
-import argparse, contextlib, datetime as dt, hashlib, json, os, subprocess, sys, tempfile, time
+import argparse, contextlib, datetime as dt, hashlib, json, os, re, subprocess, sys, tempfile, time
 try:  # Linux/macOS
     import fcntl
 except ImportError:  # Windows
@@ -34,7 +46,14 @@ except ImportError:  # Windows
 from zoneinfo import ZoneInfo
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(RAIZ, "scripts"))
+import canal as canais  # noqa: E402
+
+CANAL = None                                     # canal.json do canal em uso (main preenche)
 ARQ = os.path.join(RAIZ, "quadro", "quadro.json")
+EPISODIOS = os.path.join(RAIZ, "episodios")
+SESSAO = ""
+RESERVA_HORAS = 2
 try:
     TZ = ZoneInfo("America/Sao_Paulo")
 except Exception:  # Windows sem o pacote tzdata: Brasília é UTC-3 fixo desde 2019
@@ -105,10 +124,22 @@ def trava(lk, escrever):
 
 
 @contextlib.contextmanager
-def quadro(escrever=False):
+def quadro(escrever=False, criar=False):
     os.makedirs(os.path.dirname(ARQ), exist_ok=True)
     with open(ARQ + ".lock", "a") as lk:
         trava(lk, escrever)
+        if not os.path.exists(ARQ):
+            if not criar:
+                falha(f"o canal {CANAL['id']} ainda não tem quadro ({os.path.relpath(ARQ, RAIZ)}). "
+                      f"Crie com: python scripts/quadro.py --canal {CANAL['id']} iniciar --agente orquestrador")
+            novo = {"canal": CANAL["nome"], "canal_id": CANAL["id"], "versao_formato": 1, "atualizado_em": iso(agora()),
+                    "config": {"redes": REDES, "buffer_alvo": 3, "max_posts_por_dia_por_rede": 1, "limite_parado_horas": 24,
+                               "fase_confianca_eps": 5, "max_devolucoes_qualidade": 2, "dias_monitorando": 7,
+                               "fuso": "America/Sao_Paulo"},
+                    "episodios": [], "banco_de_ideias": []}
+            with open(ARQ, "w", encoding="utf-8") as f:
+                json.dump(novo, f, ensure_ascii=False, indent=2)
+                f.write("\n")
         with open(ARQ, encoding="utf-8") as f:
             q = json.load(f)
         yield q
@@ -177,6 +208,71 @@ def tenta_aprovar(q, e, agente):
     return False
 
 
+def reserva_ativa(e):
+    r = e.get("reserva")
+    if r and dt.datetime.fromisoformat(r["ate"]) > agora():
+        return r
+    return None
+
+
+def quem(agente):
+    return agente + (f"@{SESSAO}" if SESSAO else "")
+
+
+def checa_reserva(e, agente):
+    r = reserva_ativa(e)
+    mesma_sessao = bool(SESSAO) and r and r.get("sessao") == SESSAO
+    if r and r["quem"] != quem(agente) and not mesma_sessao and agente not in {"orquestrador", "lulu"}:
+        falha(f"{e['id']} está reservado por {r['quem']} até {r['ate'][11:16]} (outra sessão trabalhando nele). "
+              f"Pegue outro com 'proximo' ou espere.")
+
+
+def reservar(e, agente, horas):
+    e["reserva"] = {"quem": quem(agente), "sessao": SESSAO, "desde": iso(agora()),
+                    "ate": iso(agora() + dt.timedelta(hours=horas))}
+
+
+def cmd_iniciar(q, a):
+    print("ok")  # o quadro vazio foi criado em quadro(); aqui só confirma
+
+
+def cmd_pegar(q, a):
+    e = ep(q, a.ep)
+    checa_reserva(e, a.agente)
+    reservar(e, a.agente, a.horas)
+    print(f"{e['id']} reservado por {quem(a.agente)} até {e['reserva']['ate'][11:16]}")
+
+
+def cmd_proximo(q, a):
+    for e in q["episodios"]:
+        dono = DONO.get(e["status"], "")
+        if e["status"] == "Arquivado" or e["bloqueio"] or reserva_ativa(e):
+            continue
+        if re.search(r"(^|[ +(])" + re.escape(a.agente) + r"($|[ +)])", dono):
+            reservar(e, a.agente, a.horas)
+            print(e["id"])
+            return
+    print("nada")
+
+
+def cmd_soltar(q, a):
+    e = ep(q, a.ep)
+    checa_reserva(e, a.agente)
+    e.pop("reserva", None)
+    print(f"{e['id']} solto")
+
+
+def cmd_reservas(q, a):
+    achou = False
+    for e in q["episodios"]:
+        r = reserva_ativa(e)
+        if r:
+            achou = True
+            print(f"{e['id']:5} {e['status']:16} {r['quem']:28} até {r['ate'][11:16]}")
+    if not achou:
+        print("nenhuma reserva ativa")
+
+
 def cmd_listar(q, a):
     print(f"{'EP':5} {'status':14} {'bloqueio':9} título")
     for e in q["episodios"]:
@@ -192,7 +288,8 @@ def cmd_fila(q, a):
         if e["status"] == "Arquivado":
             continue
         quem = "PARADO: " + e["bloqueio"]["motivo"] if e["bloqueio"] else DONO[e["status"]]
-        print(f"{e['id']:5} {e['status']:14} -> {quem}")
+        r = reserva_ativa(e)
+        print(f"{e['id']:5} {e['status']:14} -> {quem}" + (f"   [reservado: {r['quem']}]" if r else ""))
 
 
 def cmd_novo(q, a):
@@ -266,10 +363,10 @@ def cmd_mover(q, a):
 
 def checa_roteiro(e):
     """Portão do roteiro: roda scripts/checar_roteiro.py; reprovou, não passa."""
-    rot = os.path.join(RAIZ, "episodios", e["id"], "roteiro.json")
+    rot = os.path.join(EPISODIOS, e["id"], "roteiro.json")
     if not os.path.exists(rot):
         falha(f"não existe {os.path.relpath(rot, RAIZ)}")
-    r = subprocess.run([sys.executable, os.path.join(RAIZ, "scripts", "checar_roteiro.py"), rot],
+    r = subprocess.run([sys.executable, os.path.join(RAIZ, "scripts", "checar_roteiro.py"), "--canal", CANAL["id"], rot],
                        capture_output=True, text=True, encoding="utf-8")
     if r.returncode != 0:
         falha("o roteiro reprovou no checar_roteiro.py:\n" + r.stdout.strip())
@@ -446,10 +543,42 @@ def cmd_parados(q, a):
                   + (f" (motivo: {e['bloqueio']['motivo']})" if e["bloqueio"] else " SEM MOTIVO REGISTRADO"))
 
 
+def tira_opcao(nome):
+    """Aceita --canal/--sessao em qualquer posição (antes ou depois do subcomando)."""
+    v = None
+    for i, x in enumerate(list(sys.argv)):
+        if x == nome and i + 1 < len(sys.argv):
+            v = sys.argv[i + 1]
+            del sys.argv[i:i + 2]
+            break
+        if x.startswith(nome + "="):
+            v = x.split("=", 1)[1]
+            del sys.argv[i]
+            break
+    return v
+
+
+def prepara_canal():
+    global CANAL, ARQ, EPISODIOS, REDES, SESSAO
+    CANAL = canais.resolver(tira_opcao("--canal"))
+    ARQ = canais.caminho(CANAL, "quadro")
+    EPISODIOS = canais.caminho(CANAL, "episodios")
+    pl = CANAL["formato"].get("plataformas")
+    if isinstance(pl, list) and pl and all(r in REDES for r in pl):
+        REDES = pl
+    SESSAO = tira_opcao("--sessao") or os.environ.get("SESSAO", "")
+
+
 def main():
+    prepara_canal()
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     s = p.add_subparsers(dest="cmd", required=True)
-    s.add_parser("listar"); s.add_parser("fila"); s.add_parser("buffer"); s.add_parser("parados")
+    s.add_parser("listar"); s.add_parser("fila"); s.add_parser("buffer"); s.add_parser("parados"); s.add_parser("reservas")
+    s.add_parser("iniciar").add_argument("--agente", required=True)
+    for n in ("pegar", "soltar"):
+        x = s.add_parser(n); x.add_argument("ep"); x.add_argument("--agente", required=True)
+        x.add_argument("--horas", type=float, default=RESERVA_HORAS)
+    x = s.add_parser("proximo"); x.add_argument("--agente", required=True); x.add_argument("--horas", type=float, default=RESERVA_HORAS)
     x = s.add_parser("mostrar"); x.add_argument("ep")
     x = s.add_parser("novo"); x.add_argument("--agente", required=True); x.add_argument("--titulo", required=True); x.add_argument("--regra", required=True)
     x = s.add_parser("bloco"); x.add_argument("ep"); x.add_argument("bloco"); x.add_argument("--agente", required=True); x.add_argument("--json", required=True)
@@ -469,9 +598,17 @@ def main():
     a = p.parse_args()
     if getattr(a, "agente", None):
         checa_agente(a.agente)
-    escreve = a.cmd not in {"listar", "mostrar", "fila", "buffer", "parados"}
-    with quadro(escreve) as q:
+    if a.cmd == "iniciar" and a.agente not in {"orquestrador", "lulu"}:
+        falha("só o Orquestrador (ou a Lulu) cria o quadro de um canal")
+    escreve = a.cmd not in {"listar", "mostrar", "fila", "buffer", "parados", "reservas"}
+    with quadro(escreve, criar=a.cmd == "iniciar") as q:
+        e = ep(q, a.ep) if getattr(a, "ep", None) and a.cmd not in {"mostrar", "pegar", "soltar"} else None
+        if e and escreve:
+            checa_reserva(e, a.agente)
+        antes = e["status"] if e else None
         globals()["cmd_" + a.cmd](q, a)
+        if e and e["status"] != antes and not (e.get("reserva") or {}).get("sessao"):
+            e.pop("reserva", None)  # reserva de um papel acaba quando o status muda; a de uma sessão vai até soltar ou vencer
 
 
 if __name__ == "__main__":

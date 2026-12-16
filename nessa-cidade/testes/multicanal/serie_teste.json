@@ -1,0 +1,10 @@
+{
+ "personagens": {
+  "Heroi": {
+   "nivel": 5,
+   "poderes": [
+    "chama"
+   ]
+  }
+ }
+}

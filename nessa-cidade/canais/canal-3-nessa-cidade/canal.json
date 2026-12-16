@@ -1,0 +1,116 @@
+{
+  "id": "c3",
+  "numero": 3,
+  "slug": "canal-3-nessa-cidade",
+  "nome": "Nessa Cidade",
+  "situacao": "ativo",
+  "apelidos": [
+    "c3",
+    "3",
+    "canal3",
+    "canal-3",
+    "nessa",
+    "nessa-cidade",
+    "nessacidade"
+  ],
+  "descricao": "Shorts verticais pt-BR no formato 'Nessa cidade, [regra absurda do cotidiano]', personagem blocado em 3D (original), narrador em 1ª pessoa.",
+  "fonte": "biblia/biblia-do-canal.md",
+  "formato": {
+    "tipo": "curto-vertical",
+    "resolucao": "1080x1920",
+    "plataformas": [
+      "youtube",
+      "instagram",
+      "tiktok"
+    ],
+    "idioma": "pt-BR",
+    "cadencia": "1 vídeo por dia em cada rede, no máximo"
+  },
+  "caminhos": {
+    "biblia": "biblia/biblia-do-canal.md",
+    "episodios": "episodios",
+    "quadro": "quadro/quadro.json",
+    "mural": "canais/canal-3-nessa-cidade/mural.md",
+    "memoria_papel": "agentes/{papel}/memoria.md",
+    "regras_papel": "canais/canal-3-nessa-cidade/agentes/{papel}.md",
+    "skill_roteiro": ".claude/skills/roteiro-nessa-cidade/SKILL.md",
+    "serie": null
+  },
+  "regua": {
+    "palavras_por_s": 2.1,
+    "gancho_max_palavras": 10,
+    "total_min": 55,
+    "total_max": 80,
+    "total_teto": 95,
+    "falas_max": 10,
+    "media_pal_fala": 9,
+    "fala_longa": 14,
+    "segunda_fala_max": 12,
+    "abertura": "Nessa cidade",
+    "loop": true,
+    "cta_falado_proibido": true,
+    "cta_tela_obrigatorio": true,
+    "exige_texto_tela": true,
+    "muletas": {
+      "eu sou o caio": "apresentação falada gasta os segundos 4 a 10; nome vai na tela",
+      "até que um dia": "virada de molde, repetida em todos os episódios antigos",
+      "comenta aí": "CTA de molde falado no fim; pergunta vai na tela e na legenda do post",
+      "a cidade inteira": "tique já apontado pelo Enredo",
+      "prefeitura": "muleta de escalada (3 dos 8 episódios antigos)",
+      "profissão mais rica": "tique já apontado pelo Enredo",
+      "marque": "isca de engajamento que a Meta rebaixa"
+    },
+    "reacoes": [
+      "pararam pra ver",
+      "foi aplaudir",
+      "silencio total",
+      "ninguem conseguia",
+      "ninguem tomava",
+      "todo mundo anda",
+      "entrou em panico",
+      "sem carne, sem",
+      "corri pra"
+    ],
+    "desfecho_proibido_inicio": [
+      "agora",
+      "ai"
+    ],
+    "tags_molde": {
+      "primeira": [
+        "mysterious"
+      ],
+      "ultima": [
+        "friendly",
+        "laughs"
+      ]
+    },
+    "ganchos_candidatos_min": 5,
+    "exige_referencias": true,
+    "exige_fatos_com_fonte": false,
+    "exige_continuidade": false,
+    "fonte": "agentes/regua-roteiro.md (régua v2, 2026-12-15); ritmo medido na voz Fabio, EP02–EP09"
+  },
+  "voz": {
+    "provedor": "elevenlabs",
+    "nome": "Fabio Oliveira - Deep Portuguese",
+    "voice_id": "Dps47AVoFamqqkDShRDS",
+    "modelo": "eleven_v3",
+    "creditos_por_caractere": 1.0,
+    "pedir_antes": true,
+    "fonte": "conexoes-que-faltam.md D3"
+  },
+  "producao": {
+    "imagem": "Blender (scripts/motor_ep.py, scripts/blender_cena.py); plano B scripts/bloco3d.py",
+    "montagem": "scripts/montar_com_voz.py (3 versões: YouTube, Instagram, TikTok)",
+    "fonte": "biblia/biblia-do-canal.md §3.6"
+  },
+  "referencias": {
+    "nicho_min": 3,
+    "fora_min": 2,
+    "buscas": [
+      "In This Town",
+      "In My Town",
+      "regra absurda da cidade"
+    ]
+  }
+}

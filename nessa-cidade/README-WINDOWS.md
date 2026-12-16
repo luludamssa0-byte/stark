@@ -1,4 +1,6 @@
-# Nessa Cidade no Windows (Cursor + Claude Code)
+# Orquestra dos Canais no Windows (Cursor + Claude Code)
+
+A pasta continua se chamando `nessa-cidade`, mas serve aos 4 canais (ver `CLAUDE.md`).
 
 Tudo grátis, menos a voz do ElevenLabs (que você já usa). Os comandos abaixo são para o **PowerShell**. Cada bloco é um comando; rode um de cada vez.
 
@@ -76,15 +78,19 @@ Os scripts `.sh` (`fila_render.sh`, `refazer_cenas.sh`, `vigia_previas.sh`) são
 
 ## 3. Usar no dia a dia
 
-Abra a pasta no Cursor (Arquivo → Abrir pasta) e abra o Claude Code. Ele lê o `CLAUDE.md` sozinho. Os comandos do canal:
+Abra a pasta no Cursor (Arquivo → Abrir pasta) e abra o Claude Code. Ele lê o `CLAUDE.md` sozinho. Todo comando começa pelo canal (`c1`, `c2`, `c3`, `c4` ou apelido: `biografias`, `nessa`, `rpg`):
 
 | Comando | O que faz | Gasta crédito? |
 |---|---|---|
-| `/novo-episodio` ou `/novo-episodio Nessa cidade, ...` | busca referências reais, faz 3 remixes, 5 ganchos e o roteiro FALA \| NA TELA; passa pela Qualidade | não |
-| `/revisar-roteiro EP06` ou `/revisar-roteiro caminho/roteiro.json` | diz em que fala o espectador rolaria e os 3 problemas mais graves | não |
-| `/montar-episodio EP11` | Visual → Áudio → (para e pergunta antes da voz) → Cenas → Edição → revisão | só se você disser "sim" na hora da voz |
+| `/novo-episodio c3` ou `/novo-episodio c3 Nessa cidade, ...` | busca referências reais, faz 3 remixes, 5 ganchos e o roteiro FALA \| NA TELA; passa pela Qualidade | não |
+| `/revisar-roteiro c3 EP06` ou `/revisar-roteiro c1 caminho/roteiro.json` | diz em que fala o espectador rolaria e os 3 problemas mais graves | não |
+| `/montar-episodio c3 EP11` | reserva o episódio; Visual → Áudio → (para e pergunta antes da voz) → Cenas → Edição → revisão | só se você disser "sim" na hora da voz |
 
-Os 15 papéis estão em `.claude/agents/` (um subagente por agente; cada um lê o próprio `agentes/<papel>/prompt.md` e `memoria.md`). As skills ficam em `.claude/skills/`.
+| `/canais` | os 4 canais, o que falta em cada um, fila e quem está em qual episódio | não |
+
+Os 15 papéis estão em `.claude/agents/` (um subagente por agente; cada um recebe o canal e lê o próprio `agentes/<papel>/prompt.md`, a memória e a bíblia daquele canal). As skills ficam em `.claude/skills/`.
+
+**Vários agentes ao mesmo tempo:** abra um terminal por sessão no Cursor e rode `claude -n <nome>` em cada um (por exemplo, uma sessão por canal). As sessões dividem a mesma pasta e não se atropelam: o Quadro é travado e cada episódio é reservado por quem está nele. Passo a passo em `PARALELO.md`.
 
 Conferências manuais, se quiser:
 

@@ -1,44 +1,53 @@
-# Nessa Cidade — projeto no Cursor + Claude Code
+# Orquestra dos Canais — projeto no Cursor + Claude Code
 
-Canal de vídeos curtos verticais (YouTube Shorts, Reels, TikTok) feito por uma orquestra de agentes. Projeto de teste, não monetiza. Responda em português do Brasil, direto e com entregas prontas.
+Uma orquestra de agentes produz os **4 canais** de vídeo da Lulu. Cada comando diz o canal; o que muda de canal para canal está em `canais/<slug>/canal.json`. Várias sessões do Claude podem rodar ao mesmo tempo nesta pasta (`PARALELO.md`). Projeto de teste, não monetiza. Responda em português do Brasil, direto e com entregas prontas.
+
+## Os canais
+| id | Canal | Situação | Onde |
+|---|---|---|---|
+| c1 | Biografias (YouTube; fatos com fonte, voz central) | rascunho: formato, régua, voz e motor `[FALTA]` | `canais/canal-1-biografias/` |
+| c2 | tema a definir | rascunho | `canais/canal-2-a-definir/` |
+| c3 | Nessa Cidade (Shorts/Reels/TikTok, "Nessa cidade, [regra absurda]") | ativo | `canais/canal-3-nessa-cidade/canal.json` → pastas de sempre (`biblia/`, `episodios/`, `quadro/`, `agentes/<papel>/memoria.md`) |
+| c4 | RPG de progressão (YouTube; bíblia da série) | rascunho | `canais/canal-4-rpg-progressao/` |
+
+`python scripts/canal.py listar` · `validar` (o que falta) · `caminhos <canal> --papel <papel>` (o que cada agente lê e escreve).
+Apelidos aceitos: `c1`/`1`/`biografias`, `c2`/`2`, `c3`/`3`/`nessa`, `c4`/`4`/`rpg`.
 
 ## Regras duras
-- Não gastar créditos do ElevenLabs sem a Lulu pedir na conversa (≈ 1 crédito por caractere do texto com tags; medido em EP02–EP09).
-- Não postar nem agendar em rede social. O pacote pronto fica em `episodios/EPxx/final/` e a Lulu posta.
-- Nunca inventar views, média de perfil, falas de referência, transcrição ou número. Faltou: `[FALTA: ...]`.
-- Número e contagem sempre em código. O Quadro só muda por `python scripts/quadro.py`.
+- Não gastar crédito de voz (ElevenLabs) sem a Lulu pedir na conversa. A conta é uma só para os 4 canais (≈ 1 crédito por caractere, medido no Canal 3).
+- Não postar nem agendar em rede social. O pacote pronto fica em `<episodios do canal>/EPxx/final/` e a Lulu posta.
+- Nunca inventar views, média de perfil, falas de referência, transcrição, fato, data, nível, poder ou número. Faltou: `[FALTA: ...]`. Isso vale também para dado de canal: o que não está no `canal.json` nem na bíblia, pergunte.
+- Número e contagem sempre em código. O Quadro só muda por `python scripts/quadro.py --canal <canal> ...`.
+- Sem canal no pedido: os comandos e os subagentes perguntam; não adivinham.
 
-## Comandos
-- `/novo-episodio [ideia]` — referências reais → 3 remixes → 5 ganchos → roteiro FALA | NA TELA → portão da Qualidade. Não gasta crédito.
-- `/revisar-roteiro EPxx|arquivo` — em que fala o espectador rolaria e os 3 problemas mais graves.
-- `/montar-episodio EPxx` — Visual → Áudio → (pergunta antes da voz) → Cenas → Edição → revisão. Para antes de Aprovado.
+## Comandos (1º argumento = canal)
+- `/novo-episodio <canal> [ideia]` — referências reais → 3 remixes → 5 ganchos → roteiro FALA | NA TELA → portão da Qualidade. Não gasta crédito.
+- `/revisar-roteiro <canal> EPxx|arquivo` — em que fala o espectador rolaria e os 3 problemas mais graves.
+- `/montar-episodio <canal> EPxx` — reserva o episódio, Visual → Áudio → (pergunta antes da voz) → Cenas → Edição → revisão. Para antes de Aprovado. Canal sem motor/voz definidos: para e lista o que falta.
+- `/canais` — os 4 canais, faltas, fila e reservas (quem está em qual episódio agora).
 
 ## Onde está cada coisa
-- `biblia/biblia-do-canal.md` — fatos do canal (fórmula, EP1, público, pesquisa). Leia primeiro.
-- `agentes/<papel>/prompt.md` e `memoria.md` — os 15 agentes; `agentes/regua-roteiro.md` (régua v2), `agentes/regras-comuns.md`, `agentes/skills.md`.
-- `.claude/agents/` — um subagente por papel; cada um lê o próprio `prompt.md` e `memoria.md`. Subagente não chama subagente: quem dispara é a sessão principal (Orquestrador).
-- `.claude/skills/` — `gestor-de-conteudo` (método), `content-principles` (psicologia, aplicada em silêncio), `roteiro-nessa-cidade` (o que é do canal). Cópias com crédito também em `skills-externas/`.
-- `.claude/commands/` — os 3 comandos acima. `.claude/settings.json` — permissões (Posty bloqueado, ElevenLabs pede confirmação).
-- `scripts/` — `quadro.py` (estado e travas), `checar_roteiro.py` (régua em código), `medir_roteiros.py` (tempos reais da voz), `referencias.py` (views, média do perfil e legenda via yt-dlp), `motor_ep.py` + `blender_cena.py` (cenas no Blender), `montar_com_voz.py` (montagem e 3 versões).
-- `episodios/EP02..EP09/` — roteiros, cenas (`cena_EPxx.py`), tempos da voz, legendas. Vídeos, áudios e Blender ficaram fora do zip.
-- `automacao/` — rodada diária com `claude -p` no Agendador de Tarefas do Windows (`LEIA.md`). Não publica.
-- `relatorios/diagnostico-roteiros-2026-12-15.md` — por que EP02–EP09 estão fracos, linha a linha.
-- `testes/roteiro-v2/` — roteiros escritos pelo sistema novo e a comparação com os antigos.
+- `canais/<slug>/` — `canal.json` (caminhos, régua do roteiro, voz, produção, buscas de referência), `biblia.md`, `mural.md` (fatos compartilhados do canal), `memoria/<papel>.md`, `agentes/<papel>.md` (regra de um papel só naquele canal), `episodios/`, `quadro.json`; no c4 também `serie.json`.
+- `biblia/biblia-do-canal.md` — bíblia do Canal 3.
+- `agentes/<papel>/prompt.md` — os 15 papéis (escritos no Canal 3; o aviso "Multicanal" no topo diz como valem nos outros); `agentes/regras-comuns.md` (seção "Canal"), `agentes/regua-roteiro.md` (régua v2 do Canal 3), `agentes/skills.md`.
+- `.claude/agents/` — um subagente por papel; recebe `canal:` (e `sessao:`) no pedido e lê os caminhos do canal. Subagente não chama subagente: quem dispara é a sessão principal.
+- `.claude/skills/` — `gestor-de-conteudo` (método), `content-principles` (psicologia, em silêncio), `roteiro-por-canal` (qualquer canal), `roteiro-nessa-cidade` (só c3).
+- `.claude/commands/` — os 4 comandos acima. `.claude/settings.json` — permissões (Posty bloqueado, ElevenLabs pede confirmação).
+- `scripts/` — `canal.py` (registro dos canais, mural), `quadro.py` (estado, travas, reservas), `checar_roteiro.py` (régua do canal em código, fatos com fonte, continuidade), `medir_roteiros.py`, `referencias.py` (views, média do perfil e legenda via yt-dlp); motor do Canal 3: `motor_ep.py` + `blender_cena.py`, `montar_com_voz.py`.
+- `automacao/` — rodada diária por canal com `claude -p` no Agendador do Windows (`LEIA.md`). Não publica.
+- `PARALELO.md` — várias sessões ao mesmo tempo no Cursor.
+- `relatorios/`, `testes/roteiro-v2/` (método v2 no c3), `testes/multicanal/` (fixtures do checador por canal).
 - `README-WINDOWS.md` — instalar Python 3, ffmpeg, Blender, Claude Code; rodar no Windows.
 
-## Fluxo do Quadro
-Ideia → Enredo pronto → **Roteiro aprovado** (portão da Qualidade, roda o checador) → Visual pronto → Áudio pronto → Cenas prontas → Edição pronta → Para revisão → Aprovado (Qualidade + YouTuber + Lulu nos 5 primeiros) → Agendado → Postado.
+## Fluxo do Quadro (igual nos 4 canais)
+Ideia → Enredo pronto → **Roteiro aprovado** (portão da Qualidade, roda o checador do canal) → Visual pronto → Áudio pronto → Cenas prontas → Edição pronta → Para revisão → Aprovado (Qualidade + YouTuber + Lulu nos 5 primeiros) → Agendado → Postado.
+Antes de mexer num episódio, o agente reserva (`proximo`/`pegar`); outra sessão recebe "reservado por".
 
 ## Estado (16/12/2026)
-- EP02 a EP09 prontos com voz, em versões YouTube/Instagram/TikTok, no status "Para revisão". Nada postado. Os 8 reprovam na régua v2; o diagnóstico recomenda não postar EP04, EP05 e EP09 como estão e refazer primeiro EP06, EP08 e EP02.
-- Voz: ElevenLabs, "Fabio Oliveira - Deep Portuguese", voice_id `Dps47AVoFamqqkDShRDS`, modelo `eleven_v3`. Restavam ~1.056 créditos em 15/12 (conta grátis: título do post cita elevenlabs.io).
-- Enredo e Qualidade reescritos (v2) sobre `gestor-de-conteudo` + `content-principles`.
+- c3: EP02 a EP09 prontos com voz em "Para revisão", nada postado; os 8 reprovam na régua v2 (refazer primeiro EP06, EP08, EP02). EP11 "que calor" escrito como teste do método (referências PARCIAIS). Voz: ElevenLabs "Fabio Oliveira - Deep Portuguese" (`Dps47AVoFamqqkDShRDS`, `eleven_v3`); ~1.056 créditos em 15/12.
+- c1, c2, c4: só o registro. Do board "Orquestra dos Canais" (Miro) foram lidos só trechos; o resto está `[FALTA]` em cada `canal.json`.
 
 ## Próximos passos
-1. ~~Diagnóstico dos roteiros~~ — feito (`relatorios/diagnostico-roteiros-2026-12-15.md`).
-2. ~~Reescrever Enredo e Qualidade~~ — feito.
-3. ~~Projeto para Cursor + Claude Code~~ — feito (`.claude/`, `README-WINDOWS.md`).
-4. ~~Automação da fila~~ — feita (`automacao/`); armar o agendamento só com o ok da Lulu (decisão D11).
-5. ~~Teste: roteiro novo × antigo~~ — feito (`testes/roteiro-v2/`).
-6. Lulu: assistir ao teste, decidir se refaz EP06/EP08/EP02 pelo método novo (gasta voz) e se arma a rotina.
-7. Testar no PC: `motor_ep.py` via `blender -b --python ... --` (não deu para testar na nuvem) e `referencias.py` com links do TikTok/Instagram.
+1. Lulu: preencher o que falta dos canais 1, 2 e 4 (`python scripts/canal.py validar`): formato e duração, régua, voz, motor de imagem; tema do Canal 2; personagens iniciais da série do Canal 4.
+2. Lulu: assistir ao teste do c3, decidir se refaz EP06/EP08/EP02 pelo método novo (gasta voz) e quais rodadas agendar.
+3. Testar no PC: `motor_ep.py` via `blender -b --python ... --`, `referencias.py` com TikTok/Instagram, `rodada.ps1 -Canal c3`, duas sessões em paralelo seguindo `PARALELO.md`.

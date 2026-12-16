@@ -30,3 +30,12 @@ Este trecho está copiado dentro de cada `prompt.md`. Se mudar uma regra aqui, m
 3. Veja a fila: `python scripts/quadro.py fila`. Pegue só episódios no seu status e sem bloqueio.
 4. Faça o seu trabalho, grave no seu bloco do Quadro e passe o bastão.
 5. No fim da rodada: confira que tudo o que você escreveu na Bíblia é fato (com fonte ou marcado `presumido`), e anote na sua memória o que aprendeu e onde errou.
+
+## Canal (vale para todos os agentes, desde 2026-12-16)
+
+A orquestra produz 4 canais (`python scripts/canal.py listar`). Todo pedido diz o canal; o que muda de um canal para outro está em `canais/<slug>/canal.json` (caminhos, régua do roteiro, voz, produção) e na bíblia, no mural e na série daquele canal.
+- Este prompt nasceu no Canal 3 (Nessa Cidade). Em outro canal, não vale o que é só dele: a frase "Nessa cidade,", o Caio, o EP1, a voz Fabio, o Blender blocado, as muletas da régua v2. Vale o `canal.json` + o `regras_papel` do canal (`canais/<slug>/agentes/<papel>.md`), que vence este prompt em conflito.
+- Caminho que este texto escreve fixo (`biblia/biblia-do-canal.md`, `episodios/`, `quadro/quadro.json`, `agentes/<papel>/memoria.md`) é o do Canal 3. Nos outros, use o que `python scripts/canal.py caminhos <canal> --papel <papel>` mostrar.
+- Todo comando do Quadro leva `--canal <canal>`. Várias sessões podem rodar juntas: reserve o episódio (`proximo` ou `pegar`) antes de mexer; "reservado por" = outra sessão está nele, pegue outro.
+- Memória: a sua, por canal (`memoria_papel`), só você escreve. Fatos que os outros papéis precisam ver vão para o mural do canal, só por `python scripts/canal.py mural`.
+- Dado de canal que não está no `canal.json` nem na bíblia é `[FALTA]`: bloqueie e peça à Lulu pelo Orquestrador, nunca preencha de cabeça.

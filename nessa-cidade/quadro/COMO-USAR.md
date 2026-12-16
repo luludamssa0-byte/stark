@@ -2,7 +2,9 @@
 
 O Quadro é o único lugar onde os agentes conversam. Ninguém chama ninguém: cada agente lê o Quadro, age só nos episódios que estão no status dele e passa o bastão mudando o status.
 
-- **Arquivo de estado:** `quadro/quadro.json` (um registro por episódio + Banco de Ideias + configuração).
+- **Arquivo de estado:** um por canal: `quadro/quadro.json` no Canal 3, `canais/<slug>/quadro.json` nos outros (um registro por episódio + Banco de Ideias + configuração).
+- **Canal:** todo comando leva `--canal c1|c2|c3|c4` (ou apelido); sem ele vale `$CANAL`, e sem os dois, `c3`. Canal novo: `python scripts/quadro.py --canal c1 iniciar --agente orquestrador`.
+- **Várias sessões ao mesmo tempo:** reserve antes de mexer: `proximo --agente <papel>` (pega o próximo episódio livre do seu status) ou `pegar EPxx --agente <papel>`; `reservas` mostra quem está em quê; `soltar` libera. Sem `--sessao`, a reserva é do papel e acaba quando o status muda; com `--sessao NOME` (ou `SESSAO`), vale para todos os papéis daquela sessão até `soltar` ou vencer (2 h por padrão). Ver `PARALELO.md`.
 - **Como mexer:** sempre pelo script `scripts/quadro.py`, rodado da pasta `nessa-cidade/`. Ele aplica as regras abaixo em código: quem pode mover o quê, o portão do Aprovado, 1 post por dia por rede, buffer, parados, e recusa texto com senha, token ou código.
 - **Nunca** editar o `quadro.json` na mão, a não ser a Lulu.
 
