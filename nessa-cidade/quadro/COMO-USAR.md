@@ -9,14 +9,15 @@ O Quadro é o único lugar onde os agentes conversam. Ninguém chama ninguém: c
 ## Fluxo de status
 
 ```
-Ideia → Enredo pronto → Visual pronto → Áudio pronto → Cenas prontas → Edição pronta (= Resultado)
+Ideia → Enredo pronto → Roteiro aprovado → Visual pronto → Áudio pronto → Cenas prontas → Edição pronta (= Resultado)
      → Para revisão → Aprovado → Agendado → Postado (por rede) → Monitorando → Arquivado
 ```
 
 | Status atual | Quem age | Comando que passa o bastão |
 |---|---|---|
 | Ideia | Enredo | `bloco EPxx enredo` + `mover EPxx "Enredo pronto"` |
-| Enredo pronto | Visual | `bloco EPxx visual` + `mover EPxx "Visual pronto"` |
+| Enredo pronto | Qualidade (portão do roteiro) | `mover EPxx "Roteiro aprovado" --motivo "..."` (o script roda `checar_roteiro.py` e recusa roteiro reprovado) ou `devolver EPxx --volta Enredo` |
+| Roteiro aprovado | Visual | `bloco EPxx visual` + `mover EPxx "Visual pronto"` |
 | Visual pronto | Áudio | `bloco EPxx audio` + `mover EPxx "Áudio pronto"` |
 | Áudio pronto | Cenas | `bloco EPxx cenas` + `mover EPxx "Cenas prontas"` |
 | Cenas prontas | Edição | `bloco EPxx edicao` + `bloco EPxx resultado` (3 arquivos) + `mover EPxx "Edição pronta"` |

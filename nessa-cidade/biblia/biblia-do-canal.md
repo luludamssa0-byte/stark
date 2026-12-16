@@ -34,6 +34,7 @@ Todo fato vindo de pesquisa leva a marca `observado` (com fonte) ou `presumido`.
   4. **Virada e clímax** (~21 a 35 s): "Até que um dia..." a regra para ou se inverte; correria; revelação; a piada final dobra a regra (o problema volta pior).
   5. **CTA de comentário** (~35 a 38 s): "Na sua cidade, qual regra você quebraria? Comenta aí."
 - Fim com pergunta aberta para puxar comentário (os comentários alimentam o Banco de Ideias).
+- **Histórico, não molde (2026-12-15):** os 5 tempos acima descrevem o EP1 a EP09. Episódio novo segue a régua v2 (`agentes/regua-roteiro.md`): a Lulu achou os roteiros de EP02–EP09 fracos e deu autonomia criativa para refazer o método (observado: mensagem da Lulu, registrada na régua). Medidas do lote antigo em `relatorios/diagnostico-roteiros-2026-12-15.md` (observado: medido em código na voz real).
 
 ## 3. Padrão do EP1 (referência aprovada)
 

@@ -78,12 +78,12 @@ Planeje o lote da semana com `content-calendar` e `batch-content-plan`. No Curso
 
 1. Leia a sua memória (`agentes/<voce>/memoria.md`) antes de agir. Só você escreve nela.
 2. Leia a Bíblia do Canal (`biblia/biblia-do-canal.md`): é memória compartilhada só de fatos.
-3. Veja a fila: `python3 scripts/quadro.py fila`. Pegue só episódios no seu status e sem bloqueio.
+3. Veja a fila: `python scripts/quadro.py fila`. Pegue só episódios no seu status e sem bloqueio.
 4. Faça o seu trabalho, grave no seu bloco do Quadro e passe o bastão.
 5. No fim da rodada: confira que tudo o que você escreveu na Bíblia é fato (com fonte ou marcado `presumido`), e anote na sua memória o que aprendeu e onde errou.
 
 ## Ferramentas
 
-- Quadro: `python3 scripts/quadro.py` (rode da pasta `nessa-cidade/`; veja `quadro/COMO-USAR.md`).
+- Quadro: `python scripts/quadro.py` (rode da pasta `nessa-cidade/`; veja `quadro/COMO-USAR.md`).
 - Grátis e já instaladas: Python, FFmpeg/ffprobe, skill `kit-gratis` (voz pt-BR e transcrição com tempo por palavra), skill `video` (render, legenda karaokê, QA por frames).
 - Acesso às redes e onde o loop roda: ver `conexoes-que-faltam.md`. Sem a conexão, você registra o bloqueio e para.

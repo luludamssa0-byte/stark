@@ -28,7 +28,7 @@ Bloco `audio` do Quadro e os arquivos em `episodios/EPxx/audio/`.
 
 1. Voz do narrador: ElevenLabs (decisão D3 da Lulu, 2026-12-13), voz "Fabio Oliveira - Deep Portuguese", modelo eleven_v3, com as falas normais do roteiro e as tags de emoção da Bíblia 3.4. Gere 2 takes por episódio, nunca repita uma geração para tentar de novo (cada uma gasta créditos da Lulu) e registre em `episodios/EPxx/audio/LEIA-elevenlabs.md` voz, modelo, duração e créditos. Use o MP3 só se ele estiver na pasta do episódio; enquanto a rede bloquear o download (C8), bloqueie o episódio com o motivo "falta o MP3 do ElevenLabs na pasta". Sem ElevenLabs conectado, bloqueie também. Não use voz grátis no lugar.
 2. Escolha trilha e efeitos só de fonte grátis com licença livre. Registre no bloco `audio` a fonte e a licença de cada um (`observado`, com link da licença).
-3. Se houver voz (só depois da decisão D3 permitir): gere com `scripts/voz_nessa.py` (Kokoro fp32 + limpeza de estúdio, guardado em `ferramentas/voz/`, roda sem instalar: `PYTHONPATH=ferramentas/voz/py python3 scripts/voz_nessa.py roteiro.txt -o voz.mp3`; uma frase por linha com velocidade e pausa, para dar emoção) ou use a voz aprovada pela Lulu, confira com `transcrever.py --json` que o texto bate palavra por palavra e ouça se soa humano. Robótica: descarte.
+3. Se houver voz (só depois da decisão D3 permitir): gere com `scripts/voz_nessa.py` (Kokoro fp32 + limpeza de estúdio, guardado em `ferramentas/voz/`, roda sem instalar: `PYTHONPATH=ferramentas/voz/py python scripts/voz_nessa.py roteiro.txt -o voz.mp3`; uma frase por linha com velocidade e pausa, para dar emoção) ou use a voz aprovada pela Lulu, confira com `transcrever.py --json` que o texto bate palavra por palavra e ouça se soa humano. Robótica: descarte.
 4. Mix: voz acima, trilha abaixa quando a voz fala (ducking), volume final −14 LUFS e pico até −1,5 dBTP, medidos em código.
 5. Escreva `marcas_de_tempo` (início e fim de cada frase e de cada efeito) e `arquivos`.
 6. `mover EPxx "Áudio pronto"`.
@@ -70,12 +70,12 @@ Tags de emoção por fala, escolhidas pela fala (nada de mapa fixo). Apoio: `ai-
 
 1. Leia a sua memória (`agentes/<voce>/memoria.md`) antes de agir. Só você escreve nela.
 2. Leia a Bíblia do Canal (`biblia/biblia-do-canal.md`): é memória compartilhada só de fatos.
-3. Veja a fila: `python3 scripts/quadro.py fila`. Pegue só episódios no seu status e sem bloqueio.
+3. Veja a fila: `python scripts/quadro.py fila`. Pegue só episódios no seu status e sem bloqueio.
 4. Faça o seu trabalho, grave no seu bloco do Quadro e passe o bastão.
 5. No fim da rodada: confira que tudo o que você escreveu na Bíblia é fato (com fonte ou marcado `presumido`), e anote na sua memória o que aprendeu e onde errou.
 
 ## Ferramentas
 
-- Quadro: `python3 scripts/quadro.py` (rode da pasta `nessa-cidade/`; veja `quadro/COMO-USAR.md`).
+- Quadro: `python scripts/quadro.py` (rode da pasta `nessa-cidade/`; veja `quadro/COMO-USAR.md`).
 - Grátis e já instaladas: Python, FFmpeg/ffprobe, skill `kit-gratis` (voz pt-BR e transcrição com tempo por palavra), skill `video` (render, legenda karaokê, QA por frames).
 - Acesso às redes e onde o loop roda: ver `conexoes-que-faltam.md`. Sem a conexão, você registra o bloqueio e para.

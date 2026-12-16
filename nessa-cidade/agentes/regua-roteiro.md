@@ -1,11 +1,11 @@
 # Régua do roteiro · v2 (2026-12-15)
 
 Vale para Enredo (escreve), Qualidade e YouTuber (revisam) a partir do próximo episódio. Nasceu do diagnóstico de 2026-12-15 (`relatorios/diagnostico-roteiros-2026-12-15.md`): a Lulu achou os roteiros de EP02 a EP09 "muito ruins" e deu autonomia criativa para refazer o método.
-A parte que dá para medir está em código: `python scripts/checar_roteiro.py episodios/EPxx/roteiro.json`. Roteiro que reprova no script não segue.
+A parte que dá para medir está em código: `python scripts/checar_roteiro.py episodios/EPxx/roteiro.json`. Roteiro que reprova no script não segue: o `quadro.py` roda o checador de novo no portão `Enredo pronto → Roteiro aprovado` (só a Qualidade move). Depois da voz, `python scripts/medir_roteiros.py EPxx` confere os tempos reais. Referências: `python scripts/referencias.py URL ...` (views, média do perfil e legenda lidos na fonte).
 
-Base principal (pedido da Lulu em 2026-12-15): **`gestor-de-conteudo`** (Gestor de Audiência) é o método: referências reais antes de escrever, desmontar cada uma, remix tópico × formato, roteiro FALA | NA TELA. **`content-principles`** (Remy Gaskell, AI with Remy) é a psicologia do espectador, aplicada em silêncio. As duas estão em `skills-externas/` e em `cursor/.claude/skills/`, com os créditos.
+Base principal (pedido da Lulu em 2026-12-15): **`gestor-de-conteudo`** (Gestor de Audiência) é o método: referências reais antes de escrever, desmontar cada uma, remix tópico × formato, roteiro FALA | NA TELA. **`content-principles`** (Remy Gaskell, AI with Remy) é a psicologia do espectador, aplicada em silêncio. As duas estão em `skills-externas/` e em `.claude/skills/`, com os créditos.
 
-Apoio: skills `short-form-video-script` (método WATCH), `hook-writer` (mecanismos e nota do gancho) e `storytelling-and-narrative` (método BEATS), da Social Media Skills. As versões adaptadas ao canal estão em `cursor/.claude/skills/`.
+Apoio: skills `short-form-video-script` (método WATCH), `hook-writer` (mecanismos e nota do gancho) e `storytelling-and-narrative` (método BEATS), da Social Media Skills. O canal tem a própria skill em `.claude/skills/roteiro-nessa-cidade/` (método + régua, para o Claude Code do PC).
 
 ## 1. Números (o script confere)
 
@@ -14,6 +14,8 @@ Apoio: skills `short-form-video-script` (método WATCH), `hook-writer` (mecanism
 | Ritmo real | 2,1 palavras por segundo | medido nas vozes do ElevenLabs de EP02 a EP09; o 2,9 do EP1 era outra voz e fez os vídeos saírem com 51 a 61 s |
 | Total | meta 55 a 80 palavras (26 a 38 s de fala); até 95 só se a referência escolhida for desse tamanho | o content-principles diz que 60 s já é longo; o gestor-de-conteudo pede 80 a 160 palavras para vídeo educativo falado, e aqui é ficção curta com a voz lenta do v3 |
 | Falas | até 10 | |
+| Palavras por fala | média até 9 (aviso); fala acima de 14 palavras é aviso | o lote antigo teve 10,3; o content-principles diz que frase curta segura mais |
+| Fala de reação | aviso ("pararam pra ver", "silêncio total", "ninguém…") | explicam em vez de mostrar (diagnóstico §2.6) |
 | Gancho | "Nessa cidade, ..." com até 10 palavras (meta 8) | a regra tem que ser entendida em ~3,5 s; os antigos levavam 5 a 8 s |
 | Fim | a última fala não é pergunta e retoma uma palavra das duas primeiras | loop para o replay |
 | Muletas proibidas | "Eu sou o Caio", "Até que um dia", "Comenta aí", "a cidade inteira", "prefeitura", "profissão mais rica", "marque" | estavam em todos ou quase todos os antigos e deixavam os vídeos com cara de molde |

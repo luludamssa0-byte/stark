@@ -30,11 +30,19 @@ Hub: [[🧠 Rede Neural]] · Spec: [[2026-12-15_nessa-cidade-proximos-passos.spe
 - O prompt do Enredo ainda manda 2,9 pal/s, 30–40 s, 5 tempos e ~110 palavras, e o da Qualidade cobra "fidelidade ao EP1 (estrutura de 5 tempos)", ao mesmo tempo que um anexo manda seguir a v2 → reescritos inteiros.
 
 ## Saídas
-- (preenchido ao longo das tasks)
+- [[diagnostico-roteiros-2026-12-15]] — T1 (relatório)
+- [[medir_roteiros.py]] — T1 (tempos reais da voz por episódio)
+- [[prompt|agentes/enredo/prompt.md]] e [[memoria|agentes/enredo/memoria.md]] — T2
+- [[prompt|agentes/qualidade/prompt.md]] e [[memoria|agentes/qualidade/memoria.md]] — T2
+- [[regua-roteiro]], [[skills]], [[COMO-USAR]], [[biblia-do-canal]] §2 — T2 (alinhados)
+- [[checar_roteiro.py]] (avisos novos), [[quadro.py]] (portão `Roteiro aprovado`, trava no Windows), [[referencias.py]] (views/média/legenda via yt-dlp) — T2
 
 ## Log de revisão
 | Task | Ciclo | Resultado | O que mudou |
 |------|-------|-----------|-------------|
+| T1 | 1 | ⚠️ | 2 afirmações não batiam com a medida ("Agora/Aí" 6/8 era 5/8; "mesmo número de palavras" era 110–121 × 109) |
+| T1 | 2 | ✅ | corrigidas; tabela medida, 8 EPs linha a linha, princípios citados (CP §, GC etapa) |
+| T2 | 1 | ✅ | prompts reescritos; grep das regras antigas vazio; portão testado em cópia do quadro (recusa EP02, aceita EP10) |
 
 ## Revisão final
 | Critério | Status | Evidência |

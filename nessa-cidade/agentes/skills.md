@@ -21,4 +21,4 @@ Nenhuma skill publica nada. Posty é o único plugin que publica, e fica **desli
 | Despachante | `posty` (Posty) | **desligado.** Só liga quando a Lulu pedir com as palavras dela, depois da fase de confiança; até lá o Despachante não chama nenhuma ferramenta do Posty |
 | Orquestrador | `content-calendar`, `batch-content-plan` | planejar o lote da semana e manter o buffer |
 
-No projeto do Cursor (`cursor/`), essas skills vêm como versões próprias do canal em `.claude/skills/` (roteiro, gancho, narrativa, pacote-de-postagem), para rodar no Claude Code do PC sem depender dos plugins.
+No projeto do Cursor (a própria pasta `nessa-cidade/`), `.claude/skills/` traz `gestor-de-conteudo`, `content-principles` (cópias com créditos) e `roteiro-nessa-cidade` (método + régua do canal), para rodar no Claude Code do PC sem depender dos plugins. As skills da Social Media Skills continuam opcionais: instale o plugin se quiser.

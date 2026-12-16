@@ -18,16 +18,16 @@ PASTA: /mnt/project-files/nessa-cidade/ (rode todos os comandos de dentro dela).
    - biblia/biblia-do-canal.md e conexoes-que-faltam.md (decisões D1 a D11: siga o padrão de cada decisão ainda não tomada).
 
 2. CONFERIR O AMBIENTE
-   - Confira que python3, numpy, Pillow e ffmpeg existem, e que o Blender abre: `PYTHONPATH=ferramentas/blender-py python3 -c "import bpy"`. Não instale nada nesta rodada. Se faltar algo que uma etapa precisa, bloqueie o episódio com `python3 scripts/quadro.py bloquear EPxx --agente orquestrador --motivo "..."` e siga com o resto.
+   - Confira que python3, numpy, Pillow e ffmpeg existem, e que o Blender abre: `PYTHONPATH=ferramentas/blender-py python3 -c "import bpy"`. Não instale nada nesta rodada. Se faltar algo que uma etapa precisa, bloqueie o episódio com `python scripts/quadro.py bloquear EPxx --agente orquestrador --motivo "..."` e siga com o resto.
 
 3. LER O ESTADO
-   - python3 scripts/quadro.py fila
-   - python3 scripts/quadro.py buffer
-   - python3 scripts/quadro.py parados
+   - python scripts/quadro.py fila
+   - python scripts/quadro.py buffer
+   - python scripts/quadro.py parados
 
 4. DISPARAR OS AGENTES, UM DE CADA VEZ, NESTA ORDEM
    Para cada agente que tem episódio no seu status (e sem bloqueio), abra um subagente separado com este pedido, trocando <slug> e <nome>:
-   "Você é o agente <nome> da orquestra Nessa Cidade. Rode tudo de dentro de /mnt/project-files/nessa-cidade/. Leia agentes/<slug>/prompt.md e agentes/<slug>/memoria.md e siga exatamente. Aja só nos episódios que estão no seu status no Quadro, sempre por `python3 scripts/quadro.py ... --agente <slug>`. Proibido nesta rodada: postar em qualquer rede, entrar em conta, criar conta, usar ferramenta paga, instalar qualquer coisa, mandar mensagem a alguém. Se algo falhar, bloqueie o episódio com o motivo e pare. No fim, atualize a sua memória e devolva um resumo de até 3 linhas."
+   "Você é o agente <nome> da orquestra Nessa Cidade. Rode tudo de dentro de /mnt/project-files/nessa-cidade/. Leia agentes/<slug>/prompt.md e agentes/<slug>/memoria.md e siga exatamente. Aja só nos episódios que estão no seu status no Quadro, sempre por `python scripts/quadro.py ... --agente <slug>`. Proibido nesta rodada: postar em qualquer rede, entrar em conta, criar conta, usar ferramenta paga, instalar qualquer coisa, mandar mensagem a alguém. Se algo falhar, bloqueie o episódio com o motivo e pare. No fim, atualize a sua memória e devolva um resumo de até 3 linhas."
    Ordem:
    a. Se o Banco de Ideias tiver menos de 5 ideias sem uso: qualidade-comparacao (Qualidade · Comparação).
    b. Se o buffer estiver abaixo de 3: enredo (Enredo) abre episódio novo. No máximo 2 episódios novos por rodada.
@@ -49,7 +49,7 @@ PASTA: /mnt/project-files/nessa-cidade/ (rode todos os comandos de dentro dela).
    - Episódios esperando a aprovação dela (fase de confiança: enquanto menos de 5 episódios foram postados), com o caminho dos 3 arquivos finais.
    - Episódios bloqueados e o motivo.
    - Buffer: quantos aprovados prontos para postar.
-   Não poste em rede nenhuma, não entre em conta nenhuma, não pague nada e não aprove nada em nome da Lulu. A aprovação dela só vale quando ela escrever no canal; aí o coordenador registra com `python3 scripts/quadro.py revisar EPxx --agente lulu --ok`.
+   Não poste em rede nenhuma, não entre em conta nenhuma, não pague nada e não aprove nada em nome da Lulu. A aprovação dela só vale quando ela escrever no canal; aí o coordenador registra com `python scripts/quadro.py revisar EPxx --agente lulu --ok`.
 ```
 
 ## Por que um subagente por agente

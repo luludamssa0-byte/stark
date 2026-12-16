@@ -69,8 +69,8 @@ Canal de teste "Nessa Cidade" (Shorts/Reels/TikTok, pt-BR), orquestra de 15 agen
 Medir os 8 roteiros em código (voz real + checador) e escrever o diagnóstico com exemplos. Reescrever Enredo e Qualidade inteiros sobre as duas skills e a régua v2, endurecendo o checador onde o diagnóstico achou coisa mensurável. Montar `.claude/` (subagentes finos que leem `agentes/<papel>/`, comandos, skills, settings) e README de Windows; tirar caminhos Linux dos scripts. Escrever a automação em PowerShell. Rodar o sistema num roteiro novo e comparar com o antigo.
 
 ## Tasks
-- [ ] T1 — Diagnóstico medido dos roteiros EP02–EP09 com exemplos linha a linha (R1, R2, R3)
-- [ ] T2 — Reescrever Enredo e Qualidade (prompt + memória), alinhar régua, skills.md, Bíblia e checador (R4, R5)
+- [x] T1 — Diagnóstico medido dos roteiros EP02–EP09 com exemplos linha a linha (R1, R2, R3)
+- [x] T2 — Reescrever Enredo e Qualidade (prompt + memória), alinhar régua, skills.md, Bíblia e checador (R4, R5)
 - [ ] T3 — Projeto Cursor + Claude Code: CLAUDE.md, .claude/agents, skills, commands, settings, README Windows, scripts sem caminho Linux (R6, R7, R9)
 - [ ] T4 — Automação da fila com `claude -p` + Agendador de Tarefas, sem publicar (R8, R9)
 - [ ] T5 — Teste: roteiro novo pelo sistema e comparação com um antigo (R10, R11)
