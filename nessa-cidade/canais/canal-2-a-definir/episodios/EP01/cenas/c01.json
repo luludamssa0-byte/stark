@@ -2,8 +2,9 @@
  "cena": 1,
  "frase": "Em Ribeirão, o escorpião entra por aqui.",
  "dur_s": 3.0,
- "quadros": 45,
- "fps_render": 15,
- "seg_por_quadro": 9.55,
+ "quadros": 90,
+ "fps_render": 30,
+ "rascunho": false,
+ "seg_por_quadro": 5.18,
  "arquivo": "canais/canal-2-a-definir/episodios/EP01/cenas/c01.mp4"
 }
