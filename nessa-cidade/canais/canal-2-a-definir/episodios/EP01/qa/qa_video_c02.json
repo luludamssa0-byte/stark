@@ -10,9 +10,13 @@
    "quadros": 270,
    "repetidos": 0,
    "repetidos_pct": 0.0,
-   "movimento_mediano": 0.25,
+   "movimento_mediano": 0.24,
    "problemas": [],
-   "notas_repetido_isolado_s": []
+   "notas_repetido_isolado_s": [],
+   "folhas": [
+    "folha_c02_01.png",
+    "folha_c02_02.png"
+   ]
   }
  ]
 }
