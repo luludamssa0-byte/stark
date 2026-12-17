@@ -7,12 +7,16 @@
    "largura": 1080,
    "altura": 1920,
    "fps": 30.0,
-   "quadros": 300,
+   "quadros": 154,
    "repetidos": 0,
    "repetidos_pct": 0.0,
-   "movimento_mediano": 0.2,
+   "movimento_mediano": 0.37,
    "problemas": [],
-   "notas_repetido_isolado_s": []
+   "notas_repetido_isolado_s": [],
+   "folhas": [
+    "folha_c03_01.png",
+    "folha_c03_02.png"
+   ]
   }
  ]
 }
