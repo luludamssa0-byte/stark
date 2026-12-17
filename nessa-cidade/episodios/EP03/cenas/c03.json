@@ -1,0 +1,9 @@
+{
+ "cena": 3,
+ "frase": "Desde janeiro, um haltere de dois metros dorme no sofá dele.",
+ "dur_s": 5.32,
+ "quadros": 80,
+ "fps_render": 15,
+ "seg_por_quadro": 3.1,
+ "arquivo": "episodios/EP03/cenas/c03.mp4"
+}

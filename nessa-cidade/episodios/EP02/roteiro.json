@@ -1,0 +1,69 @@
+{
+ "id": "EP02",
+ "titulo": "Tô chegando empurra a rua",
+ "regra": "Nessa cidade, quem fala \"tô chegando\" empurra a rua um quarteirão pra frente.",
+ "disparador": "Bia, amiga do Caio",
+ "frases": [
+  [
+   "gancho",
+   "mysterious",
+   "Nessa cidade, quem fala \"tô chegando\" empurra a rua um quarteirão pra frente."
+  ],
+  [
+   "apresentacao",
+   "sighs",
+   "Eu sou o Caio, e a minha amiga Bia fala \"tô chegando\" desde 2019."
+  ],
+  [
+   "apresentacao",
+   "dramatic",
+   "Quando ela digita, a calçada vira esteira."
+  ],
+  [
+   "escalada",
+   "sarcastic",
+   "O táxi até a esquina sai em doze parcelas."
+  ],
+  [
+   "escalada",
+   "flatly",
+   "Minha mãe saiu pra padaria em março. Ainda tá a caminho."
+  ],
+  [
+   "escalada",
+   "sarcastic",
+   "A prefeitura imprime mapa novo de hora em hora."
+  ],
+  [
+   "virada",
+   "suspenseful",
+   "Até que um dia a Bia chegou na hora."
+  ],
+  [
+   "virada",
+   "whispers",
+   "Os vizinhos pararam pra ver."
+  ],
+  [
+   "climax",
+   "surprised",
+   "Ela tinha mandado \"já cheguei\" antes de sair de casa."
+  ],
+  [
+   "desfecho",
+   "excited",
+   "Aí todas as ruas da cidade chegaram na casa dela."
+  ],
+  [
+   "desfecho",
+   "laughs",
+   "Agora a gente mora no quintal da Bia."
+  ],
+  [
+   "cta",
+   "friendly",
+   "E o seu \"tô chegando\", empurra quantos quarteirões? Comenta aí."
+  ]
+ ],
+ "palavras": 115
+}

@@ -1,0 +1,49 @@
+{
+ "_leia": "FIXTURE DE TESTE do checador por canal. Conteúdo de mentira, só para testar a régua; não é roteiro nem fato.",
+ "id": "C1-TESTE-sem-fonte",
+ "canal": "c1",
+ "frases": [
+  [
+   "gancho",
+   "",
+   "[teste] Fala um."
+  ],
+  [
+   "desfecho",
+   "",
+   "[teste] Fala dois."
+  ]
+ ],
+ "fatos": [
+  {
+   "texto": "[teste] fato com fonte",
+   "fonte": "https://exemplo.invalid/fonte"
+  },
+  {
+   "texto": "[teste] fato sem fonte",
+   "fonte": ""
+  }
+ ],
+ "ganchos_candidatos": [
+  {
+   "texto": "0"
+  },
+  {
+   "texto": "1"
+  },
+  {
+   "texto": "2"
+  },
+  {
+   "texto": "3"
+  },
+  {
+   "texto": "4"
+  }
+ ],
+ "referencias": {
+  "nicho": [
+   "https://exemplo.invalid/ref"
+  ]
+ }
+}

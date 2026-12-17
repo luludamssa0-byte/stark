@@ -1,0 +1,128 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H00140F0F,&H64000000,0,0,0,0,100,100,0,0,1,8,2,2,90,90,470,1
+Style: W,Inter ExtraBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.14,0:00:00.42,K,,0,0,0,,{\c&H28DEFF&}Nessa{\c&HFFFFFF&} cidade,
+Dialogue: 1,0:00:00.42,0:00:01.46,K,,0,0,0,,Nessa {\c&H28DEFF&}cidade,{\c&HFFFFFF&}
+Dialogue: 1,0:00:01.46,0:00:01.64,K,,0,0,0,,{\c&H28DEFF&}quando{\c&HFFFFFF&} a mãe fala "na
+Dialogue: 1,0:00:01.64,0:00:01.74,K,,0,0,0,,quando {\c&H28DEFF&}a{\c&HFFFFFF&} mãe fala "na
+Dialogue: 1,0:00:01.74,0:00:02.00,K,,0,0,0,,quando a {\c&H28DEFF&}mãe{\c&HFFFFFF&} fala "na
+Dialogue: 1,0:00:02.00,0:00:02.60,K,,0,0,0,,quando a mãe {\c&H28DEFF&}fala{\c&HFFFFFF&} "na
+Dialogue: 1,0:00:02.60,0:00:03.03,K,,0,0,0,,quando a mãe fala {\c&H28DEFF&}"na{\c&HFFFFFF&}
+Dialogue: 1,0:00:03.03,0:00:03.40,K,,0,0,0,,{\c&H28DEFF&}volta{\c&HFFFFFF&} a gente conversa",
+Dialogue: 1,0:00:03.40,0:00:03.47,K,,0,0,0,,volta {\c&H28DEFF&}a{\c&HFFFFFF&} gente conversa",
+Dialogue: 1,0:00:03.47,0:00:03.67,K,,0,0,0,,volta a {\c&H28DEFF&}gente{\c&HFFFFFF&} conversa",
+Dialogue: 1,0:00:03.67,0:00:04.60,K,,0,0,0,,volta a gente {\c&H28DEFF&}conversa",{\c&HFFFFFF&}
+Dialogue: 1,0:00:04.60,0:00:04.88,K,,0,0,0,,{\c&H28DEFF&}o{\c&HFFFFFF&} caminho de casa estica.
+Dialogue: 1,0:00:04.88,0:00:05.31,K,,0,0,0,,o {\c&H28DEFF&}caminho{\c&HFFFFFF&} de casa estica.
+Dialogue: 1,0:00:05.31,0:00:05.47,K,,0,0,0,,o caminho {\c&H28DEFF&}de{\c&HFFFFFF&} casa estica.
+Dialogue: 1,0:00:05.47,0:00:06.08,K,,0,0,0,,o caminho de {\c&H28DEFF&}casa{\c&HFFFFFF&} estica.
+Dialogue: 1,0:00:06.08,0:00:07.48,K,,0,0,0,,o caminho de casa {\c&H28DEFF&}estica.{\c&HFFFFFF&}
+Dialogue: 1,0:00:08.14,0:00:08.22,K,,0,0,0,,{\c&H28DEFF&}Eu{\c&HFFFFFF&} sou o Caio,
+Dialogue: 1,0:00:08.22,0:00:08.44,K,,0,0,0,,Eu {\c&H28DEFF&}sou{\c&HFFFFFF&} o Caio,
+Dialogue: 1,0:00:08.44,0:00:08.59,K,,0,0,0,,Eu sou {\c&H28DEFF&}o{\c&HFFFFFF&} Caio,
+Dialogue: 1,0:00:08.59,0:00:09.24,K,,0,0,0,,Eu sou o {\c&H28DEFF&}Caio,{\c&HFFFFFF&}
+Dialogue: 1,0:00:09.24,0:00:09.58,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} a minha mãe falou
+Dialogue: 1,0:00:09.58,0:00:09.66,K,,0,0,0,,e {\c&H28DEFF&}a{\c&HFFFFFF&} minha mãe falou
+Dialogue: 1,0:00:09.66,0:00:09.80,K,,0,0,0,,e a {\c&H28DEFF&}minha{\c&HFFFFFF&} mãe falou
+Dialogue: 1,0:00:09.80,0:00:09.96,K,,0,0,0,,e a minha {\c&H28DEFF&}mãe{\c&HFFFFFF&} falou
+Dialogue: 1,0:00:09.96,0:00:10.29,K,,0,0,0,,e a minha mãe {\c&H28DEFF&}falou{\c&HFFFFFF&}
+Dialogue: 1,0:00:10.29,0:00:10.51,K,,0,0,0,,{\c&H28DEFF&}isso{\c&HFFFFFF&} no mercado.
+Dialogue: 1,0:00:10.51,0:00:10.65,K,,0,0,0,,isso {\c&H28DEFF&}no{\c&HFFFFFF&} mercado.
+Dialogue: 1,0:00:10.65,0:00:11.94,K,,0,0,0,,isso no {\c&H28DEFF&}mercado.{\c&HFFFFFF&}
+Dialogue: 1,0:00:12.30,0:00:12.55,K,,0,0,0,,{\c&H28DEFF&}Cinco{\c&HFFFFFF&} minutos de caminho.
+Dialogue: 1,0:00:12.55,0:00:13.07,K,,0,0,0,,Cinco {\c&H28DEFF&}minutos{\c&HFFFFFF&} de caminho.
+Dialogue: 1,0:00:13.07,0:00:13.18,K,,0,0,0,,Cinco minutos {\c&H28DEFF&}de{\c&HFFFFFF&} caminho.
+Dialogue: 1,0:00:13.18,0:00:14.03,K,,0,0,0,,Cinco minutos de {\c&H28DEFF&}caminho.{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.03,0:00:14.59,K,,0,0,0,,{\c&H28DEFF&}Durou{\c&HFFFFFF&} três dias.
+Dialogue: 1,0:00:14.59,0:00:15.15,K,,0,0,0,,Durou {\c&H28DEFF&}três{\c&HFFFFFF&} dias.
+Dialogue: 1,0:00:15.15,0:00:16.24,K,,0,0,0,,Durou três {\c&H28DEFF&}dias.{\c&HFFFFFF&}
+Dialogue: 1,0:00:16.94,0:00:17.20,K,,0,0,0,,{\c&H28DEFF&}Abriram{\c&HFFFFFF&} pousada na avenida só
+Dialogue: 1,0:00:17.20,0:00:17.73,K,,0,0,0,,Abriram {\c&H28DEFF&}pousada{\c&HFFFFFF&} na avenida só
+Dialogue: 1,0:00:17.73,0:00:17.88,K,,0,0,0,,Abriram pousada {\c&H28DEFF&}na{\c&HFFFFFF&} avenida só
+Dialogue: 1,0:00:17.88,0:00:18.53,K,,0,0,0,,Abriram pousada na {\c&H28DEFF&}avenida{\c&HFFFFFF&} só
+Dialogue: 1,0:00:18.53,0:00:18.86,K,,0,0,0,,Abriram pousada na avenida {\c&H28DEFF&}só{\c&HFFFFFF&}
+Dialogue: 1,0:00:18.86,0:00:19.11,K,,0,0,0,,{\c&H28DEFF&}pra{\c&HFFFFFF&} filho que fez arte.
+Dialogue: 1,0:00:19.11,0:00:19.46,K,,0,0,0,,pra {\c&H28DEFF&}filho{\c&HFFFFFF&} que fez arte.
+Dialogue: 1,0:00:19.46,0:00:19.60,K,,0,0,0,,pra filho {\c&H28DEFF&}que{\c&HFFFFFF&} fez arte.
+Dialogue: 1,0:00:19.60,0:00:19.94,K,,0,0,0,,pra filho que {\c&H28DEFF&}fez{\c&HFFFFFF&} arte.
+Dialogue: 1,0:00:19.94,0:00:20.80,K,,0,0,0,,pra filho que fez {\c&H28DEFF&}arte.{\c&HFFFFFF&}
+Dialogue: 1,0:00:21.25,0:00:21.33,K,,0,0,0,,{\c&H28DEFF&}A{\c&HFFFFFF&} prefeitura colocou placa:
+Dialogue: 1,0:00:21.33,0:00:21.89,K,,0,0,0,,A {\c&H28DEFF&}prefeitura{\c&HFFFFFF&} colocou placa:
+Dialogue: 1,0:00:21.89,0:00:22.25,K,,0,0,0,,A prefeitura {\c&H28DEFF&}colocou{\c&HFFFFFF&} placa:
+Dialogue: 1,0:00:22.25,0:00:22.86,K,,0,0,0,,A prefeitura colocou {\c&H28DEFF&}placa:{\c&HFFFFFF&}
+Dialogue: 1,0:00:22.86,0:00:23.85,K,,0,0,0,,{\c&H28DEFF&}próxima{\c&HFFFFFF&} saída em quatrocentos quilômetros.
+Dialogue: 1,0:00:23.85,0:00:24.27,K,,0,0,0,,próxima {\c&H28DEFF&}saída{\c&HFFFFFF&} em quatrocentos quilômetros.
+Dialogue: 1,0:00:24.27,0:00:24.38,K,,0,0,0,,próxima saída {\c&H28DEFF&}em{\c&HFFFFFF&} quatrocentos quilômetros.
+Dialogue: 1,0:00:24.38,0:00:25.19,K,,0,0,0,,próxima saída em {\c&H28DEFF&}quatrocentos{\c&HFFFFFF&} quilômetros.
+Dialogue: 1,0:00:25.19,0:00:26.61,K,,0,0,0,,próxima saída em quatrocentos {\c&H28DEFF&}quilômetros.{\c&HFFFFFF&}
+Dialogue: 1,0:00:27.35,0:00:27.51,K,,0,0,0,,{\c&H28DEFF&}Meu{\c&HFFFFFF&} primo fez arte no
+Dialogue: 1,0:00:27.51,0:00:27.90,K,,0,0,0,,Meu {\c&H28DEFF&}primo{\c&HFFFFFF&} fez arte no
+Dialogue: 1,0:00:27.90,0:00:28.23,K,,0,0,0,,Meu primo {\c&H28DEFF&}fez{\c&HFFFFFF&} arte no
+Dialogue: 1,0:00:28.23,0:00:28.51,K,,0,0,0,,Meu primo fez {\c&H28DEFF&}arte{\c&HFFFFFF&} no
+Dialogue: 1,0:00:28.51,0:00:28.62,K,,0,0,0,,Meu primo fez arte {\c&H28DEFF&}no{\c&HFFFFFF&}
+Dialogue: 1,0:00:28.62,0:00:29.61,K,,0,0,0,,{\c&H28DEFF&}aniversário{\c&HFFFFFF&} e chegou de barba.
+Dialogue: 1,0:00:29.61,0:00:29.89,K,,0,0,0,,aniversário {\c&H28DEFF&}e{\c&HFFFFFF&} chegou de barba.
+Dialogue: 1,0:00:29.89,0:00:30.22,K,,0,0,0,,aniversário e {\c&H28DEFF&}chegou{\c&HFFFFFF&} de barba.
+Dialogue: 1,0:00:30.22,0:00:30.43,K,,0,0,0,,aniversário e chegou {\c&H28DEFF&}de{\c&HFFFFFF&} barba.
+Dialogue: 1,0:00:30.43,0:00:31.91,K,,0,0,0,,aniversário e chegou de {\c&H28DEFF&}barba.{\c&HFFFFFF&}
+Dialogue: 1,0:00:32.39,0:00:32.51,K,,0,0,0,,{\c&H28DEFF&}Até{\c&HFFFFFF&} que um dia eu
+Dialogue: 1,0:00:32.51,0:00:32.62,K,,0,0,0,,Até {\c&H28DEFF&}que{\c&HFFFFFF&} um dia eu
+Dialogue: 1,0:00:32.62,0:00:32.81,K,,0,0,0,,Até que {\c&H28DEFF&}um{\c&HFFFFFF&} dia eu
+Dialogue: 1,0:00:32.81,0:00:33.21,K,,0,0,0,,Até que um {\c&H28DEFF&}dia{\c&HFFFFFF&} eu
+Dialogue: 1,0:00:33.21,0:00:33.57,K,,0,0,0,,Até que um dia {\c&H28DEFF&}eu{\c&HFFFFFF&}
+Dialogue: 1,0:00:33.57,0:00:33.97,K,,0,0,0,,{\c&H28DEFF&}quebrei{\c&HFFFFFF&} o vaso preferido dela.
+Dialogue: 1,0:00:33.97,0:00:34.09,K,,0,0,0,,quebrei {\c&H28DEFF&}o{\c&HFFFFFF&} vaso preferido dela.
+Dialogue: 1,0:00:34.09,0:00:34.55,K,,0,0,0,,quebrei o {\c&H28DEFF&}vaso{\c&HFFFFFF&} preferido dela.
+Dialogue: 1,0:00:34.55,0:00:35.29,K,,0,0,0,,quebrei o vaso {\c&H28DEFF&}preferido{\c&HFFFFFF&} dela.
+Dialogue: 1,0:00:35.29,0:00:36.39,K,,0,0,0,,quebrei o vaso preferido {\c&H28DEFF&}dela.{\c&HFFFFFF&}
+Dialogue: 1,0:00:36.85,0:00:37.09,K,,0,0,0,,{\c&H28DEFF&}Esperei{\c&HFFFFFF&} a frase.
+Dialogue: 1,0:00:37.09,0:00:37.21,K,,0,0,0,,Esperei {\c&H28DEFF&}a{\c&HFFFFFF&} frase.
+Dialogue: 1,0:00:37.21,0:00:37.90,K,,0,0,0,,Esperei a {\c&H28DEFF&}frase.{\c&HFFFFFF&}
+Dialogue: 1,0:00:37.90,0:00:38.45,K,,0,0,0,,{\c&H28DEFF&}Ela{\c&HFFFFFF&} não veio.
+Dialogue: 1,0:00:38.45,0:00:38.62,K,,0,0,0,,Ela {\c&H28DEFF&}não{\c&HFFFFFF&} veio.
+Dialogue: 1,0:00:38.62,0:00:39.45,K,,0,0,0,,Ela não {\c&H28DEFF&}veio.{\c&HFFFFFF&}
+Dialogue: 1,0:00:40.21,0:00:40.27,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} vizinho fechou a janela
+Dialogue: 1,0:00:40.27,0:00:40.67,K,,0,0,0,,O {\c&H28DEFF&}vizinho{\c&HFFFFFF&} fechou a janela
+Dialogue: 1,0:00:40.67,0:00:41.09,K,,0,0,0,,O vizinho {\c&H28DEFF&}fechou{\c&HFFFFFF&} a janela
+Dialogue: 1,0:00:41.09,0:00:41.21,K,,0,0,0,,O vizinho fechou {\c&H28DEFF&}a{\c&HFFFFFF&} janela
+Dialogue: 1,0:00:41.21,0:00:41.89,K,,0,0,0,,O vizinho fechou a {\c&H28DEFF&}janela{\c&HFFFFFF&}
+Dialogue: 1,0:00:41.89,0:00:43.61,K,,0,0,0,,{\c&H28DEFF&}devagarinho.{\c&HFFFFFF&}
+Dialogue: 1,0:00:44.23,0:00:44.38,K,,0,0,0,,{\c&H28DEFF&}Ela{\c&HFFFFFF&} só olhou pra mim
+Dialogue: 1,0:00:44.38,0:00:44.54,K,,0,0,0,,Ela {\c&H28DEFF&}só{\c&HFFFFFF&} olhou pra mim
+Dialogue: 1,0:00:44.54,0:00:44.77,K,,0,0,0,,Ela só {\c&H28DEFF&}olhou{\c&HFFFFFF&} pra mim
+Dialogue: 1,0:00:44.77,0:00:44.95,K,,0,0,0,,Ela só olhou {\c&H28DEFF&}pra{\c&HFFFFFF&} mim
+Dialogue: 1,0:00:44.95,0:00:45.21,K,,0,0,0,,Ela só olhou pra {\c&H28DEFF&}mim{\c&HFFFFFF&}
+Dialogue: 1,0:00:45.21,0:00:45.33,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} falou:
+Dialogue: 1,0:00:45.33,0:00:46.21,K,,0,0,0,,e {\c&H28DEFF&}falou:{\c&HFFFFFF&}
+Dialogue: 1,0:00:46.21,0:00:46.79,K,,0,0,0,,{\c&H28DEFF&}"tá{\c&HFFFFFF&} bom".
+Dialogue: 1,0:00:46.79,0:00:47.65,K,,0,0,0,,"tá {\c&H28DEFF&}bom".{\c&HFFFFFF&}
+Dialogue: 1,0:00:48.55,0:00:48.62,K,,0,0,0,,{\c&H28DEFF&}Eu{\c&HFFFFFF&} tô gravando isso do
+Dialogue: 1,0:00:48.62,0:00:48.77,K,,0,0,0,,Eu {\c&H28DEFF&}tô{\c&HFFFFFF&} gravando isso do
+Dialogue: 1,0:00:48.77,0:00:49.29,K,,0,0,0,,Eu tô {\c&H28DEFF&}gravando{\c&HFFFFFF&} isso do
+Dialogue: 1,0:00:49.29,0:00:49.74,K,,0,0,0,,Eu tô gravando {\c&H28DEFF&}isso{\c&HFFFFFF&} do
+Dialogue: 1,0:00:49.74,0:00:50.05,K,,0,0,0,,Eu tô gravando isso {\c&H28DEFF&}do{\c&HFFFFFF&}
+Dialogue: 1,0:00:50.05,0:00:50.75,K,,0,0,0,,{\c&H28DEFF&}quilômetro{\c&HFFFFFF&} nove mil.
+Dialogue: 1,0:00:50.75,0:00:51.17,K,,0,0,0,,quilômetro {\c&H28DEFF&}nove{\c&HFFFFFF&} mil.
+Dialogue: 1,0:00:51.17,0:00:52.21,K,,0,0,0,,quilômetro nove {\c&H28DEFF&}mil.{\c&HFFFFFF&}
+Dialogue: 1,0:00:53.01,0:00:53.11,K,,0,0,0,,{\c&H28DEFF&}Na{\c&HFFFFFF&} sua casa,
+Dialogue: 1,0:00:53.11,0:00:53.38,K,,0,0,0,,Na {\c&H28DEFF&}sua{\c&HFFFFFF&} casa,
+Dialogue: 1,0:00:53.38,0:00:54.20,K,,0,0,0,,Na sua {\c&H28DEFF&}casa,{\c&HFFFFFF&}
+Dialogue: 1,0:00:54.20,0:00:54.41,K,,0,0,0,,{\c&H28DEFF&}qual{\c&HFFFFFF&} frase de mãe dá
+Dialogue: 1,0:00:54.41,0:00:54.86,K,,0,0,0,,qual {\c&H28DEFF&}frase{\c&HFFFFFF&} de mãe dá
+Dialogue: 1,0:00:54.86,0:00:55.03,K,,0,0,0,,qual frase {\c&H28DEFF&}de{\c&HFFFFFF&} mãe dá
+Dialogue: 1,0:00:55.03,0:00:55.29,K,,0,0,0,,qual frase de {\c&H28DEFF&}mãe{\c&HFFFFFF&} dá
+Dialogue: 1,0:00:55.29,0:00:55.51,K,,0,0,0,,qual frase de mãe {\c&H28DEFF&}dá{\c&HFFFFFF&}
+Dialogue: 1,0:00:55.51,0:00:55.85,K,,0,0,0,,{\c&H28DEFF&}mais{\c&HFFFFFF&} medo?
+Dialogue: 1,0:00:55.85,0:00:56.35,K,,0,0,0,,mais {\c&H28DEFF&}medo?{\c&HFFFFFF&}
+Dialogue: 1,0:00:56.35,0:00:57.21,K,,0,0,0,,{\c&H28DEFF&}Comenta{\c&HFFFFFF&} aí.
+Dialogue: 1,0:00:57.21,0:00:57.44,K,,0,0,0,,Comenta {\c&H28DEFF&}aí.{\c&HFFFFFF&}

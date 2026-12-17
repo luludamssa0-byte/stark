@@ -1,0 +1,124 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H00140F0F,&H64000000,0,0,0,0,100,100,0,0,1,8,2,2,90,90,470,1
+Style: W,Inter ExtraBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:54.13,W,,0,0,0,,PRÉVIA SEM VOZ
+Dialogue: 1,0:00:00.05,0:00:00.66,K,,0,0,0,,{\c&H28DEFF&}Nessa{\c&HFFFFFF&} cidade,
+Dialogue: 1,0:00:00.66,0:00:01.43,K,,0,0,0,,Nessa {\c&H28DEFF&}cidade,{\c&HFFFFFF&}
+Dialogue: 1,0:00:01.43,0:00:01.69,K,,0,0,0,,{\c&H28DEFF&}o{\c&HFFFFFF&} sol só se põe
+Dialogue: 1,0:00:01.69,0:00:02.13,K,,0,0,0,,o {\c&H28DEFF&}sol{\c&HFFFFFF&} só se põe
+Dialogue: 1,0:00:02.13,0:00:02.47,K,,0,0,0,,o sol {\c&H28DEFF&}só{\c&HFFFFFF&} se põe
+Dialogue: 1,0:00:02.47,0:00:02.82,K,,0,0,0,,o sol só {\c&H28DEFF&}se{\c&HFFFFFF&} põe
+Dialogue: 1,0:00:02.82,0:00:03.25,K,,0,0,0,,o sol só se {\c&H28DEFF&}põe{\c&HFFFFFF&}
+Dialogue: 1,0:00:03.25,0:00:03.94,K,,0,0,0,,{\c&H28DEFF&}quando{\c&HFFFFFF&} o tio fala que
+Dialogue: 1,0:00:03.94,0:00:04.20,K,,0,0,0,,quando {\c&H28DEFF&}o{\c&HFFFFFF&} tio fala que
+Dialogue: 1,0:00:04.20,0:00:04.63,K,,0,0,0,,quando o {\c&H28DEFF&}tio{\c&HFFFFFF&} fala que
+Dialogue: 1,0:00:04.63,0:00:05.15,K,,0,0,0,,quando o tio {\c&H28DEFF&}fala{\c&HFFFFFF&} que
+Dialogue: 1,0:00:05.15,0:00:05.58,K,,0,0,0,,quando o tio fala {\c&H28DEFF&}que{\c&HFFFFFF&}
+Dialogue: 1,0:00:05.58,0:00:05.84,K,,0,0,0,,{\c&H28DEFF&}a{\c&HFFFFFF&} carne tá no ponto.
+Dialogue: 1,0:00:05.84,0:00:06.45,K,,0,0,0,,a {\c&H28DEFF&}carne{\c&HFFFFFF&} tá no ponto.
+Dialogue: 1,0:00:06.45,0:00:06.80,K,,0,0,0,,a carne {\c&H28DEFF&}tá{\c&HFFFFFF&} no ponto.
+Dialogue: 1,0:00:06.80,0:00:07.14,K,,0,0,0,,a carne tá {\c&H28DEFF&}no{\c&HFFFFFF&} ponto.
+Dialogue: 1,0:00:07.14,0:00:07.83,K,,0,0,0,,a carne tá no {\c&H28DEFF&}ponto.{\c&HFFFFFF&}
+Dialogue: 1,0:00:08.18,0:00:08.54,K,,0,0,0,,{\c&H28DEFF&}Eu{\c&HFFFFFF&} sou o Caio,
+Dialogue: 1,0:00:08.54,0:00:08.99,K,,0,0,0,,Eu {\c&H28DEFF&}sou{\c&HFFFFFF&} o Caio,
+Dialogue: 1,0:00:08.99,0:00:09.25,K,,0,0,0,,Eu sou {\c&H28DEFF&}o{\c&HFFFFFF&} Caio,
+Dialogue: 1,0:00:09.25,0:00:09.88,K,,0,0,0,,Eu sou o {\c&H28DEFF&}Caio,{\c&HFFFFFF&}
+Dialogue: 1,0:00:09.88,0:00:10.15,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} o Tio Juarez nunca
+Dialogue: 1,0:00:10.15,0:00:10.41,K,,0,0,0,,e {\c&H28DEFF&}o{\c&HFFFFFF&} Tio Juarez nunca
+Dialogue: 1,0:00:10.41,0:00:10.86,K,,0,0,0,,e o {\c&H28DEFF&}Tio{\c&HFFFFFF&} Juarez nunca
+Dialogue: 1,0:00:10.86,0:00:11.57,K,,0,0,0,,e o Tio {\c&H28DEFF&}Juarez{\c&HFFFFFF&} nunca
+Dialogue: 1,0:00:11.57,0:00:12.20,K,,0,0,0,,e o Tio Juarez {\c&H28DEFF&}nunca{\c&HFFFFFF&}
+Dialogue: 1,0:00:12.20,0:00:12.73,K,,0,0,0,,{\c&H28DEFF&}acha{\c&HFFFFFF&} que a carne tá
+Dialogue: 1,0:00:12.73,0:00:13.18,K,,0,0,0,,acha {\c&H28DEFF&}que{\c&HFFFFFF&} a carne tá
+Dialogue: 1,0:00:13.18,0:00:13.45,K,,0,0,0,,acha que {\c&H28DEFF&}a{\c&HFFFFFF&} carne tá
+Dialogue: 1,0:00:13.45,0:00:14.07,K,,0,0,0,,acha que a {\c&H28DEFF&}carne{\c&HFFFFFF&} tá
+Dialogue: 1,0:00:14.07,0:00:14.43,K,,0,0,0,,acha que a carne {\c&H28DEFF&}tá{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.43,0:00:14.79,K,,0,0,0,,{\c&H28DEFF&}no{\c&HFFFFFF&} ponto.
+Dialogue: 1,0:00:14.79,0:00:15.50,K,,0,0,0,,no {\c&H28DEFF&}ponto.{\c&HFFFFFF&}
+Dialogue: 1,0:00:15.85,0:00:16.03,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} último domingo durou quarenta
+Dialogue: 1,0:00:16.03,0:00:16.51,K,,0,0,0,,O {\c&H28DEFF&}último{\c&HFFFFFF&} domingo durou quarenta
+Dialogue: 1,0:00:16.51,0:00:17.06,K,,0,0,0,,O último {\c&H28DEFF&}domingo{\c&HFFFFFF&} durou quarenta
+Dialogue: 1,0:00:17.06,0:00:17.48,K,,0,0,0,,O último domingo {\c&H28DEFF&}durou{\c&HFFFFFF&} quarenta
+Dialogue: 1,0:00:17.48,0:00:18.08,K,,0,0,0,,O último domingo durou {\c&H28DEFF&}quarenta{\c&HFFFFFF&}
+Dialogue: 1,0:00:18.08,0:00:18.57,K,,0,0,0,,{\c&H28DEFF&}horas.{\c&HFFFFFF&}
+Dialogue: 1,0:00:18.92,0:00:19.10,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} açougue vende fiado:
+Dialogue: 1,0:00:19.10,0:00:19.64,K,,0,0,0,,O {\c&H28DEFF&}açougue{\c&HFFFFFF&} vende fiado:
+Dialogue: 1,0:00:19.64,0:00:20.06,K,,0,0,0,,O açougue {\c&H28DEFF&}vende{\c&HFFFFFF&} fiado:
+Dialogue: 1,0:00:20.06,0:00:20.54,K,,0,0,0,,O açougue vende {\c&H28DEFF&}fiado:{\c&HFFFFFF&}
+Dialogue: 1,0:00:20.54,0:00:20.90,K,,0,0,0,,{\c&H28DEFF&}paga{\c&HFFFFFF&} quando escurecer.
+Dialogue: 1,0:00:20.90,0:00:21.38,K,,0,0,0,,paga {\c&H28DEFF&}quando{\c&HFFFFFF&} escurecer.
+Dialogue: 1,0:00:21.38,0:00:22.10,K,,0,0,0,,paga quando {\c&H28DEFF&}escurecer.{\c&HFFFFFF&}
+Dialogue: 1,0:00:22.45,0:00:22.89,K,,0,0,0,,{\c&H28DEFF&}Minha{\c&HFFFFFF&} prima fez aniversário duas
+Dialogue: 1,0:00:22.89,0:00:23.32,K,,0,0,0,,Minha {\c&H28DEFF&}prima{\c&HFFFFFF&} fez aniversário duas
+Dialogue: 1,0:00:23.32,0:00:23.63,K,,0,0,0,,Minha prima {\c&H28DEFF&}fez{\c&HFFFFFF&} aniversário duas
+Dialogue: 1,0:00:23.63,0:00:24.44,K,,0,0,0,,Minha prima fez {\c&H28DEFF&}aniversário{\c&HFFFFFF&} duas
+Dialogue: 1,0:00:24.44,0:00:24.82,K,,0,0,0,,Minha prima fez aniversário {\c&H28DEFF&}duas{\c&HFFFFFF&}
+Dialogue: 1,0:00:24.82,0:00:25.25,K,,0,0,0,,{\c&H28DEFF&}vezes{\c&HFFFFFF&} no mesmo almoço.
+Dialogue: 1,0:00:25.25,0:00:25.50,K,,0,0,0,,vezes {\c&H28DEFF&}no{\c&HFFFFFF&} mesmo almoço.
+Dialogue: 1,0:00:25.50,0:00:25.94,K,,0,0,0,,vezes no {\c&H28DEFF&}mesmo{\c&HFFFFFF&} almoço.
+Dialogue: 1,0:00:25.94,0:00:26.50,K,,0,0,0,,vezes no mesmo {\c&H28DEFF&}almoço.{\c&HFFFFFF&}
+Dialogue: 1,0:00:26.85,0:00:27.05,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} guarda-noturno da cidade nunca
+Dialogue: 1,0:00:27.05,0:00:28.09,K,,0,0,0,,O {\c&H28DEFF&}guarda-noturno{\c&HFFFFFF&} da cidade nunca
+Dialogue: 1,0:00:28.09,0:00:28.35,K,,0,0,0,,O guarda-noturno {\c&H28DEFF&}da{\c&HFFFFFF&} cidade nunca
+Dialogue: 1,0:00:28.35,0:00:28.87,K,,0,0,0,,O guarda-noturno da {\c&H28DEFF&}cidade{\c&HFFFFFF&} nunca
+Dialogue: 1,0:00:28.87,0:00:29.33,K,,0,0,0,,O guarda-noturno da cidade {\c&H28DEFF&}nunca{\c&HFFFFFF&}
+Dialogue: 1,0:00:29.33,0:00:29.65,K,,0,0,0,,{\c&H28DEFF&}viu{\c&HFFFFFF&} uma noite.
+Dialogue: 1,0:00:29.65,0:00:29.98,K,,0,0,0,,viu {\c&H28DEFF&}uma{\c&HFFFFFF&} noite.
+Dialogue: 1,0:00:29.98,0:00:30.50,K,,0,0,0,,viu uma {\c&H28DEFF&}noite.{\c&HFFFFFF&}
+Dialogue: 1,0:00:30.85,0:00:31.21,K,,0,0,0,,{\c&H28DEFF&}Até{\c&HFFFFFF&} que um dia o
+Dialogue: 1,0:00:31.21,0:00:31.57,K,,0,0,0,,Até {\c&H28DEFF&}que{\c&HFFFFFF&} um dia o
+Dialogue: 1,0:00:31.57,0:00:31.86,K,,0,0,0,,Até que {\c&H28DEFF&}um{\c&HFFFFFF&} dia o
+Dialogue: 1,0:00:31.86,0:00:32.22,K,,0,0,0,,Até que um {\c&H28DEFF&}dia{\c&HFFFFFF&} o
+Dialogue: 1,0:00:32.22,0:00:32.44,K,,0,0,0,,Até que um dia {\c&H28DEFF&}o{\c&HFFFFFF&}
+Dialogue: 1,0:00:32.44,0:00:32.80,K,,0,0,0,,{\c&H28DEFF&}Tio{\c&HFFFFFF&} Juarez virou vegetariano.
+Dialogue: 1,0:00:32.80,0:00:33.38,K,,0,0,0,,Tio {\c&H28DEFF&}Juarez{\c&HFFFFFF&} virou vegetariano.
+Dialogue: 1,0:00:33.38,0:00:33.89,K,,0,0,0,,Tio Juarez {\c&H28DEFF&}virou{\c&HFFFFFF&} vegetariano.
+Dialogue: 1,0:00:33.89,0:00:34.90,K,,0,0,0,,Tio Juarez virou {\c&H28DEFF&}vegetariano.{\c&HFFFFFF&}
+Dialogue: 1,0:00:35.25,0:00:35.60,K,,0,0,0,,{\c&H28DEFF&}Sem{\c&HFFFFFF&} carne,
+Dialogue: 1,0:00:35.60,0:00:36.16,K,,0,0,0,,Sem {\c&H28DEFF&}carne,{\c&HFFFFFF&}
+Dialogue: 1,0:00:36.16,0:00:36.50,K,,0,0,0,,{\c&H28DEFF&}sem{\c&HFFFFFF&} ponto,
+Dialogue: 1,0:00:36.50,0:00:37.06,K,,0,0,0,,sem {\c&H28DEFF&}ponto,{\c&HFFFFFF&}
+Dialogue: 1,0:00:37.06,0:00:37.41,K,,0,0,0,,{\c&H28DEFF&}sem{\c&HFFFFFF&} noite.
+Dialogue: 1,0:00:37.41,0:00:37.97,K,,0,0,0,,sem {\c&H28DEFF&}noite.{\c&HFFFFFF&}
+Dialogue: 1,0:00:38.32,0:00:38.86,K,,0,0,0,,{\c&H28DEFF&}Corri{\c&HFFFFFF&} pra ver a grelha.
+Dialogue: 1,0:00:38.86,0:00:39.25,K,,0,0,0,,Corri {\c&H28DEFF&}pra{\c&HFFFFFF&} ver a grelha.
+Dialogue: 1,0:00:39.25,0:00:39.64,K,,0,0,0,,Corri pra {\c&H28DEFF&}ver{\c&HFFFFFF&} a grelha.
+Dialogue: 1,0:00:39.64,0:00:39.87,K,,0,0,0,,Corri pra ver {\c&H28DEFF&}a{\c&HFFFFFF&} grelha.
+Dialogue: 1,0:00:39.87,0:00:40.57,K,,0,0,0,,Corri pra ver a {\c&H28DEFF&}grelha.{\c&HFFFFFF&}
+Dialogue: 1,0:00:40.92,0:00:41.20,K,,0,0,0,,{\c&H28DEFF&}Ele{\c&HFFFFFF&} tava assando abobrinha.
+Dialogue: 1,0:00:41.20,0:00:41.53,K,,0,0,0,,Ele {\c&H28DEFF&}tava{\c&HFFFFFF&} assando abobrinha.
+Dialogue: 1,0:00:41.53,0:00:42.03,K,,0,0,0,,Ele tava {\c&H28DEFF&}assando{\c&HFFFFFF&} abobrinha.
+Dialogue: 1,0:00:42.03,0:00:42.70,K,,0,0,0,,Ele tava assando {\c&H28DEFF&}abobrinha.{\c&HFFFFFF&}
+Dialogue: 1,0:00:43.05,0:00:43.26,K,,0,0,0,,{\c&H28DEFF&}E{\c&HFFFFFF&} abobrinha nunca fica no
+Dialogue: 1,0:00:43.26,0:00:44.04,K,,0,0,0,,E {\c&H28DEFF&}abobrinha{\c&HFFFFFF&} nunca fica no
+Dialogue: 1,0:00:44.04,0:00:44.54,K,,0,0,0,,E abobrinha {\c&H28DEFF&}nunca{\c&HFFFFFF&} fica no
+Dialogue: 1,0:00:44.54,0:00:44.96,K,,0,0,0,,E abobrinha nunca {\c&H28DEFF&}fica{\c&HFFFFFF&} no
+Dialogue: 1,0:00:44.96,0:00:45.24,K,,0,0,0,,E abobrinha nunca fica {\c&H28DEFF&}no{\c&HFFFFFF&}
+Dialogue: 1,0:00:45.24,0:00:45.81,K,,0,0,0,,{\c&H28DEFF&}ponto.{\c&HFFFFFF&} Faz três semanas que
+Dialogue: 1,0:00:45.81,0:00:46.16,K,,0,0,0,,ponto. {\c&H28DEFF&}Faz{\c&HFFFFFF&} três semanas que
+Dialogue: 1,0:00:46.16,0:00:46.59,K,,0,0,0,,ponto. Faz {\c&H28DEFF&}três{\c&HFFFFFF&} semanas que
+Dialogue: 1,0:00:46.59,0:00:47.23,K,,0,0,0,,ponto. Faz três {\c&H28DEFF&}semanas{\c&HFFFFFF&} que
+Dialogue: 1,0:00:47.23,0:00:47.58,K,,0,0,0,,ponto. Faz três semanas {\c&H28DEFF&}que{\c&HFFFFFF&}
+Dialogue: 1,0:00:47.58,0:00:47.79,K,,0,0,0,,{\c&H28DEFF&}é{\c&HFFFFFF&} domingo.
+Dialogue: 1,0:00:47.79,0:00:48.50,K,,0,0,0,,é {\c&H28DEFF&}domingo.{\c&HFFFFFF&}
+Dialogue: 1,0:00:48.85,0:00:49.06,K,,0,0,0,,{\c&H28DEFF&}E{\c&HFFFFFF&} na sua família,
+Dialogue: 1,0:00:49.06,0:00:49.35,K,,0,0,0,,E {\c&H28DEFF&}na{\c&HFFFFFF&} sua família,
+Dialogue: 1,0:00:49.35,0:00:49.70,K,,0,0,0,,E na {\c&H28DEFF&}sua{\c&HFFFFFF&} família,
+Dialogue: 1,0:00:49.70,0:00:50.42,K,,0,0,0,,E na sua {\c&H28DEFF&}família,{\c&HFFFFFF&}
+Dialogue: 1,0:00:50.42,0:00:50.63,K,,0,0,0,,{\c&H28DEFF&}o{\c&HFFFFFF&} churrasco acaba que horas?
+Dialogue: 1,0:00:50.63,0:00:51.41,K,,0,0,0,,o {\c&H28DEFF&}churrasco{\c&HFFFFFF&} acaba que horas?
+Dialogue: 1,0:00:51.41,0:00:51.91,K,,0,0,0,,o churrasco {\c&H28DEFF&}acaba{\c&HFFFFFF&} que horas?
+Dialogue: 1,0:00:51.91,0:00:52.27,K,,0,0,0,,o churrasco acaba {\c&H28DEFF&}que{\c&HFFFFFF&} horas?
+Dialogue: 1,0:00:52.27,0:00:52.84,K,,0,0,0,,o churrasco acaba que {\c&H28DEFF&}horas?{\c&HFFFFFF&}
+Dialogue: 1,0:00:52.84,0:00:53.48,K,,0,0,0,,{\c&H28DEFF&}Comenta{\c&HFFFFFF&} aí.
+Dialogue: 1,0:00:53.48,0:00:53.83,K,,0,0,0,,Comenta {\c&H28DEFF&}aí.{\c&HFFFFFF&}

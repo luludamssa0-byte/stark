@@ -1,0 +1,9 @@
+{
+ "cena": 3,
+ "frase": "O aplicativo cobra taxa pra fazer o ônibus aparecer.",
+ "dur_s": 4.4,
+ "quadros": 66,
+ "fps_render": 15,
+ "seg_por_quadro": 1.79,
+ "arquivo": "episodios/EP07/cenas/c03.mp4"
+}

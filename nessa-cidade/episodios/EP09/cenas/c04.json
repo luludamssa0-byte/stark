@@ -1,0 +1,9 @@
+{
+ "cena": 4,
+ "frase": "As lojas de um e noventa e nove fecham em dezembro.",
+ "dur_s": 5.32,
+ "quadros": 80,
+ "fps_render": 15,
+ "seg_por_quadro": 2.2,
+ "arquivo": "episodios/EP09/cenas/c04.mp4"
+}

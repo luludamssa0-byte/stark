@@ -1,0 +1,9 @@
+{
+ "cena": 5,
+ "frase": "Minha tia prometeu parar de fofocar. A promessa ocupa a cozinha.",
+ "dur_s": 5.32,
+ "quadros": 80,
+ "fps_render": 15,
+ "seg_por_quadro": 2.78,
+ "arquivo": "episodios/EP03/cenas/c05.mp4"
+}

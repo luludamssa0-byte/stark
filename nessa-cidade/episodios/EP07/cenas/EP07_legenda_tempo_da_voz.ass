@@ -1,0 +1,126 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H00140F0F,&H64000000,0,0,0,0,100,100,0,0,1,8,2,2,90,90,470,1
+Style: W,Inter ExtraBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.20,0:00:00.57,K,,0,0,0,,{\c&H28DEFF&}Nessa{\c&HFFFFFF&} cidade,
+Dialogue: 1,0:00:00.57,0:00:01.64,K,,0,0,0,,Nessa {\c&H28DEFF&}cidade,{\c&HFFFFFF&}
+Dialogue: 1,0:00:01.64,0:00:01.76,K,,0,0,0,,{\c&H28DEFF&}o{\c&HFFFFFF&} ônibus só aparece quando
+Dialogue: 1,0:00:01.76,0:00:02.29,K,,0,0,0,,o {\c&H28DEFF&}ônibus{\c&HFFFFFF&} só aparece quando
+Dialogue: 1,0:00:02.29,0:00:02.47,K,,0,0,0,,o ônibus {\c&H28DEFF&}só{\c&HFFFFFF&} aparece quando
+Dialogue: 1,0:00:02.47,0:00:03.09,K,,0,0,0,,o ônibus só {\c&H28DEFF&}aparece{\c&HFFFFFF&} quando
+Dialogue: 1,0:00:03.09,0:00:03.42,K,,0,0,0,,o ônibus só aparece {\c&H28DEFF&}quando{\c&HFFFFFF&}
+Dialogue: 1,0:00:03.42,0:00:03.78,K,,0,0,0,,{\c&H28DEFF&}você{\c&HFFFFFF&} desiste e pede um
+Dialogue: 1,0:00:03.78,0:00:04.80,K,,0,0,0,,você {\c&H28DEFF&}desiste{\c&HFFFFFF&} e pede um
+Dialogue: 1,0:00:04.80,0:00:05.12,K,,0,0,0,,você desiste {\c&H28DEFF&}e{\c&HFFFFFF&} pede um
+Dialogue: 1,0:00:05.12,0:00:05.49,K,,0,0,0,,você desiste e {\c&H28DEFF&}pede{\c&HFFFFFF&} um
+Dialogue: 1,0:00:05.49,0:00:05.64,K,,0,0,0,,você desiste e pede {\c&H28DEFF&}um{\c&HFFFFFF&}
+Dialogue: 1,0:00:05.64,0:00:05.89,K,,0,0,0,,{\c&H28DEFF&}carro{\c&HFFFFFF&} de aplicativo.
+Dialogue: 1,0:00:05.89,0:00:06.05,K,,0,0,0,,carro {\c&H28DEFF&}de{\c&HFFFFFF&} aplicativo.
+Dialogue: 1,0:00:06.05,0:00:07.64,K,,0,0,0,,carro de {\c&H28DEFF&}aplicativo.{\c&HFFFFFF&}
+Dialogue: 1,0:00:08.34,0:00:08.44,K,,0,0,0,,{\c&H28DEFF&}Eu{\c&HFFFFFF&} sou o Caio,
+Dialogue: 1,0:00:08.44,0:00:08.60,K,,0,0,0,,Eu {\c&H28DEFF&}sou{\c&HFFFFFF&} o Caio,
+Dialogue: 1,0:00:08.60,0:00:08.72,K,,0,0,0,,Eu sou {\c&H28DEFF&}o{\c&HFFFFFF&} Caio,
+Dialogue: 1,0:00:08.72,0:00:09.48,K,,0,0,0,,Eu sou o {\c&H28DEFF&}Caio,{\c&HFFFFFF&}
+Dialogue: 1,0:00:09.48,0:00:09.88,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} a Dona Cida espera
+Dialogue: 1,0:00:09.88,0:00:09.96,K,,0,0,0,,e {\c&H28DEFF&}a{\c&HFFFFFF&} Dona Cida espera
+Dialogue: 1,0:00:09.96,0:00:10.28,K,,0,0,0,,e a {\c&H28DEFF&}Dona{\c&HFFFFFF&} Cida espera
+Dialogue: 1,0:00:10.28,0:00:10.72,K,,0,0,0,,e a Dona {\c&H28DEFF&}Cida{\c&HFFFFFF&} espera
+Dialogue: 1,0:00:10.72,0:00:11.24,K,,0,0,0,,e a Dona Cida {\c&H28DEFF&}espera{\c&HFFFFFF&}
+Dialogue: 1,0:00:11.24,0:00:11.31,K,,0,0,0,,{\c&H28DEFF&}o{\c&HFFFFFF&} quarenta e sete desde
+Dialogue: 1,0:00:11.31,0:00:11.74,K,,0,0,0,,o {\c&H28DEFF&}quarenta{\c&HFFFFFF&} e sete desde
+Dialogue: 1,0:00:11.74,0:00:11.86,K,,0,0,0,,o quarenta {\c&H28DEFF&}e{\c&HFFFFFF&} sete desde
+Dialogue: 1,0:00:11.86,0:00:12.73,K,,0,0,0,,o quarenta e {\c&H28DEFF&}sete{\c&HFFFFFF&} desde
+Dialogue: 1,0:00:12.73,0:00:13.24,K,,0,0,0,,o quarenta e sete {\c&H28DEFF&}desde{\c&HFFFFFF&}
+Dialogue: 1,0:00:13.24,0:00:13.40,K,,0,0,0,,{\c&H28DEFF&}que{\c&HFFFFFF&} o ponto era de
+Dialogue: 1,0:00:13.40,0:00:13.51,K,,0,0,0,,que {\c&H28DEFF&}o{\c&HFFFFFF&} ponto era de
+Dialogue: 1,0:00:13.51,0:00:13.88,K,,0,0,0,,que o {\c&H28DEFF&}ponto{\c&HFFFFFF&} era de
+Dialogue: 1,0:00:13.88,0:00:14.05,K,,0,0,0,,que o ponto {\c&H28DEFF&}era{\c&HFFFFFF&} de
+Dialogue: 1,0:00:14.05,0:00:14.22,K,,0,0,0,,que o ponto era {\c&H28DEFF&}de{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.22,0:00:15.56,K,,0,0,0,,{\c&H28DEFF&}madeira.{\c&HFFFFFF&}
+Dialogue: 1,0:00:16.01,0:00:16.08,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} aplicativo cobra taxa pra
+Dialogue: 1,0:00:16.08,0:00:16.65,K,,0,0,0,,O {\c&H28DEFF&}aplicativo{\c&HFFFFFF&} cobra taxa pra
+Dialogue: 1,0:00:16.65,0:00:17.08,K,,0,0,0,,O aplicativo {\c&H28DEFF&}cobra{\c&HFFFFFF&} taxa pra
+Dialogue: 1,0:00:17.08,0:00:17.59,K,,0,0,0,,O aplicativo cobra {\c&H28DEFF&}taxa{\c&HFFFFFF&} pra
+Dialogue: 1,0:00:17.59,0:00:17.82,K,,0,0,0,,O aplicativo cobra taxa {\c&H28DEFF&}pra{\c&HFFFFFF&}
+Dialogue: 1,0:00:17.82,0:00:18.13,K,,0,0,0,,{\c&H28DEFF&}fazer{\c&HFFFFFF&} o ônibus aparecer.
+Dialogue: 1,0:00:18.13,0:00:18.21,K,,0,0,0,,fazer {\c&H28DEFF&}o{\c&HFFFFFF&} ônibus aparecer.
+Dialogue: 1,0:00:18.21,0:00:18.54,K,,0,0,0,,fazer o {\c&H28DEFF&}ônibus{\c&HFFFFFF&} aparecer.
+Dialogue: 1,0:00:18.54,0:00:19.77,K,,0,0,0,,fazer o ônibus {\c&H28DEFF&}aparecer.{\c&HFFFFFF&}
+Dialogue: 1,0:00:20.46,0:00:20.69,K,,0,0,0,,{\c&H28DEFF&}Meu{\c&HFFFFFF&} tio pede carro todo
+Dialogue: 1,0:00:20.69,0:00:21.05,K,,0,0,0,,Meu {\c&H28DEFF&}tio{\c&HFFFFFF&} pede carro todo
+Dialogue: 1,0:00:21.05,0:00:21.37,K,,0,0,0,,Meu tio {\c&H28DEFF&}pede{\c&HFFFFFF&} carro todo
+Dialogue: 1,0:00:21.37,0:00:21.88,K,,0,0,0,,Meu tio pede {\c&H28DEFF&}carro{\c&HFFFFFF&} todo
+Dialogue: 1,0:00:21.88,0:00:22.45,K,,0,0,0,,Meu tio pede carro {\c&H28DEFF&}todo{\c&HFFFFFF&}
+Dialogue: 1,0:00:22.45,0:00:23.05,K,,0,0,0,,{\c&H28DEFF&}dia{\c&HFFFFFF&} só pra cancelar e
+Dialogue: 1,0:00:23.05,0:00:23.57,K,,0,0,0,,dia {\c&H28DEFF&}só{\c&HFFFFFF&} pra cancelar e
+Dialogue: 1,0:00:23.57,0:00:23.77,K,,0,0,0,,dia só {\c&H28DEFF&}pra{\c&HFFFFFF&} cancelar e
+Dialogue: 1,0:00:23.77,0:00:24.45,K,,0,0,0,,dia só pra {\c&H28DEFF&}cancelar{\c&HFFFFFF&} e
+Dialogue: 1,0:00:24.45,0:00:24.53,K,,0,0,0,,dia só pra cancelar {\c&H28DEFF&}e{\c&HFFFFFF&}
+Dialogue: 1,0:00:24.53,0:00:24.85,K,,0,0,0,,{\c&H28DEFF&}pegar{\c&HFFFFFF&} o busão.
+Dialogue: 1,0:00:24.85,0:00:24.95,K,,0,0,0,,pegar {\c&H28DEFF&}o{\c&HFFFFFF&} busão.
+Dialogue: 1,0:00:24.95,0:00:26.43,K,,0,0,0,,pegar o {\c&H28DEFF&}busão.{\c&HFFFFFF&}
+Dialogue: 1,0:00:26.98,0:00:27.03,K,,0,0,0,,{\c&H28DEFF&}A{\c&HFFFFFF&} prefeitura contratou um moço
+Dialogue: 1,0:00:27.01,0:00:27.51,K,,0,0,0,,A {\c&H28DEFF&}prefeitura{\c&HFFFFFF&} contratou um moço
+Dialogue: 1,0:00:27.51,0:00:28.03,K,,0,0,0,,A prefeitura {\c&H28DEFF&}contratou{\c&HFFFFFF&} um moço
+Dialogue: 1,0:00:28.03,0:00:28.17,K,,0,0,0,,A prefeitura contratou {\c&H28DEFF&}um{\c&HFFFFFF&} moço
+Dialogue: 1,0:00:28.17,0:00:28.67,K,,0,0,0,,A prefeitura contratou um {\c&H28DEFF&}moço{\c&HFFFFFF&}
+Dialogue: 1,0:00:28.67,0:00:28.95,K,,0,0,0,,{\c&H28DEFF&}só{\c&HFFFFFF&} pra abrir o aplicativo
+Dialogue: 1,0:00:28.95,0:00:29.19,K,,0,0,0,,só {\c&H28DEFF&}pra{\c&HFFFFFF&} abrir o aplicativo
+Dialogue: 1,0:00:29.19,0:00:29.57,K,,0,0,0,,só pra {\c&H28DEFF&}abrir{\c&HFFFFFF&} o aplicativo
+Dialogue: 1,0:00:29.57,0:00:29.65,K,,0,0,0,,só pra abrir {\c&H28DEFF&}o{\c&HFFFFFF&} aplicativo
+Dialogue: 1,0:00:29.65,0:00:30.30,K,,0,0,0,,só pra abrir o {\c&H28DEFF&}aplicativo{\c&HFFFFFF&}
+Dialogue: 1,0:00:30.30,0:00:30.49,K,,0,0,0,,{\c&H28DEFF&}no{\c&HFFFFFF&} ponto.
+Dialogue: 1,0:00:30.49,0:00:31.85,K,,0,0,0,,no {\c&H28DEFF&}ponto.{\c&HFFFFFF&}
+Dialogue: 1,0:00:32.30,0:00:32.45,K,,0,0,0,,{\c&H28DEFF&}Até{\c&HFFFFFF&} que um dia o
+Dialogue: 1,0:00:32.45,0:00:32.60,K,,0,0,0,,Até {\c&H28DEFF&}que{\c&HFFFFFF&} um dia o
+Dialogue: 1,0:00:32.60,0:00:32.75,K,,0,0,0,,Até que {\c&H28DEFF&}um{\c&HFFFFFF&} dia o
+Dialogue: 1,0:00:32.75,0:00:33.33,K,,0,0,0,,Até que um {\c&H28DEFF&}dia{\c&HFFFFFF&} o
+Dialogue: 1,0:00:33.33,0:00:33.66,K,,0,0,0,,Até que um dia {\c&H28DEFF&}o{\c&HFFFFFF&}
+Dialogue: 1,0:00:33.66,0:00:34.70,K,,0,0,0,,{\c&H28DEFF&}aplicativo{\c&HFFFFFF&} saiu do ar.
+Dialogue: 1,0:00:34.70,0:00:35.21,K,,0,0,0,,aplicativo {\c&H28DEFF&}saiu{\c&HFFFFFF&} do ar.
+Dialogue: 1,0:00:35.21,0:00:35.45,K,,0,0,0,,aplicativo saiu {\c&H28DEFF&}do{\c&HFFFFFF&} ar.
+Dialogue: 1,0:00:35.45,0:00:36.25,K,,0,0,0,,aplicativo saiu do {\c&H28DEFF&}ar.{\c&HFFFFFF&}
+Dialogue: 1,0:00:37.00,0:00:37.10,K,,0,0,0,,{\c&H28DEFF&}Sem{\c&HFFFFFF&} aplicativo,
+Dialogue: 1,0:00:37.10,0:00:38.17,K,,0,0,0,,Sem {\c&H28DEFF&}aplicativo,{\c&HFFFFFF&}
+Dialogue: 1,0:00:38.17,0:00:38.87,K,,0,0,0,,{\c&H28DEFF&}ninguém{\c&HFFFFFF&} conseguia desistir.
+Dialogue: 1,0:00:38.87,0:00:39.49,K,,0,0,0,,ninguém {\c&H28DEFF&}conseguia{\c&HFFFFFF&} desistir.
+Dialogue: 1,0:00:39.49,0:00:40.65,K,,0,0,0,,ninguém conseguia {\c&H28DEFF&}desistir.{\c&HFFFFFF&}
+Dialogue: 1,0:00:41.28,0:00:41.33,K,,0,0,0,,{\c&H28DEFF&}A{\c&HFFFFFF&} Dona Cida tirou da
+Dialogue: 1,0:00:41.33,0:00:41.65,K,,0,0,0,,A {\c&H28DEFF&}Dona{\c&HFFFFFF&} Cida tirou da
+Dialogue: 1,0:00:41.65,0:00:42.07,K,,0,0,0,,A Dona {\c&H28DEFF&}Cida{\c&HFFFFFF&} tirou da
+Dialogue: 1,0:00:42.07,0:00:42.38,K,,0,0,0,,A Dona Cida {\c&H28DEFF&}tirou{\c&HFFFFFF&} da
+Dialogue: 1,0:00:42.38,0:00:42.57,K,,0,0,0,,A Dona Cida tirou {\c&H28DEFF&}da{\c&HFFFFFF&}
+Dialogue: 1,0:00:42.57,0:00:43.00,K,,0,0,0,,{\c&H28DEFF&}bolsa{\c&HFFFFFF&} um orelhão e ligou
+Dialogue: 1,0:00:43.00,0:00:43.13,K,,0,0,0,,bolsa {\c&H28DEFF&}um{\c&HFFFFFF&} orelhão e ligou
+Dialogue: 1,0:00:43.13,0:00:43.89,K,,0,0,0,,bolsa um {\c&H28DEFF&}orelhão{\c&HFFFFFF&} e ligou
+Dialogue: 1,0:00:43.89,0:00:44.21,K,,0,0,0,,bolsa um orelhão {\c&H28DEFF&}e{\c&HFFFFFF&} ligou
+Dialogue: 1,0:00:44.21,0:00:44.45,K,,0,0,0,,bolsa um orelhão e {\c&H28DEFF&}ligou{\c&HFFFFFF&}
+Dialogue: 1,0:00:44.45,0:00:44.68,K,,0,0,0,,{\c&H28DEFF&}pro{\c&HFFFFFF&} táxi.
+Dialogue: 1,0:00:44.68,0:00:45.65,K,,0,0,0,,pro {\c&H28DEFF&}táxi.{\c&HFFFFFF&}
+Dialogue: 1,0:00:46.33,0:00:46.86,K,,0,0,0,,{\c&H28DEFF&}Chegaram{\c&HFFFFFF&} trinta ônibus de uma
+Dialogue: 1,0:00:46.86,0:00:47.57,K,,0,0,0,,Chegaram {\c&H28DEFF&}trinta{\c&HFFFFFF&} ônibus de uma
+Dialogue: 1,0:00:47.57,0:00:48.04,K,,0,0,0,,Chegaram trinta {\c&H28DEFF&}ônibus{\c&HFFFFFF&} de uma
+Dialogue: 1,0:00:48.04,0:00:48.15,K,,0,0,0,,Chegaram trinta ônibus {\c&H28DEFF&}de{\c&HFFFFFF&} uma
+Dialogue: 1,0:00:48.15,0:00:48.45,K,,0,0,0,,Chegaram trinta ônibus de {\c&H28DEFF&}uma{\c&HFFFFFF&}
+Dialogue: 1,0:00:48.45,0:00:49.33,K,,0,0,0,,{\c&H28DEFF&}vez.{\c&HFFFFFF&} Nenhum parou.
+Dialogue: 1,0:00:49.33,0:00:50.15,K,,0,0,0,,vez. {\c&H28DEFF&}Nenhum{\c&HFFFFFF&} parou.
+Dialogue: 1,0:00:50.15,0:00:51.17,K,,0,0,0,,vez. Nenhum {\c&H28DEFF&}parou.{\c&HFFFFFF&}
+Dialogue: 1,0:00:51.92,0:00:51.98,K,,0,0,0,,{\c&H28DEFF&}E{\c&HFFFFFF&} na sua cidade,
+Dialogue: 1,0:00:51.98,0:00:52.13,K,,0,0,0,,E {\c&H28DEFF&}na{\c&HFFFFFF&} sua cidade,
+Dialogue: 1,0:00:52.13,0:00:52.33,K,,0,0,0,,E na {\c&H28DEFF&}sua{\c&HFFFFFF&} cidade,
+Dialogue: 1,0:00:52.33,0:00:52.97,K,,0,0,0,,E na sua {\c&H28DEFF&}cidade,{\c&HFFFFFF&}
+Dialogue: 1,0:00:52.97,0:00:53.36,K,,0,0,0,,{\c&H28DEFF&}qual{\c&HFFFFFF&} linha nunca passa?
+Dialogue: 1,0:00:53.36,0:00:53.78,K,,0,0,0,,qual {\c&H28DEFF&}linha{\c&HFFFFFF&} nunca passa?
+Dialogue: 1,0:00:53.78,0:00:54.33,K,,0,0,0,,qual linha {\c&H28DEFF&}nunca{\c&HFFFFFF&} passa?
+Dialogue: 1,0:00:54.33,0:00:55.01,K,,0,0,0,,qual linha nunca {\c&H28DEFF&}passa?{\c&HFFFFFF&}
+Dialogue: 1,0:00:55.01,0:00:55.89,K,,0,0,0,,{\c&H28DEFF&}Comenta{\c&HFFFFFF&} aí.
+Dialogue: 1,0:00:55.89,0:00:56.16,K,,0,0,0,,Comenta {\c&H28DEFF&}aí.{\c&HFFFFFF&}

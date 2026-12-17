@@ -1,0 +1,129 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H00140F0F,&H64000000,0,0,0,0,100,100,0,0,1,8,2,2,90,90,470,1
+Style: W,Inter ExtraBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:56.33,W,,0,0,0,,PRÉVIA SEM VOZ
+Dialogue: 1,0:00:00.05,0:00:00.52,K,,0,0,0,,{\c&H28DEFF&}Nessa{\c&HFFFFFF&} cidade,
+Dialogue: 1,0:00:00.52,0:00:01.13,K,,0,0,0,,Nessa {\c&H28DEFF&}cidade,{\c&HFFFFFF&}
+Dialogue: 1,0:00:01.13,0:00:01.33,K,,0,0,0,,{\c&H28DEFF&}o{\c&HFFFFFF&} entregador só toca a
+Dialogue: 1,0:00:01.33,0:00:02.13,K,,0,0,0,,o {\c&H28DEFF&}entregador{\c&HFFFFFF&} só toca a
+Dialogue: 1,0:00:02.13,0:00:02.40,K,,0,0,0,,o entregador {\c&H28DEFF&}só{\c&HFFFFFF&} toca a
+Dialogue: 1,0:00:02.40,0:00:02.81,K,,0,0,0,,o entregador só {\c&H28DEFF&}toca{\c&HFFFFFF&} a
+Dialogue: 1,0:00:02.81,0:00:03.01,K,,0,0,0,,o entregador só toca {\c&H28DEFF&}a{\c&HFFFFFF&}
+Dialogue: 1,0:00:03.01,0:00:03.75,K,,0,0,0,,{\c&H28DEFF&}campainha{\c&HFFFFFF&} quando você entra no
+Dialogue: 1,0:00:03.75,0:00:04.29,K,,0,0,0,,campainha {\c&H28DEFF&}quando{\c&HFFFFFF&} você entra no
+Dialogue: 1,0:00:04.29,0:00:04.69,K,,0,0,0,,campainha quando {\c&H28DEFF&}você{\c&HFFFFFF&} entra no
+Dialogue: 1,0:00:04.69,0:00:05.16,K,,0,0,0,,campainha quando você {\c&H28DEFF&}entra{\c&HFFFFFF&} no
+Dialogue: 1,0:00:05.16,0:00:05.43,K,,0,0,0,,campainha quando você entra {\c&H28DEFF&}no{\c&HFFFFFF&}
+Dialogue: 1,0:00:05.43,0:00:05.97,K,,0,0,0,,{\c&H28DEFF&}banho.{\c&HFFFFFF&}
+Dialogue: 1,0:00:06.32,0:00:06.65,K,,0,0,0,,{\c&H28DEFF&}Eu{\c&HFFFFFF&} sou o Caio,
+Dialogue: 1,0:00:06.65,0:00:07.07,K,,0,0,0,,Eu {\c&H28DEFF&}sou{\c&HFFFFFF&} o Caio,
+Dialogue: 1,0:00:07.07,0:00:07.32,K,,0,0,0,,Eu sou {\c&H28DEFF&}o{\c&HFFFFFF&} Caio,
+Dialogue: 1,0:00:07.32,0:00:07.90,K,,0,0,0,,Eu sou o {\c&H28DEFF&}Caio,{\c&HFFFFFF&}
+Dialogue: 1,0:00:07.90,0:00:08.15,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} o Seu Ademir entrega
+Dialogue: 1,0:00:08.15,0:00:08.40,K,,0,0,0,,e {\c&H28DEFF&}o{\c&HFFFFFF&} Seu Ademir entrega
+Dialogue: 1,0:00:08.40,0:00:08.82,K,,0,0,0,,e o {\c&H28DEFF&}Seu{\c&HFFFFFF&} Ademir entrega
+Dialogue: 1,0:00:08.82,0:00:09.48,K,,0,0,0,,e o Seu {\c&H28DEFF&}Ademir{\c&HFFFFFF&} entrega
+Dialogue: 1,0:00:09.48,0:00:10.23,K,,0,0,0,,e o Seu Ademir {\c&H28DEFF&}entrega{\c&HFFFFFF&}
+Dialogue: 1,0:00:10.23,0:00:10.73,K,,0,0,0,,{\c&H28DEFF&}tudo{\c&HFFFFFF&} no meu bairro.
+Dialogue: 1,0:00:10.73,0:00:11.07,K,,0,0,0,,tudo {\c&H28DEFF&}no{\c&HFFFFFF&} meu bairro.
+Dialogue: 1,0:00:11.07,0:00:11.48,K,,0,0,0,,tudo no {\c&H28DEFF&}meu{\c&HFFFFFF&} bairro.
+Dialogue: 1,0:00:11.48,0:00:12.23,K,,0,0,0,,tudo no meu {\c&H28DEFF&}bairro.{\c&HFFFFFF&}
+Dialogue: 1,0:00:12.58,0:00:12.82,K,,0,0,0,,{\c&H28DEFF&}É{\c&HFFFFFF&} só a água esquentar
+Dialogue: 1,0:00:12.82,0:00:13.13,K,,0,0,0,,É {\c&H28DEFF&}só{\c&HFFFFFF&} a água esquentar
+Dialogue: 1,0:00:13.13,0:00:13.36,K,,0,0,0,,É só {\c&H28DEFF&}a{\c&HFFFFFF&} água esquentar
+Dialogue: 1,0:00:13.36,0:00:13.83,K,,0,0,0,,É só a {\c&H28DEFF&}água{\c&HFFFFFF&} esquentar
+Dialogue: 1,0:00:13.83,0:00:14.68,K,,0,0,0,,É só a água {\c&H28DEFF&}esquentar{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.68,0:00:15.07,K,,0,0,0,,{\c&H28DEFF&}que{\c&HFFFFFF&} ele aparece.
+Dialogue: 1,0:00:15.07,0:00:15.46,K,,0,0,0,,que {\c&H28DEFF&}ele{\c&HFFFFFF&} aparece.
+Dialogue: 1,0:00:15.46,0:00:16.23,K,,0,0,0,,que ele {\c&H28DEFF&}aparece.{\c&HFFFFFF&}
+Dialogue: 1,0:00:16.58,0:00:17.13,K,,0,0,0,,{\c&H28DEFF&}Toalha{\c&HFFFFFF&} agora vale mais que
+Dialogue: 1,0:00:17.13,0:00:17.60,K,,0,0,0,,Toalha {\c&H28DEFF&}agora{\c&HFFFFFF&} vale mais que
+Dialogue: 1,0:00:17.60,0:00:18.01,K,,0,0,0,,Toalha agora {\c&H28DEFF&}vale{\c&HFFFFFF&} mais que
+Dialogue: 1,0:00:18.01,0:00:18.42,K,,0,0,0,,Toalha agora vale {\c&H28DEFF&}mais{\c&HFFFFFF&} que
+Dialogue: 1,0:00:18.42,0:00:18.76,K,,0,0,0,,Toalha agora vale mais {\c&H28DEFF&}que{\c&HFFFFFF&}
+Dialogue: 1,0:00:18.76,0:00:19.30,K,,0,0,0,,{\c&H28DEFF&}dólar.{\c&HFFFFFF&}
+Dialogue: 1,0:00:19.65,0:00:20.12,K,,0,0,0,,{\c&H28DEFF&}Minha{\c&HFFFFFF&} irmã tá esperando um
+Dialogue: 1,0:00:20.12,0:00:20.52,K,,0,0,0,,Minha {\c&H28DEFF&}irmã{\c&HFFFFFF&} tá esperando um
+Dialogue: 1,0:00:20.52,0:00:20.79,K,,0,0,0,,Minha irmã {\c&H28DEFF&}tá{\c&HFFFFFF&} esperando um
+Dialogue: 1,0:00:20.79,0:00:21.53,K,,0,0,0,,Minha irmã tá {\c&H28DEFF&}esperando{\c&HFFFFFF&} um
+Dialogue: 1,0:00:21.53,0:00:21.80,K,,0,0,0,,Minha irmã tá esperando {\c&H28DEFF&}um{\c&HFFFFFF&}
+Dialogue: 1,0:00:21.80,0:00:22.41,K,,0,0,0,,{\c&H28DEFF&}celular{\c&HFFFFFF&} e já tá enrugada
+Dialogue: 1,0:00:22.41,0:00:22.61,K,,0,0,0,,celular {\c&H28DEFF&}e{\c&HFFFFFF&} já tá enrugada
+Dialogue: 1,0:00:22.61,0:00:22.88,K,,0,0,0,,celular e {\c&H28DEFF&}já{\c&HFFFFFF&} tá enrugada
+Dialogue: 1,0:00:22.88,0:00:23.15,K,,0,0,0,,celular e já {\c&H28DEFF&}tá{\c&HFFFFFF&} enrugada
+Dialogue: 1,0:00:23.15,0:00:23.82,K,,0,0,0,,celular e já tá {\c&H28DEFF&}enrugada{\c&HFFFFFF&}
+Dialogue: 1,0:00:23.82,0:00:24.29,K,,0,0,0,,{\c&H28DEFF&}igual{\c&HFFFFFF&} uva-passa.
+Dialogue: 1,0:00:24.29,0:00:25.10,K,,0,0,0,,igual {\c&H28DEFF&}uva-passa.{\c&HFFFFFF&}
+Dialogue: 1,0:00:25.45,0:00:25.69,K,,0,0,0,,{\c&H28DEFF&}Na{\c&HFFFFFF&} Black Friday,
+Dialogue: 1,0:00:25.69,0:00:26.11,K,,0,0,0,,Na {\c&H28DEFF&}Black{\c&HFFFFFF&} Friday,
+Dialogue: 1,0:00:26.11,0:00:26.66,K,,0,0,0,,Na Black {\c&H28DEFF&}Friday,{\c&HFFFFFF&}
+Dialogue: 1,0:00:26.66,0:00:26.84,K,,0,0,0,,{\c&H28DEFF&}a{\c&HFFFFFF&} companhia de água decretou
+Dialogue: 1,0:00:26.84,0:00:27.51,K,,0,0,0,,a {\c&H28DEFF&}companhia{\c&HFFFFFF&} de água decretou
+Dialogue: 1,0:00:27.51,0:00:27.75,K,,0,0,0,,a companhia {\c&H28DEFF&}de{\c&HFFFFFF&} água decretou
+Dialogue: 1,0:00:27.75,0:00:28.11,K,,0,0,0,,a companhia de {\c&H28DEFF&}água{\c&HFFFFFF&} decretou
+Dialogue: 1,0:00:28.11,0:00:28.71,K,,0,0,0,,a companhia de água {\c&H28DEFF&}decretou{\c&HFFFFFF&}
+Dialogue: 1,0:00:28.71,0:00:29.50,K,,0,0,0,,{\c&H28DEFF&}emergência.{\c&HFFFFFF&}
+Dialogue: 1,0:00:29.85,0:00:30.21,K,,0,0,0,,{\c&H28DEFF&}Até{\c&HFFFFFF&} que um dia o
+Dialogue: 1,0:00:30.21,0:00:30.57,K,,0,0,0,,Até {\c&H28DEFF&}que{\c&HFFFFFF&} um dia o
+Dialogue: 1,0:00:30.57,0:00:30.85,K,,0,0,0,,Até que {\c&H28DEFF&}um{\c&HFFFFFF&} dia o
+Dialogue: 1,0:00:30.85,0:00:31.21,K,,0,0,0,,Até que um {\c&H28DEFF&}dia{\c&HFFFFFF&} o
+Dialogue: 1,0:00:31.21,0:00:31.43,K,,0,0,0,,Até que um dia {\c&H28DEFF&}o{\c&HFFFFFF&}
+Dialogue: 1,0:00:31.43,0:00:32.14,K,,0,0,0,,{\c&H28DEFF&}chuveiro{\c&HFFFFFF&} do bairro inteiro queimou.
+Dialogue: 1,0:00:32.14,0:00:32.43,K,,0,0,0,,chuveiro {\c&H28DEFF&}do{\c&HFFFFFF&} bairro inteiro queimou.
+Dialogue: 1,0:00:32.43,0:00:33.00,K,,0,0,0,,chuveiro do {\c&H28DEFF&}bairro{\c&HFFFFFF&} inteiro queimou.
+Dialogue: 1,0:00:33.00,0:00:33.65,K,,0,0,0,,chuveiro do bairro {\c&H28DEFF&}inteiro{\c&HFFFFFF&} queimou.
+Dialogue: 1,0:00:33.65,0:00:34.37,K,,0,0,0,,chuveiro do bairro inteiro {\c&H28DEFF&}queimou.{\c&HFFFFFF&}
+Dialogue: 1,0:00:34.72,0:00:35.21,K,,0,0,0,,{\c&H28DEFF&}Ninguém{\c&HFFFFFF&} tomava banho,
+Dialogue: 1,0:00:35.21,0:00:35.64,K,,0,0,0,,Ninguém {\c&H28DEFF&}tomava{\c&HFFFFFF&} banho,
+Dialogue: 1,0:00:35.64,0:00:36.08,K,,0,0,0,,Ninguém tomava {\c&H28DEFF&}banho,{\c&HFFFFFF&}
+Dialogue: 1,0:00:36.08,0:00:36.56,K,,0,0,0,,{\c&H28DEFF&}ninguém{\c&HFFFFFF&} recebia nada.
+Dialogue: 1,0:00:36.56,0:00:37.05,K,,0,0,0,,ninguém {\c&H28DEFF&}recebia{\c&HFFFFFF&} nada.
+Dialogue: 1,0:00:37.05,0:00:37.43,K,,0,0,0,,ninguém recebia {\c&H28DEFF&}nada.{\c&HFFFFFF&}
+Dialogue: 1,0:00:37.78,0:00:38.00,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} Seu Ademir ficou parado
+Dialogue: 1,0:00:38.00,0:00:38.36,K,,0,0,0,,O {\c&H28DEFF&}Seu{\c&HFFFFFF&} Ademir ficou parado
+Dialogue: 1,0:00:38.36,0:00:38.93,K,,0,0,0,,O Seu {\c&H28DEFF&}Ademir{\c&HFFFFFF&} ficou parado
+Dialogue: 1,0:00:38.93,0:00:39.43,K,,0,0,0,,O Seu Ademir {\c&H28DEFF&}ficou{\c&HFFFFFF&} parado
+Dialogue: 1,0:00:39.43,0:00:40.01,K,,0,0,0,,O Seu Ademir ficou {\c&H28DEFF&}parado{\c&HFFFFFF&}
+Dialogue: 1,0:00:40.01,0:00:40.29,K,,0,0,0,,{\c&H28DEFF&}na{\c&HFFFFFF&} esquina com cem caixas.
+Dialogue: 1,0:00:40.29,0:00:40.94,K,,0,0,0,,na {\c&H28DEFF&}esquina{\c&HFFFFFF&} com cem caixas.
+Dialogue: 1,0:00:40.94,0:00:41.30,K,,0,0,0,,na esquina {\c&H28DEFF&}com{\c&HFFFFFF&} cem caixas.
+Dialogue: 1,0:00:41.30,0:00:41.65,K,,0,0,0,,na esquina com {\c&H28DEFF&}cem{\c&HFFFFFF&} caixas.
+Dialogue: 1,0:00:41.65,0:00:42.30,K,,0,0,0,,na esquina com cem {\c&H28DEFF&}caixas.{\c&HFFFFFF&}
+Dialogue: 1,0:00:42.65,0:00:42.95,K,,0,0,0,,{\c&H28DEFF&}Aí{\c&HFFFFFF&} ele mesmo foi tomar
+Dialogue: 1,0:00:42.95,0:00:43.33,K,,0,0,0,,Aí {\c&H28DEFF&}ele{\c&HFFFFFF&} mesmo foi tomar
+Dialogue: 1,0:00:43.33,0:00:43.86,K,,0,0,0,,Aí ele {\c&H28DEFF&}mesmo{\c&HFFFFFF&} foi tomar
+Dialogue: 1,0:00:43.86,0:00:44.23,K,,0,0,0,,Aí ele mesmo {\c&H28DEFF&}foi{\c&HFFFFFF&} tomar
+Dialogue: 1,0:00:44.23,0:00:44.76,K,,0,0,0,,Aí ele mesmo foi {\c&H28DEFF&}tomar{\c&HFFFFFF&}
+Dialogue: 1,0:00:44.76,0:00:45.37,K,,0,0,0,,{\c&H28DEFF&}banho.{\c&HFFFFFF&}
+Dialogue: 1,0:00:45.72,0:00:45.92,K,,0,0,0,,{\c&H28DEFF&}E{\c&HFFFFFF&} todas as campainhas da
+Dialogue: 1,0:00:45.92,0:00:46.40,K,,0,0,0,,E {\c&H28DEFF&}todas{\c&HFFFFFF&} as campainhas da
+Dialogue: 1,0:00:46.40,0:00:46.67,K,,0,0,0,,E todas {\c&H28DEFF&}as{\c&HFFFFFF&} campainhas da
+Dialogue: 1,0:00:46.67,0:00:47.50,K,,0,0,0,,E todas as {\c&H28DEFF&}campainhas{\c&HFFFFFF&} da
+Dialogue: 1,0:00:47.50,0:00:47.77,K,,0,0,0,,E todas as campainhas {\c&H28DEFF&}da{\c&HFFFFFF&}
+Dialogue: 1,0:00:47.77,0:00:48.32,K,,0,0,0,,{\c&H28DEFF&}cidade{\c&HFFFFFF&} tocaram ao mesmo tempo.
+Dialogue: 1,0:00:48.32,0:00:48.93,K,,0,0,0,,cidade {\c&H28DEFF&}tocaram{\c&HFFFFFF&} ao mesmo tempo.
+Dialogue: 1,0:00:48.93,0:00:49.21,K,,0,0,0,,cidade tocaram {\c&H28DEFF&}ao{\c&HFFFFFF&} mesmo tempo.
+Dialogue: 1,0:00:49.21,0:00:49.69,K,,0,0,0,,cidade tocaram ao {\c&H28DEFF&}mesmo{\c&HFFFFFF&} tempo.
+Dialogue: 1,0:00:49.69,0:00:50.23,K,,0,0,0,,cidade tocaram ao mesmo {\c&H28DEFF&}tempo.{\c&HFFFFFF&}
+Dialogue: 1,0:00:50.58,0:00:50.87,K,,0,0,0,,{\c&H28DEFF&}Na{\c&HFFFFFF&} sua casa,
+Dialogue: 1,0:00:50.87,0:00:51.24,K,,0,0,0,,Na {\c&H28DEFF&}sua{\c&HFFFFFF&} casa,
+Dialogue: 1,0:00:51.24,0:00:51.75,K,,0,0,0,,Na sua {\c&H28DEFF&}casa,{\c&HFFFFFF&}
+Dialogue: 1,0:00:51.75,0:00:51.96,K,,0,0,0,,{\c&H28DEFF&}a{\c&HFFFFFF&} encomenda chega em que
+Dialogue: 1,0:00:51.96,0:00:52.76,K,,0,0,0,,a {\c&H28DEFF&}encomenda{\c&HFFFFFF&} chega em que
+Dialogue: 1,0:00:52.76,0:00:53.27,K,,0,0,0,,a encomenda {\c&H28DEFF&}chega{\c&HFFFFFF&} em que
+Dialogue: 1,0:00:53.27,0:00:53.56,K,,0,0,0,,a encomenda chega {\c&H28DEFF&}em{\c&HFFFFFF&} que
+Dialogue: 1,0:00:53.56,0:00:53.93,K,,0,0,0,,a encomenda chega em {\c&H28DEFF&}que{\c&HFFFFFF&}
+Dialogue: 1,0:00:53.93,0:00:54.36,K,,0,0,0,,{\c&H28DEFF&}hora{\c&HFFFFFF&} errada?
+Dialogue: 1,0:00:54.36,0:00:55.02,K,,0,0,0,,hora {\c&H28DEFF&}errada?{\c&HFFFFFF&}
+Dialogue: 1,0:00:55.02,0:00:55.67,K,,0,0,0,,{\c&H28DEFF&}Comenta{\c&HFFFFFF&} aí.
+Dialogue: 1,0:00:55.67,0:00:56.03,K,,0,0,0,,Comenta {\c&H28DEFF&}aí.{\c&HFFFFFF&}

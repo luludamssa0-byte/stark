@@ -1,0 +1,84 @@
+{
+ "ep": "EP01",
+ "canal": "c2",
+ "fps": 30,
+ "cenas": [
+  {
+   "n": 1,
+   "quadros": 77,
+   "ok": true,
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 8,
+    "margem_v": 390,
+    "cobre_pct": 0.0
+   }
+  },
+  {
+   "n": 2,
+   "quadros": 194,
+   "ok": true,
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 2,
+    "margem_v": 430,
+    "cobre_pct": 0.0
+   }
+  },
+  {
+   "n": 3,
+   "quadros": 154,
+   "ok": true,
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 8,
+    "margem_v": 390,
+    "cobre_pct": 0.0
+   }
+  },
+  {
+   "n": 4,
+   "quadros": 155,
+   "ok": true,
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 2,
+    "margem_v": 430,
+    "cobre_pct": 0.0
+   }
+  },
+  {
+   "n": 5,
+   "quadros": 174,
+   "ok": true,
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 2,
+    "margem_v": 430,
+    "cobre_pct": 0.115
+   }
+  },
+  {
+   "n": 6,
+   "quadros": 79,
+   "ok": true,
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 2,
+    "margem_v": 560,
+    "cobre_pct": 1.0
+   }
+  },
+  {
+   "n": 7,
+   "quadros": 222,
+   "ok": true,
+   "problemas": [],
+   "legenda": {
+    "alinhamento": 8,
+    "margem_v": 390,
+    "cobre_pct": 0.0
+   }
+  }
+ ]
+}

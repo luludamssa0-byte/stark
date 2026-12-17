@@ -1,0 +1,141 @@
+{
+  "id": "c2",
+  "numero": 2,
+  "slug": "canal-2-a-definir",
+  "nome": "Terra Roxa (governança do Luigi)",
+  "situacao": "ativo",
+  "apelidos": [
+    "c2",
+    "2",
+    "canal2",
+    "canal-2",
+    "casa",
+    "governanca",
+    "governança",
+    "ribeirao",
+    "ribeirão",
+    "luigi",
+    "terra-roxa",
+    "terraroxa",
+    "terra roxa"
+  ],
+  "descricao": "Canal de vendas da empresa de governança (cuidado e limpeza de casa) do Luigi. Nome do canal: Terra Roxa. Problemas de casa do dia a dia (escorpião, dengue, cupim, poeira vermelha, cinza de queimada). Ribeirão nunca pelo nome nas falas e textos; a cidade só de modo indireto ('aqui', 'a cidade', terra vermelha, seca longa) (Lulu, 16/12/2026: \"o nome continua com Terra Roxa; o resto não especifica diretamente Ribeirão, apenas de modo indireto\"). Foco no 'como' (técnica e produto). Michele é a responsável técnica e revisa antes de gravar.",
+  "fonte": "mensagem da Lulu (outra sessão, 16/12/2026) e doc 'Canal 2: nicho, temas e roteiros para Ribeirão Preto' (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6)",
+  "formato": {
+    "tipo": "curto-vertical em 3D low poly (o mesmo motor dos outros canais); um problema por vídeo; texto na tela por passo",
+    "duracao_max_s": 60,
+    "resolucao": "[FALTA: não informada; vertical]",
+    "plataformas": [
+      "youtube",
+      "instagram",
+      "tiktok"
+    ],
+    "idioma": "pt-BR",
+    "cadencia": "[FALTA]",
+    "fonte_plataformas": "Lulu, 16/12/2026 13:09 UTC (corrigiu: YouTube também)"
+  },
+  "caminhos": {
+    "biblia": "canais/canal-2-a-definir/biblia.md",
+    "episodios": "canais/canal-2-a-definir/episodios",
+    "quadro": "canais/canal-2-a-definir/quadro.json",
+    "mural": "canais/canal-2-a-definir/mural.md",
+    "memoria_papel": "canais/canal-2-a-definir/memoria/{papel}.md",
+    "regras_papel": "canais/canal-2-a-definir/agentes/{papel}.md",
+    "skill_roteiro": null,
+    "serie": null
+  },
+  "regua": {
+    "palavras_por_s": null,
+    "gancho_max_palavras": null,
+    "total_min": null,
+    "total_max": null,
+    "total_teto": null,
+    "falas_max": null,
+    "media_pal_fala": null,
+    "fala_longa": null,
+    "segunda_fala_max": null,
+    "abertura": null,
+    "loop": false,
+    "duracao_max_s": 60,
+    "gancho_max_s": 3,
+    "cta_falado_proibido": false,
+    "cta_tela_obrigatorio": false,
+    "exige_texto_tela": true,
+    "fim_deve_conter": [
+      "salva",
+      "segue",
+      "seguir",
+      "salvar",
+      "checklist"
+    ],
+    "muletas": {},
+    "reacoes": [],
+    "desfecho_proibido_inicio": [],
+    "tags_molde": null,
+    "ganchos_candidatos_min": null,
+    "exige_referencias": false,
+    "exige_fatos_com_fonte": true,
+    "fatos_exigem_ano": true,
+    "exige_continuidade": false,
+    "alertas": {
+      "mistur": "mistura de produtos: só se não for perigosa (regra do canal)",
+      "cura": "promessa de saúde é proibida",
+      "garant": "promessa",
+      "100%": "promessa",
+      "elimina": "promessa",
+      "veneno": "veneno só com orientação; praga séria termina em 'procure ajuda'"
+    },
+    "revisao_antes_de_gravar": "Michele",
+    "regua_manual": {
+      "pontos": "0 a 2 por critério; posta com 9 ou mais e Segurança e fato = 2",
+      "criterios": {
+        "Gancho": "os 3 primeiros segundos mostram o problema?",
+        "Reconhece": "quem cuida de casa (e quem mora aqui) se reconhece no problema? Ribeirão nunca pelo nome, só de modo indireto (Lulu, 16/12/2026)",
+        "Como": "dá para fazer só vendo o vídeo?",
+        "Segurança e fato": "está tudo certo e com fonte (e ano), revisado pela Michele?",
+        "Produto": "o produto ajuda a resolver (ferramenta do passo, não anúncio)?",
+        "Próximo passo": "pede para salvar, seguir ou pegar o checklist?"
+      }
+    },
+    "fonte": "doc do Canal 2, seção 'Regras de conteúdo e régua antes de postar'; mensagem da Lulu de 16/12",
+    "nomes_proibidos": [
+      "Ribeirão",
+      "Ribeirão Preto"
+    ],
+    "nomes_proibidos_motivo": "a cidade só de modo indireto (aqui, a cidade, terra vermelha); Lulu, 16/12/2026"
+  },
+  "voz": {
+    "provedor": "ElevenLabs, gerado pela Lulu na conta dela (EP01, 16/12/2026). Os agentes não geram voz nem gastam crédito: recebem o MP3 pronto, medem com scripts/tempos_voz.py (transcrição grátis) e montam",
+    "nome": "Fabio Oliveira - Deep Portuguese (do nome do arquivo que a Lulu mandou)",
+    "voice_id": "[FALTA: id da voz não veio com o arquivo]",
+    "modelo": "[FALTA: modelo não veio com o arquivo; o texto do EP01 foi escrito com tags do Eleven v3]",
+    "creditos_por_caractere": 0,
+    "pedir_antes": true,
+    "fonte": "arquivo da Lulu, 16/12/2026 (ElevenLabs_2026-12-16T22_51_10_Fabio_Oliveira_-_Deep_Portuguese_pvc_s50_sim75_v4.mp3)"
+  },
+  "producao": {
+    "imagem": "3D low poly no Blender (grátis, sem GPU), motor do Nessa Cidade: scripts/motor_ep.py --canal c2; cena de cada episódio em episodios/EPxx/cenas/cena_EPxx.py. Sem geração paga",
+    "montagem": "scripts/montar_sem_voz.py --canal c2 EPxx [--voz]: cenas 3D + texto na tela + legenda + trilha e efeitos por código, -14 LUFS. Com voz: scripts/tempos_voz.py --canal c2 EPxx voz.mp3 antes do render (a cena dura a fala) e --voz na montagem",
+    "fonte": "Lulu, 16/12/2026 (corrigido): \"é 3D low poly, como todos os outros; o que muda é o roteiro\""
+  },
+  "referencias": {
+    "nicho_min": 3,
+    "fora_min": 2,
+    "buscas": [
+      "CleanTok",
+      "limpeza antes e depois",
+      "escorpião dentro de casa",
+      "dengue criadouro casa"
+    ]
+  },
+  "publico": "quem cuida de casa; a cidade aparece só de modo indireto ('aqui', 'a cidade', terra vermelha, seca longa), nunca pelo nome (Lulu, 16/12/2026: \"o nome continua com Terra Roxa; o resto não especifica diretamente Ribeirão, apenas de modo indireto\")",
+  "proibido": [
+    "postar",
+    "gastar crédito pago (Higgsfield, ElevenLabs)",
+    "mistura perigosa",
+    "veneno sem orientação",
+    "promessa de saúde",
+    "produto como propaganda solta",
+    "publicidade paga sem aviso"
+  ]
+}

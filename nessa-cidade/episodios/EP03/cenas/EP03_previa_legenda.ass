@@ -1,0 +1,134 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H00140F0F,&H64000000,0,0,0,0,100,100,0,0,1,8,2,2,90,90,470,1
+Style: W,Inter ExtraBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:58.67,W,,0,0,0,,PRÉVIA SEM VOZ
+Dialogue: 1,0:00:00.05,0:00:00.56,K,,0,0,0,,{\c&H28DEFF&}Nessa{\c&HFFFFFF&} cidade,
+Dialogue: 1,0:00:00.56,0:00:01.22,K,,0,0,0,,Nessa {\c&H28DEFF&}cidade,{\c&HFFFFFF&}
+Dialogue: 1,0:00:01.22,0:00:01.67,K,,0,0,0,,{\c&H28DEFF&}toda{\c&HFFFFFF&} promessa de Ano Novo
+Dialogue: 1,0:00:01.67,0:00:02.40,K,,0,0,0,,toda {\c&H28DEFF&}promessa{\c&HFFFFFF&} de Ano Novo
+Dialogue: 1,0:00:02.40,0:00:02.69,K,,0,0,0,,toda promessa {\c&H28DEFF&}de{\c&HFFFFFF&} Ano Novo
+Dialogue: 1,0:00:02.69,0:00:03.06,K,,0,0,0,,toda promessa de {\c&H28DEFF&}Ano{\c&HFFFFFF&} Novo
+Dialogue: 1,0:00:03.06,0:00:03.50,K,,0,0,0,,toda promessa de Ano {\c&H28DEFF&}Novo{\c&HFFFFFF&}
+Dialogue: 1,0:00:03.50,0:00:04.02,K,,0,0,0,,{\c&H28DEFF&}ganha{\c&HFFFFFF&} corpo e mora na
+Dialogue: 1,0:00:04.02,0:00:04.53,K,,0,0,0,,ganha {\c&H28DEFF&}corpo{\c&HFFFFFF&} e mora na
+Dialogue: 1,0:00:04.53,0:00:04.75,K,,0,0,0,,ganha corpo {\c&H28DEFF&}e{\c&HFFFFFF&} mora na
+Dialogue: 1,0:00:04.75,0:00:05.19,K,,0,0,0,,ganha corpo e {\c&H28DEFF&}mora{\c&HFFFFFF&} na
+Dialogue: 1,0:00:05.19,0:00:05.48,K,,0,0,0,,ganha corpo e mora {\c&H28DEFF&}na{\c&HFFFFFF&}
+Dialogue: 1,0:00:05.48,0:00:05.85,K,,0,0,0,,{\c&H28DEFF&}sua{\c&HFFFFFF&} casa até você cumprir.
+Dialogue: 1,0:00:05.85,0:00:06.29,K,,0,0,0,,sua {\c&H28DEFF&}casa{\c&HFFFFFF&} até você cumprir.
+Dialogue: 1,0:00:06.29,0:00:06.66,K,,0,0,0,,sua casa {\c&H28DEFF&}até{\c&HFFFFFF&} você cumprir.
+Dialogue: 1,0:00:06.66,0:00:07.10,K,,0,0,0,,sua casa até {\c&H28DEFF&}você{\c&HFFFFFF&} cumprir.
+Dialogue: 1,0:00:07.10,0:00:07.83,K,,0,0,0,,sua casa até você {\c&H28DEFF&}cumprir.{\c&HFFFFFF&}
+Dialogue: 1,0:00:08.18,0:00:08.47,K,,0,0,0,,{\c&H28DEFF&}Eu{\c&HFFFFFF&} sou o Caio,
+Dialogue: 1,0:00:08.47,0:00:08.82,K,,0,0,0,,Eu {\c&H28DEFF&}sou{\c&HFFFFFF&} o Caio,
+Dialogue: 1,0:00:08.82,0:00:09.03,K,,0,0,0,,Eu sou {\c&H28DEFF&}o{\c&HFFFFFF&} Caio,
+Dialogue: 1,0:00:09.03,0:00:09.52,K,,0,0,0,,Eu sou o {\c&H28DEFF&}Caio,{\c&HFFFFFF&}
+Dialogue: 1,0:00:09.52,0:00:09.73,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} o meu vizinho Marquinhos
+Dialogue: 1,0:00:09.73,0:00:09.94,K,,0,0,0,,e {\c&H28DEFF&}o{\c&HFFFFFF&} meu vizinho Marquinhos
+Dialogue: 1,0:00:09.94,0:00:10.30,K,,0,0,0,,e o {\c&H28DEFF&}meu{\c&HFFFFFF&} vizinho Marquinhos
+Dialogue: 1,0:00:10.30,0:00:10.93,K,,0,0,0,,e o meu {\c&H28DEFF&}vizinho{\c&HFFFFFF&} Marquinhos
+Dialogue: 1,0:00:10.93,0:00:11.78,K,,0,0,0,,e o meu vizinho {\c&H28DEFF&}Marquinhos{\c&HFFFFFF&}
+Dialogue: 1,0:00:11.78,0:00:12.48,K,,0,0,0,,{\c&H28DEFF&}prometeu{\c&HFFFFFF&} entrar na academia.
+Dialogue: 1,0:00:12.48,0:00:13.04,K,,0,0,0,,prometeu {\c&H28DEFF&}entrar{\c&HFFFFFF&} na academia.
+Dialogue: 1,0:00:13.04,0:00:13.33,K,,0,0,0,,prometeu entrar {\c&H28DEFF&}na{\c&HFFFFFF&} academia.
+Dialogue: 1,0:00:13.33,0:00:14.10,K,,0,0,0,,prometeu entrar na {\c&H28DEFF&}academia.{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.45,0:00:14.93,K,,0,0,0,,{\c&H28DEFF&}Desde{\c&HFFFFFF&} janeiro,
+Dialogue: 1,0:00:14.93,0:00:15.63,K,,0,0,0,,Desde {\c&H28DEFF&}janeiro,{\c&HFFFFFF&}
+Dialogue: 1,0:00:15.63,0:00:15.90,K,,0,0,0,,{\c&H28DEFF&}um{\c&HFFFFFF&} haltere de dois metros
+Dialogue: 1,0:00:15.90,0:00:16.53,K,,0,0,0,,um {\c&H28DEFF&}haltere{\c&HFFFFFF&} de dois metros
+Dialogue: 1,0:00:16.53,0:00:16.80,K,,0,0,0,,um haltere {\c&H28DEFF&}de{\c&HFFFFFF&} dois metros
+Dialogue: 1,0:00:16.80,0:00:17.22,K,,0,0,0,,um haltere de {\c&H28DEFF&}dois{\c&HFFFFFF&} metros
+Dialogue: 1,0:00:17.22,0:00:17.77,K,,0,0,0,,um haltere de dois {\c&H28DEFF&}metros{\c&HFFFFFF&}
+Dialogue: 1,0:00:17.77,0:00:18.26,K,,0,0,0,,{\c&H28DEFF&}dorme{\c&HFFFFFF&} no sofá dele.
+Dialogue: 1,0:00:18.26,0:00:18.53,K,,0,0,0,,dorme {\c&H28DEFF&}no{\c&HFFFFFF&} sofá dele.
+Dialogue: 1,0:00:18.53,0:00:18.95,K,,0,0,0,,dorme no {\c&H28DEFF&}sofá{\c&HFFFFFF&} dele.
+Dialogue: 1,0:00:18.95,0:00:19.43,K,,0,0,0,,dorme no sofá {\c&H28DEFF&}dele.{\c&HFFFFFF&}
+Dialogue: 1,0:00:19.78,0:00:20.00,K,,0,0,0,,{\c&H28DEFF&}As{\c&HFFFFFF&} imobiliárias cobram aluguel por
+Dialogue: 1,0:00:20.00,0:00:20.74,K,,0,0,0,,As {\c&H28DEFF&}imobiliárias{\c&HFFFFFF&} cobram aluguel por
+Dialogue: 1,0:00:20.74,0:00:21.17,K,,0,0,0,,As imobiliárias {\c&H28DEFF&}cobram{\c&HFFFFFF&} aluguel por
+Dialogue: 1,0:00:21.17,0:00:21.65,K,,0,0,0,,As imobiliárias cobram {\c&H28DEFF&}aluguel{\c&HFFFFFF&} por
+Dialogue: 1,0:00:21.65,0:00:21.91,K,,0,0,0,,As imobiliárias cobram aluguel {\c&H28DEFF&}por{\c&HFFFFFF&}
+Dialogue: 1,0:00:21.91,0:00:22.50,K,,0,0,0,,{\c&H28DEFF&}promessa.{\c&HFFFFFF&}
+Dialogue: 1,0:00:22.85,0:00:23.31,K,,0,0,0,,{\c&H28DEFF&}Minha{\c&HFFFFFF&} tia prometeu parar de
+Dialogue: 1,0:00:23.31,0:00:23.64,K,,0,0,0,,Minha {\c&H28DEFF&}tia{\c&HFFFFFF&} prometeu parar de
+Dialogue: 1,0:00:23.64,0:00:24.29,K,,0,0,0,,Minha tia {\c&H28DEFF&}prometeu{\c&HFFFFFF&} parar de
+Dialogue: 1,0:00:24.29,0:00:24.75,K,,0,0,0,,Minha tia prometeu {\c&H28DEFF&}parar{\c&HFFFFFF&} de
+Dialogue: 1,0:00:24.75,0:00:25.01,K,,0,0,0,,Minha tia prometeu parar {\c&H28DEFF&}de{\c&HFFFFFF&}
+Dialogue: 1,0:00:25.01,0:00:25.67,K,,0,0,0,,{\c&H28DEFF&}fofocar.{\c&HFFFFFF&} A promessa ocupa a
+Dialogue: 1,0:00:25.67,0:00:25.87,K,,0,0,0,,fofocar. {\c&H28DEFF&}A{\c&HFFFFFF&} promessa ocupa a
+Dialogue: 1,0:00:25.87,0:00:26.52,K,,0,0,0,,fofocar. A {\c&H28DEFF&}promessa{\c&HFFFFFF&} ocupa a
+Dialogue: 1,0:00:26.52,0:00:26.98,K,,0,0,0,,fofocar. A promessa {\c&H28DEFF&}ocupa{\c&HFFFFFF&} a
+Dialogue: 1,0:00:26.98,0:00:27.18,K,,0,0,0,,fofocar. A promessa ocupa {\c&H28DEFF&}a{\c&HFFFFFF&}
+Dialogue: 1,0:00:27.18,0:00:27.83,K,,0,0,0,,{\c&H28DEFF&}cozinha.{\c&HFFFFFF&}
+Dialogue: 1,0:00:28.18,0:00:28.37,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} caminhão do lixo recolhe
+Dialogue: 1,0:00:28.37,0:00:28.98,K,,0,0,0,,O {\c&H28DEFF&}caminhão{\c&HFFFFFF&} do lixo recolhe
+Dialogue: 1,0:00:28.98,0:00:29.22,K,,0,0,0,,O caminhão {\c&H28DEFF&}do{\c&HFFFFFF&} lixo recolhe
+Dialogue: 1,0:00:29.22,0:00:29.59,K,,0,0,0,,O caminhão do {\c&H28DEFF&}lixo{\c&HFFFFFF&} recolhe
+Dialogue: 1,0:00:29.59,0:00:30.14,K,,0,0,0,,O caminhão do lixo {\c&H28DEFF&}recolhe{\c&HFFFFFF&}
+Dialogue: 1,0:00:30.14,0:00:30.75,K,,0,0,0,,{\c&H28DEFF&}promessa{\c&HFFFFFF&} vencida.
+Dialogue: 1,0:00:30.75,0:00:31.37,K,,0,0,0,,promessa {\c&H28DEFF&}vencida.{\c&HFFFFFF&}
+Dialogue: 1,0:00:31.72,0:00:32.08,K,,0,0,0,,{\c&H28DEFF&}Até{\c&HFFFFFF&} que um dia o
+Dialogue: 1,0:00:32.08,0:00:32.45,K,,0,0,0,,Até {\c&H28DEFF&}que{\c&HFFFFFF&} um dia o
+Dialogue: 1,0:00:32.45,0:00:32.75,K,,0,0,0,,Até que {\c&H28DEFF&}um{\c&HFFFFFF&} dia o
+Dialogue: 1,0:00:32.75,0:00:33.12,K,,0,0,0,,Até que um {\c&H28DEFF&}dia{\c&HFFFFFF&} o
+Dialogue: 1,0:00:33.12,0:00:33.34,K,,0,0,0,,Até que um dia {\c&H28DEFF&}o{\c&HFFFFFF&}
+Dialogue: 1,0:00:33.34,0:00:34.22,K,,0,0,0,,{\c&H28DEFF&}Marquinhos{\c&HFFFFFF&} foi pra academia.
+Dialogue: 1,0:00:34.22,0:00:34.59,K,,0,0,0,,Marquinhos {\c&H28DEFF&}foi{\c&HFFFFFF&} pra academia.
+Dialogue: 1,0:00:34.59,0:00:34.96,K,,0,0,0,,Marquinhos foi {\c&H28DEFF&}pra{\c&HFFFFFF&} academia.
+Dialogue: 1,0:00:34.96,0:00:35.77,K,,0,0,0,,Marquinhos foi pra {\c&H28DEFF&}academia.{\c&HFFFFFF&}
+Dialogue: 1,0:00:36.12,0:00:36.33,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} haltere fez as malas
+Dialogue: 1,0:00:36.33,0:00:36.95,K,,0,0,0,,O {\c&H28DEFF&}haltere{\c&HFFFFFF&} fez as malas
+Dialogue: 1,0:00:36.95,0:00:37.30,K,,0,0,0,,O haltere {\c&H28DEFF&}fez{\c&HFFFFFF&} as malas
+Dialogue: 1,0:00:37.30,0:00:37.58,K,,0,0,0,,O haltere fez {\c&H28DEFF&}as{\c&HFFFFFF&} malas
+Dialogue: 1,0:00:37.58,0:00:38.07,K,,0,0,0,,O haltere fez as {\c&H28DEFF&}malas{\c&HFFFFFF&}
+Dialogue: 1,0:00:38.07,0:00:38.83,K,,0,0,0,,{\c&H28DEFF&}chorando.{\c&HFFFFFF&}
+Dialogue: 1,0:00:39.18,0:00:39.39,K,,0,0,0,,{\c&H28DEFF&}A{\c&HFFFFFF&} rua inteira foi aplaudir.
+Dialogue: 1,0:00:39.39,0:00:39.73,K,,0,0,0,,A {\c&H28DEFF&}rua{\c&HFFFFFF&} inteira foi aplaudir.
+Dialogue: 1,0:00:39.73,0:00:40.34,K,,0,0,0,,A rua {\c&H28DEFF&}inteira{\c&HFFFFFF&} foi aplaudir.
+Dialogue: 1,0:00:40.34,0:00:40.68,K,,0,0,0,,A rua inteira {\c&H28DEFF&}foi{\c&HFFFFFF&} aplaudir.
+Dialogue: 1,0:00:40.68,0:00:41.43,K,,0,0,0,,A rua inteira foi {\c&H28DEFF&}aplaudir.{\c&HFFFFFF&}
+Dialogue: 1,0:00:41.78,0:00:42.13,K,,0,0,0,,{\c&H28DEFF&}Ele{\c&HFFFFFF&} só tirou foto no
+Dialogue: 1,0:00:42.13,0:00:42.42,K,,0,0,0,,Ele {\c&H28DEFF&}só{\c&HFFFFFF&} tirou foto no
+Dialogue: 1,0:00:42.42,0:00:42.91,K,,0,0,0,,Ele só {\c&H28DEFF&}tirou{\c&HFFFFFF&} foto no
+Dialogue: 1,0:00:42.91,0:00:43.33,K,,0,0,0,,Ele só tirou {\c&H28DEFF&}foto{\c&HFFFFFF&} no
+Dialogue: 1,0:00:43.33,0:00:43.61,K,,0,0,0,,Ele só tirou foto {\c&H28DEFF&}no{\c&HFFFFFF&}
+Dialogue: 1,0:00:43.61,0:00:44.24,K,,0,0,0,,{\c&H28DEFF&}espelho{\c&HFFFFFF&} e postou:
+Dialogue: 1,0:00:44.24,0:00:44.45,K,,0,0,0,,espelho {\c&H28DEFF&}e{\c&HFFFFFF&} postou:
+Dialogue: 1,0:00:44.45,0:00:45.08,K,,0,0,0,,espelho e {\c&H28DEFF&}postou:{\c&HFFFFFF&}
+Dialogue: 1,0:00:45.08,0:00:45.78,K,,0,0,0,,{\c&H28DEFF&}"segunda{\c&HFFFFFF&} eu começo".
+Dialogue: 1,0:00:45.78,0:00:46.06,K,,0,0,0,,"segunda {\c&H28DEFF&}eu{\c&HFFFFFF&} começo".
+Dialogue: 1,0:00:46.06,0:00:46.77,K,,0,0,0,,"segunda eu {\c&H28DEFF&}começo".{\c&HFFFFFF&}
+Dialogue: 1,0:00:47.12,0:00:47.31,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} haltere voltou trazendo a
+Dialogue: 1,0:00:47.31,0:00:47.91,K,,0,0,0,,O {\c&H28DEFF&}haltere{\c&HFFFFFF&} voltou trazendo a
+Dialogue: 1,0:00:47.91,0:00:48.43,K,,0,0,0,,O haltere {\c&H28DEFF&}voltou{\c&HFFFFFF&} trazendo a
+Dialogue: 1,0:00:48.43,0:00:49.09,K,,0,0,0,,O haltere voltou {\c&H28DEFF&}trazendo{\c&HFFFFFF&} a
+Dialogue: 1,0:00:49.09,0:00:49.29,K,,0,0,0,,O haltere voltou trazendo {\c&H28DEFF&}a{\c&HFFFFFF&}
+Dialogue: 1,0:00:49.29,0:00:49.94,K,,0,0,0,,{\c&H28DEFF&}promessa{\c&HFFFFFF&} nova.
+Dialogue: 1,0:00:49.94,0:00:50.40,K,,0,0,0,,promessa {\c&H28DEFF&}nova.{\c&HFFFFFF&}
+Dialogue: 1,0:00:50.40,0:00:50.86,K,,0,0,0,,{\c&H28DEFF&}Agora{\c&HFFFFFF&} o Marquinhos dorme no
+Dialogue: 1,0:00:50.86,0:00:51.06,K,,0,0,0,,Agora {\c&H28DEFF&}o{\c&HFFFFFF&} Marquinhos dorme no
+Dialogue: 1,0:00:51.06,0:00:51.85,K,,0,0,0,,Agora o {\c&H28DEFF&}Marquinhos{\c&HFFFFFF&} dorme no
+Dialogue: 1,0:00:51.85,0:00:52.31,K,,0,0,0,,Agora o Marquinhos {\c&H28DEFF&}dorme{\c&HFFFFFF&} no
+Dialogue: 1,0:00:52.31,0:00:52.57,K,,0,0,0,,Agora o Marquinhos dorme {\c&H28DEFF&}no{\c&HFFFFFF&}
+Dialogue: 1,0:00:52.57,0:00:53.03,K,,0,0,0,,{\c&H28DEFF&}chão.{\c&HFFFFFF&}
+Dialogue: 1,0:00:53.38,0:00:53.60,K,,0,0,0,,{\c&H28DEFF&}E{\c&HFFFFFF&} aí,
+Dialogue: 1,0:00:53.60,0:00:53.97,K,,0,0,0,,E {\c&H28DEFF&}aí,{\c&HFFFFFF&}
+Dialogue: 1,0:00:53.97,0:00:54.41,K,,0,0,0,,{\c&H28DEFF&}qual{\c&HFFFFFF&} promessa tá dormindo no
+Dialogue: 1,0:00:54.41,0:00:55.14,K,,0,0,0,,qual {\c&H28DEFF&}promessa{\c&HFFFFFF&} tá dormindo no
+Dialogue: 1,0:00:55.14,0:00:55.44,K,,0,0,0,,qual promessa {\c&H28DEFF&}tá{\c&HFFFFFF&} dormindo no
+Dialogue: 1,0:00:55.44,0:00:56.17,K,,0,0,0,,qual promessa tá {\c&H28DEFF&}dormindo{\c&HFFFFFF&} no
+Dialogue: 1,0:00:56.17,0:00:56.46,K,,0,0,0,,qual promessa tá dormindo {\c&H28DEFF&}no{\c&HFFFFFF&}
+Dialogue: 1,0:00:56.46,0:00:56.83,K,,0,0,0,,{\c&H28DEFF&}seu{\c&HFFFFFF&} sofá?
+Dialogue: 1,0:00:56.83,0:00:57.34,K,,0,0,0,,seu {\c&H28DEFF&}sofá?{\c&HFFFFFF&}
+Dialogue: 1,0:00:57.34,0:00:58.00,K,,0,0,0,,{\c&H28DEFF&}Comenta{\c&HFFFFFF&} aí.
+Dialogue: 1,0:00:58.00,0:00:58.37,K,,0,0,0,,Comenta {\c&H28DEFF&}aí.{\c&HFFFFFF&}

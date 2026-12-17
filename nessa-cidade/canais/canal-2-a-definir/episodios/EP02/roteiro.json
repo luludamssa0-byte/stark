@@ -1,0 +1,112 @@
+{
+ "id": "EP02",
+ "canal": "c2",
+ "titulo": "Dengue escondida na sua casa",
+ "quando_postar": "agora",
+ "fonte_do_roteiro": "doc 'Canal 2: nicho, temas e roteiros para Ribeirão Preto' (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6), roteiro 2, copiado sem mudança em 2026-12-16",
+ "revisao": {
+  "status": "aguardando revisão da Michele",
+  "antes_de": "gravar",
+  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]"
+ },
+ "frases": [
+  [
+   "gancho",
+   "",
+   "Tem criadouro de dengue na sua cozinha. Olha aqui."
+  ],
+  [
+   "passo",
+   "",
+   "A bandeja da geladeira junta água. Esvazia e esfrega, porque o ovo gruda na parede."
+  ],
+  [
+   "passo",
+   "",
+   "Pote de água do bicho: troca a água e esfrega o pote todo dia."
+  ],
+  [
+   "passo",
+   "",
+   "Prato de planta: enche de areia até a borda."
+  ],
+  [
+   "passo",
+   "",
+   "Ralo que não usa e água do ar-condicionado também viram criadouro."
+  ],
+  [
+   "passo",
+   "",
+   "Três de cada quatro criadouros ficam dentro de casa, não na rua."
+  ],
+  [
+   "fim",
+   "",
+   "Dez minutos por semana resolvem. Salva pra fazer no sábado."
+  ]
+ ],
+ "tempos": [
+  "0–3 s",
+  "3–12 s",
+  "12–20 s",
+  "20–28 s",
+  "28–38 s",
+  "38–46 s",
+  "46–52 s"
+ ],
+ "texto_tela": [
+  "DENGUE NA COZINHA",
+  "1. Bandeja da geladeira",
+  "2. Pote do pet",
+  "3. Prato com areia",
+  "4. Ralo e ar-condicionado",
+  "75% dos criadouros ficam em casa",
+  "10 min por semana"
+ ],
+ "beats": [
+  {
+   "fala": 1,
+   "tempo": "0–3 s",
+   "cena": "Bandeja de trás da geladeira com água parada"
+  },
+  {
+   "fala": 2,
+   "tempo": "3–12 s",
+   "cena": "Bandeja sendo puxada, esvaziada e esfregada"
+  },
+  {
+   "fala": 3,
+   "tempo": "12–20 s",
+   "cena": "Pote do cachorro sendo esfregado com esponja"
+  },
+  {
+   "fala": 4,
+   "tempo": "20–28 s",
+   "cena": "Prato de planta recebendo areia"
+  },
+  {
+   "fala": 5,
+   "tempo": "28–38 s",
+   "cena": "Ralo da área e saída do ar-condicionado"
+  },
+  {
+   "fala": 6,
+   "tempo": "38–46 s",
+   "cena": "Visão geral da área de serviço limpa"
+  },
+  {
+   "fala": 7,
+   "tempo": "46–52 s",
+   "cena": "Pessoa marcando um check numa lista"
+  }
+ ],
+ "fatos": [
+  {
+   "texto": "cerca de 75% dos criadouros de dengue ficam dentro das casas (Butantan)",
+   "ano": "2026",
+   "obs": "ano da publicação da fonte; o doc não diz de que ano é o levantamento",
+   "fonte": "ABC do ABC, nov. 2026 — https://abcdoabc.com.br/dengue-tem-75-dos-criadouros-dentro-de-casa/"
+  }
+ ]
+}

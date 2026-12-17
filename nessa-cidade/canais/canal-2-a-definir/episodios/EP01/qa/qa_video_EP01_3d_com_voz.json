@@ -1,0 +1,28 @@
+{
+ "ep": "EP01",
+ "canal": "c2",
+ "videos": [
+  {
+   "arquivo": "/home/user/stark/nessa-cidade/canais/canal-2-a-definir/episodios/EP01/teste/EP01_3d_com_voz.mp4",
+   "largura": 1080,
+   "altura": 1920,
+   "fps": 30.0,
+   "quadros": 1055,
+   "repetidos": 0,
+   "repetidos_pct": 0.0,
+   "movimento_mediano": 0.39,
+   "problemas": [],
+   "notas_repetido_isolado_s": [],
+   "folhas": [
+    "folha_EP01_3d_com_voz_01.png",
+    "folha_EP01_3d_com_voz_02.png",
+    "folha_EP01_3d_com_voz_03.png",
+    "folha_EP01_3d_com_voz_04.png",
+    "folha_EP01_3d_com_voz_05.png",
+    "folha_EP01_3d_com_voz_06.png",
+    "folha_EP01_3d_com_voz_07.png",
+    "folha_EP01_3d_com_voz_08.png"
+   ]
+  }
+ ]
+}

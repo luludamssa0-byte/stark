@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Edit",
+      "Write",
+      "WebSearch",
+      "WebFetch",
+      "Bash(python scripts/*)",
+      "Bash(python3 scripts/*)",
+      "Bash(py scripts/*)",
+      "Bash(ffmpeg *)",
+      "Bash(ffprobe *)",
+      "Bash(yt-dlp *)",
+      "Bash(python --version)",
+      "Bash(python -c *)"
+    ],
+    "ask": [
+      "mcp__ElevenLabs",
+      "Bash(git push *)"
+    ],
+    "deny": [
+      "mcp__posty",
+      "mcp__plugin_posty_posty",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  }
+}

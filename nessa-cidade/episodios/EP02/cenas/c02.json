@@ -1,0 +1,9 @@
+{
+ "cena": 2,
+ "frase": "Eu sou o Caio, e a minha amiga Bia fala \"tô chegando\" desde 2019.",
+ "dur_s": 6.8,
+ "quadros": 102,
+ "fps_render": 15,
+ "seg_por_quadro": 4.42,
+ "arquivo": "episodios/EP02/cenas/c02.mp4"
+}

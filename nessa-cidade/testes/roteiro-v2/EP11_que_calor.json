@@ -1,0 +1,306 @@
+{
+ "id": "EP11-teste",
+ "versao_regua": "v2 2026-12-15",
+ "titulo": "Cada \"que calor\" sobe um grau",
+ "regra": "Nessa cidade, cada \"que calor\" sobe um grau.",
+ "disparador": "a família do Caio no Natal (e a vó, que nunca sente calor)",
+ "referencias": {
+  "situacao": "PARCIAL. Coletado em 2026-12-16 daqui da nuvem com yt-dlp. A busca do YouTube trouxe views; depois de várias consultas o YouTube passou a pedir 'confirme que não é um robô' e bloqueou média do perfil e transcrição. Nada foi estimado: o que falta está marcado [FALTA]. Pela régua, em produção o Enredo bloquearia o episódio até completar (no PC: scripts/referencias.py ... --cookies-from-browser edge). Aqui segue como TESTE do sistema.",
+  "nicho": [
+   {
+    "link": "https://www.youtube.com/shorts/m0irTiRPhxc",
+    "titulo": "In My Town Everyone Is a Burger Original vs Funk vs Phonk",
+    "perfil": "Myshka67",
+    "views": 117252,
+    "duracao_s": 39,
+    "data": "[FALTA]",
+    "media_perfil": "[FALTA: bloqueio de robô]",
+    "transcricao": "[FALTA]",
+    "fonte_dos_numeros": "listagem de busca do YouTube via yt-dlp, 2026-12-16",
+    "tirado": "variação 'In My Town' do formato também roda como Short de 39 s"
+   },
+   {
+    "link": "https://www.youtube.com/watch?v=n1wU-PsRygY",
+    "titulo": "\"In This Town\" Videos Are Hiding Something",
+    "perfil": "Phenix",
+    "views": 2275278,
+    "data": "[FALTA]",
+    "media_perfil": "[FALTA]",
+    "transcricao": "[FALTA]",
+    "fonte_dos_numeros": "listagem de busca do YouTube via yt-dlp, 2026-12-16",
+    "tirado": "pista, não roteiro: um vídeo comentando o formato passou de 2 milhões; o formato tem público"
+   },
+   {
+    "link": "https://www.youtube.com/watch?v=c7olqoJi6_c",
+    "titulo": "IN THIS TOWN Roblox Shorts are TAKING OVER!",
+    "perfil": "PrestonGamez",
+    "views": 602898,
+    "data": "[FALTA]",
+    "media_perfil": "[FALTA]",
+    "transcricao": "[FALTA]",
+    "fonte_dos_numeros": "listagem de busca do YouTube via yt-dlp, 2026-12-16",
+    "tirado": "pista: o formato é tratado como trend em inglês"
+   },
+   {
+    "link": "https://www.youtube.com/watch?v=vSZrPmYJJu8",
+    "titulo": "In This Town Roblox Stories Compilation (Ultimate Collection)",
+    "perfil": "GeooYT",
+    "views": 1005567,
+    "duracao_s": 1521,
+    "data": "[FALTA]",
+    "media_perfil": "[FALTA]",
+    "transcricao": "[FALTA]",
+    "fonte_dos_numeros": "página da hashtag #inthistown via yt-dlp, 2026-12-16",
+    "tirado": "pista: compilações de 25 min com 1 milhão de views; os Shorts do canal não puderam ser medidos"
+   },
+   {
+    "link": "(sessão de 15/12) https://bloxdevguides.com/guides/in-this-town-roblox-video/",
+    "titulo": "guia do formato 'In This Town'",
+    "views": "não se aplica",
+    "tirado": "estrutura registrada no EP10: regra em menos de 10 palavras num plano só, gags que crescem, revelação, plano final que volta ao começo (não reconferido hoje)"
+   }
+  ],
+  "tema": [
+   {
+    "link": "https://www.youtube.com/watch?v=rb2YgEVhv5M",
+    "titulo": "MENINO O CALOR TÁ GRANDE! ( Suricate Seboso )",
+    "perfil": "Rabisquinhos",
+    "views": 3737161,
+    "data": "2024-01-13",
+    "idioma": "pt",
+    "media_perfil": "[FALTA: a aba Shorts não trouxe views]",
+    "transcricao": "[FALTA: o vídeo não tem legenda]",
+    "fonte_dos_numeros": "scripts/referencias.py, 2026-12-16",
+    "tirado": "o calor como reclamação falada é assunto que o público brasileiro já levou a milhões (data antiga: tópico, não tendência)"
+   },
+   {
+    "link": "https://www.youtube.com/shorts/0sl358FeiSA",
+    "titulo": "QUE CALOR É ESSE?",
+    "perfil": "Canal Maldade",
+    "views": 386195,
+    "duracao_s": 81,
+    "data": "[FALTA]",
+    "media_perfil": "[FALTA]",
+    "transcricao": "[FALTA]",
+    "fonte_dos_numeros": "listagem de busca do YouTube via yt-dlp, 2026-12-16",
+    "tirado": "a própria frase 'que calor' como título segura busca e clique"
+   },
+   {
+    "link": "https://www.youtube.com/shorts/nO1A5zZJJQg",
+    "titulo": "tá muito calor eu tô derretendo aquecimento global",
+    "perfil": "Nicolly stefani",
+    "views": 148102,
+    "duracao_s": 65,
+    "data": "[FALTA]",
+    "media_perfil": "[FALTA: bloqueio de robô]",
+    "transcricao": "[FALTA]",
+    "fonte_dos_numeros": "listagem de busca do YouTube via yt-dlp, 2026-12-16",
+    "tirado": "reclamação de calor em 1ª pessoa"
+   }
+  ],
+  "fora_do_nicho": [],
+  "falta": [
+   "2 a 4 virais de fora do nicho pelo formato (contador na tela): nenhum achado com dado lido na fonte",
+   "média do perfil de todas as referências",
+   "transcrição de todas",
+   "desmontagem da edição: nenhum vídeo foi baixado e olhado (o gestor-de-conteudo proíbe descrever edição sem olhar)"
+  ],
+  "fato_de_contexto": "Bíblia §10: alerta vermelho do Inmet para onda de calor de 09 a 14/12/2026 (observado, fonte na Bíblia)."
+ },
+ "remixes": [
+  {
+   "combinacao": "tópico calor (Rabisquinhos 3,7 mi; 'QUE CALOR É ESSE?' 386 mil; Bíblia §10) + estilo contador que sobe na tela (formato, de fora do nicho: [FALTA] referência medida)",
+   "ideia": "A família reclama do calor para assar o peru",
+   "primeira_fala": "Nessa cidade, cada \"que calor\" sobe um grau.",
+   "por_que": "todo mundo já falou 'que calor' hoje; o número na tela vira um placar que o espectador acompanha até o fim",
+   "escolhido": true
+  },
+  {
+   "combinacao": "tópico calor + estilo mistério do 'In This Town' (quem está esquentando a cidade?)",
+   "ideia": "Alguém está esquentando a cidade de propósito",
+   "primeira_fala": "Nessa cidade, a temperatura sobe sozinha toda noite.",
+   "por_que": "laço de mistério do formato gringo; perde a identificação imediata da frase 'que calor'",
+   "escolhido": false
+  },
+  {
+   "combinacao": "tópico Pix (Bíblia §10: 46% das compras de Natal) + estilo antes e depois",
+   "ideia": "Pix de centavos encolhe quem manda",
+   "primeira_fala": "Nessa cidade, quem manda Pix de centavos encolhe.",
+   "por_que": "dor reconhecível; perto demais do EP04 (encolher)",
+   "escolhido": false
+  }
+ ],
+ "ganchos_candidatos": [
+  {
+   "texto": "Nessa cidade, cada \"que calor\" sobe um grau.",
+   "mecanismo": "regra impossível + identidade (todo brasileiro fala isso)",
+   "lacuna": 2,
+   "especifico": 2,
+   "verdade": 2,
+   "cabe": 2,
+   "voz": 2,
+   "puxada": 2,
+   "total": 12,
+   "escolhido": true
+  },
+  {
+   "texto": "Nessa cidade, reclamar do calor esquenta a cidade.",
+   "mecanismo": "regra impossível",
+   "lacuna": 1,
+   "especifico": 1,
+   "verdade": 2,
+   "cabe": 2,
+   "voz": 1,
+   "puxada": 1,
+   "total": 8,
+   "escolhido": false
+  },
+  {
+   "texto": "O peru assou sem forno. A culpa é dos meus tios.",
+   "mecanismo": "história no meio da ação",
+   "lacuna": 2,
+   "especifico": 2,
+   "verdade": 2,
+   "cabe": 2,
+   "voz": 0,
+   "puxada": 2,
+   "total": 10,
+   "escolhido": false,
+   "obs": "não abre com 'Nessa cidade': fora da frase-mãe do canal (voz = 0)"
+  },
+  {
+   "texto": "Nessa cidade, a minha avó esquentou o Natal com três palavras.",
+   "mecanismo": "número exato + curiosidade",
+   "lacuna": 2,
+   "especifico": 2,
+   "verdade": 2,
+   "cabe": 1,
+   "voz": 2,
+   "puxada": 2,
+   "total": 11,
+   "escolhido": false,
+   "obs": "entrega o clímax (a avó) no gancho"
+  },
+  {
+   "texto": "Nessa cidade, falar do calor é pior que o calor.",
+   "mecanismo": "contraste",
+   "lacuna": 1,
+   "especifico": 0,
+   "verdade": 2,
+   "cabe": 2,
+   "voz": 1,
+   "puxada": 1,
+   "total": 7,
+   "escolhido": false
+  }
+ ],
+ "frases": [
+  [
+   "gancho",
+   "flatly",
+   "Nessa cidade, cada \"que calor\" sobe um grau."
+  ],
+  [
+   "conflito",
+   "nervous",
+   "O Natal é lá em casa. O forno quebrou."
+  ],
+  [
+   "escalada",
+   "flatly",
+   "O peru precisa de cento e oitenta graus."
+  ],
+  [
+   "escalada",
+   "mischievously",
+   "Desliguei o ventilador e servi pavê quente."
+  ],
+  [
+   "escalada",
+   "excited",
+   "Cada tio que reclamava adiantava o peru."
+  ],
+  [
+   "virada",
+   "tense",
+   "Às onze, travou em cento e setenta e nove."
+  ],
+  [
+   "virada",
+   "whispers",
+   "Só faltava a vó. Ela nunca sente calor."
+  ],
+  [
+   "climax",
+   "surprised",
+   "Ela tirou o casaco e falou: \"que calor, hein?\""
+  ],
+  [
+   "desfecho",
+   "deadpan",
+   "Cento e oitenta. O peru ficou no ponto."
+  ],
+  [
+   "loop",
+   "nervous",
+   "A casa também. E a tia Neide tá chegando."
+  ]
+ ],
+ "texto_tela": [
+  "+1°",
+  "CAIO · 24/12 · forno quebrado",
+  "faltam 148°",
+  "36°",
+  "97°",
+  "179°",
+  "a vó (sempre de casaco)",
+  "180°",
+  "PERU: PRONTO",
+  "181°?"
+ ],
+ "beats": [
+  {
+   "fala": 1,
+   "imagem": "Primeiro quadro: tia Neide no ponto de ônibus, abanando com um leque, solta \"que calor\"; o termômetro de rua ao lado pula de 31° para 32° com um 'tic'. (Ela está a caminho do Natal: paga no fim.)"
+  },
+  {
+   "fala": 2,
+   "imagem": "Cozinha do Caio: forno soltando fumaça preta, porta caída; peru cru na bandeja. A vó, de casaco de lã, já sentada no canto da sala ao fundo (plantar: ela aparece de casaco em todas as cenas)."
+  },
+  {
+   "fala": 3,
+   "imagem": "Close no celular com a receita: '180°C'. Corta para o termômetro da parede da sala: 32°."
+  },
+  {
+   "fala": 4,
+   "imagem": "Caio puxa a tomada do ventilador e põe na mesa uma travessa de pavê fumegando; tios abanando com pratos de papel."
+  },
+  {
+   "fala": 5,
+   "imagem": "Coro de tios: cada boca que abre faz o termômetro subir (36°, 52°, 74°, 97°); o peru, no meio da mesa, vai dourando a cada pulo."
+  },
+  {
+   "fala": 6,
+   "imagem": "Relógio 23:00. Termômetro trava em 179°. Tios desmaiados no sofá, sem voz; o peru quase pronto. Silêncio."
+  },
+  {
+   "fala": 7,
+   "imagem": "Câmera vira para a vó de casaco, tricotando, tranquila. Caio olha para ela, suplicando."
+  },
+  {
+   "fala": 8,
+   "imagem": "A vó tira o casaco devagar, se abana uma vez e fala; o termômetro faz 'tic': 180°."
+  },
+  {
+   "fala": 9,
+   "imagem": "O peru brilha, dourado e perfeito. Plano aberto: a sala inteira tremendo de calor, papel de parede descolando."
+  },
+  {
+   "fala": 10,
+   "imagem": "Campainha. Pelo olho mágico: tia Neide, com o leque, abrindo a boca. Corte seco para o primeiro quadro (o ponto de ônibus): loop."
+  }
+ ],
+ "cta_tela": "Quantas vezes você já falou \"que calor\" hoje?",
+ "legenda_post": "Nessa cidade, reclamar do calor tem consequência. Quantas vezes você já falou \"que calor\" hoje? · voz: elevenlabs.io",
+ "por_que_funciona": "A regra cabe em 8 palavras e já acontece no primeiro quadro (31° → 32°). O conflito chega na 2ª fala e é do narrador: o forno quebrou na noite de Natal. A partir daí o espectador torce pelo contrário do normal (que a família reclame) e acompanha um placar na tela até 180°; o laço 'vai dar?' abre na fala 3 e só fecha na 9, e trava em 179° para abrir 'quem fala o último?'. A vó de casaco está plantada desde a 2ª cena, então o clímax paga um detalhe que já estava ali. O fim dobra a mesma regra (a casa também ficou a 180°) e a tia Neide do primeiro quadro está chegando: corte seco para o começo."
+}

@@ -1,0 +1,9 @@
+{
+ "cena": 2,
+ "frase": "Eu sou o Caio, e o Tio Juarez nunca acha que a carne tá no ponto.",
+ "dur_s": 7.62,
+ "quadros": 115,
+ "fps_render": 15,
+ "seg_por_quadro": 1.91,
+ "arquivo": "episodios/EP08/cenas/c02.mp4"
+}

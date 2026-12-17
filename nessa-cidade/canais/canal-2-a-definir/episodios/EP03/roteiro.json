@@ -1,0 +1,107 @@
+{
+ "id": "EP03",
+ "canal": "c2",
+ "titulo": "A noite da revoada de cupins",
+ "quando_postar": "agora",
+ "fonte_do_roteiro": "doc 'Canal 2: nicho, temas e roteiros para Ribeirão Preto' (https://claude.ai/artifact/8MAbzJo8oJkF33wJJW68E6), roteiro 3, copiado sem mudança em 2026-12-16",
+ "revisao": {
+  "status": "aguardando revisão da Michele",
+  "antes_de": "gravar",
+  "pontos": "[FALTA: régua 0–2 por critério, a preencher na revisão]",
+  "alteracao_lulu": "Terra Roxa (Lulu, 16/12/2026): Ribeirão nunca pelo nome; a cidade volta só de modo indireto. A Michele revisa a versão nova"
+ },
+ "frases": [
+  [
+   "gancho",
+   "",
+   "Apareceu isso na sua luz? Faz isso antes de dormir."
+  ],
+  [
+   "passo",
+   "",
+   "Apaga a luz perto de porta e janela, porque eles vão atrás dela."
+  ],
+  [
+   "passo",
+   "",
+   "Fecha a janela ou deixa só a tela."
+  ],
+  [
+   "passo",
+   "",
+   "No outro dia, recolhe as asas e anota onde elas apareceram."
+  ],
+  [
+   "passo",
+   "",
+   "Não sai borrifando veneno nas asas. Isso não mata o ninho escondido."
+  ],
+  [
+   "passo",
+   "",
+   "Se elas voltarem no mesmo lugar, ou o rodapé estiver oco, chama um especialista."
+  ],
+  [
+   "fim",
+   "",
+   "Salva pra próxima chuva."
+  ]
+ ],
+ "tempos": [
+  "0–3 s",
+  "3–12 s",
+  "12–20 s",
+  "20–30 s",
+  "30–40 s",
+  "40–50 s",
+  "50–54 s"
+ ],
+ "texto_tela": [
+  "APARECERAM AS ALELUIAS",
+  "1. Apaga a luz da janela",
+  "2. Janela fechada",
+  "3. Recolhe as asas",
+  "Veneno nas asas não resolve",
+  "Voltou? Chama especialista",
+  "Segue pra mais dica daqui"
+ ],
+ "beats": [
+  {
+   "fala": 1,
+   "tempo": "0–3 s",
+   "cena": "Nuvem de aleluias na lâmpada"
+  },
+  {
+   "fala": 2,
+   "tempo": "3–12 s",
+   "cena": "Mão apagando a luz perto da janela"
+  },
+  {
+   "fala": 3,
+   "tempo": "12–20 s",
+   "cena": "Janela fechada, tela no lugar"
+  },
+  {
+   "fala": 4,
+   "tempo": "20–30 s",
+   "cena": "Asas sendo varridas ou aspiradas do chão"
+  },
+  {
+   "fala": 5,
+   "tempo": "30–40 s",
+   "cena": "Mão pulando o spray de inseticida"
+  },
+  {
+   "fala": 6,
+   "tempo": "40–50 s",
+   "cena": "Dedo batendo no rodapé e no batente"
+  },
+  {
+   "fala": 7,
+   "tempo": "50–54 s",
+   "cena": "Casa arrumada"
+  }
+ ],
+ "fatos": [],
+ "fonte_da_tecnica": "comportamento da revoada: Catraca Livre, nov. 2026 — https://catracalivre.com.br/noticias/pequenas-asas-espalhadas-perto-das-janelas-podem-indicar-o-inicio-de-uma-revoada-de-cupins/"
+}

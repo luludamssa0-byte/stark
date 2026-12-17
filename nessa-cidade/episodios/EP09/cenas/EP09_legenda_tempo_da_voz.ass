@@ -1,0 +1,134 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: K,Inter ExtraBold,78,&H00FFFFFF,&H00FFFFFF,&H00140F0F,&H64000000,0,0,0,0,100,100,0,0,1,8,2,2,90,90,470,1
+Style: W,Inter ExtraBold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,3,2,0,7,40,40,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.15,0:00:00.40,K,,0,0,0,,{\c&H28DEFF&}Nessa{\c&HFFFFFF&} cidade,
+Dialogue: 1,0:00:00.40,0:00:01.34,K,,0,0,0,,Nessa {\c&H28DEFF&}cidade,{\c&HFFFFFF&}
+Dialogue: 1,0:00:01.34,0:00:01.87,K,,0,0,0,,{\c&H28DEFF&}presente{\c&HFFFFFF&} de amigo secreto mais
+Dialogue: 1,0:00:01.87,0:00:01.97,K,,0,0,0,,presente {\c&H28DEFF&}de{\c&HFFFFFF&} amigo secreto mais
+Dialogue: 1,0:00:01.97,0:00:02.31,K,,0,0,0,,presente de {\c&H28DEFF&}amigo{\c&HFFFFFF&} secreto mais
+Dialogue: 1,0:00:02.31,0:00:02.96,K,,0,0,0,,presente de amigo {\c&H28DEFF&}secreto{\c&HFFFFFF&} mais
+Dialogue: 1,0:00:02.96,0:00:03.34,K,,0,0,0,,presente de amigo secreto {\c&H28DEFF&}mais{\c&HFFFFFF&}
+Dialogue: 1,0:00:03.34,0:00:03.86,K,,0,0,0,,{\c&H28DEFF&}barato{\c&HFFFFFF&} que o combinado grita
+Dialogue: 1,0:00:03.86,0:00:03.96,K,,0,0,0,,barato {\c&H28DEFF&}que{\c&HFFFFFF&} o combinado grita
+Dialogue: 1,0:00:03.96,0:00:04.06,K,,0,0,0,,barato que {\c&H28DEFF&}o{\c&HFFFFFF&} combinado grita
+Dialogue: 1,0:00:04.06,0:00:04.90,K,,0,0,0,,barato que o {\c&H28DEFF&}combinado{\c&HFFFFFF&} grita
+Dialogue: 1,0:00:04.90,0:00:05.72,K,,0,0,0,,barato que o combinado {\c&H28DEFF&}grita{\c&HFFFFFF&}
+Dialogue: 1,0:00:05.72,0:00:05.84,K,,0,0,0,,{\c&H28DEFF&}o{\c&HFFFFFF&} nome de quem comprou.
+Dialogue: 1,0:00:05.84,0:00:06.21,K,,0,0,0,,o {\c&H28DEFF&}nome{\c&HFFFFFF&} de quem comprou.
+Dialogue: 1,0:00:06.21,0:00:06.38,K,,0,0,0,,o nome {\c&H28DEFF&}de{\c&HFFFFFF&} quem comprou.
+Dialogue: 1,0:00:06.38,0:00:06.70,K,,0,0,0,,o nome de {\c&H28DEFF&}quem{\c&HFFFFFF&} comprou.
+Dialogue: 1,0:00:06.70,0:00:07.72,K,,0,0,0,,o nome de quem {\c&H28DEFF&}comprou.{\c&HFFFFFF&}
+Dialogue: 1,0:00:08.30,0:00:08.38,K,,0,0,0,,{\c&H28DEFF&}Eu{\c&HFFFFFF&} sou o Caio,
+Dialogue: 1,0:00:08.38,0:00:08.56,K,,0,0,0,,Eu {\c&H28DEFF&}sou{\c&HFFFFFF&} o Caio,
+Dialogue: 1,0:00:08.56,0:00:08.67,K,,0,0,0,,Eu sou {\c&H28DEFF&}o{\c&HFFFFFF&} Caio,
+Dialogue: 1,0:00:08.67,0:00:09.28,K,,0,0,0,,Eu sou o {\c&H28DEFF&}Caio,{\c&HFFFFFF&}
+Dialogue: 1,0:00:09.28,0:00:09.56,K,,0,0,0,,{\c&H28DEFF&}e{\c&HFFFFFF&} o meu primo Wesley
+Dialogue: 1,0:00:09.56,0:00:09.66,K,,0,0,0,,e {\c&H28DEFF&}o{\c&HFFFFFF&} meu primo Wesley
+Dialogue: 1,0:00:09.66,0:00:09.88,K,,0,0,0,,e o {\c&H28DEFF&}meu{\c&HFFFFFF&} primo Wesley
+Dialogue: 1,0:00:09.88,0:00:10.18,K,,0,0,0,,e o meu {\c&H28DEFF&}primo{\c&HFFFFFF&} Wesley
+Dialogue: 1,0:00:10.18,0:00:10.85,K,,0,0,0,,e o meu primo {\c&H28DEFF&}Wesley{\c&HFFFFFF&}
+Dialogue: 1,0:00:10.85,0:00:11.19,K,,0,0,0,,{\c&H28DEFF&}compra{\c&HFFFFFF&} presente na banca da
+Dialogue: 1,0:00:11.19,0:00:11.81,K,,0,0,0,,compra {\c&H28DEFF&}presente{\c&HFFFFFF&} na banca da
+Dialogue: 1,0:00:11.81,0:00:11.98,K,,0,0,0,,compra presente {\c&H28DEFF&}na{\c&HFFFFFF&} banca da
+Dialogue: 1,0:00:11.98,0:00:12.37,K,,0,0,0,,compra presente na {\c&H28DEFF&}banca{\c&HFFFFFF&} da
+Dialogue: 1,0:00:12.37,0:00:12.52,K,,0,0,0,,compra presente na banca {\c&H28DEFF&}da{\c&HFFFFFF&}
+Dialogue: 1,0:00:12.52,0:00:13.98,K,,0,0,0,,{\c&H28DEFF&}rodoviária.{\c&HFFFFFF&}
+Dialogue: 1,0:00:14.44,0:00:14.56,K,,0,0,0,,{\c&H28DEFF&}Todo{\c&HFFFFFF&} Natal,
+Dialogue: 1,0:00:14.56,0:00:15.32,K,,0,0,0,,Todo {\c&H28DEFF&}Natal,{\c&HFFFFFF&}
+Dialogue: 1,0:00:15.32,0:00:15.42,K,,0,0,0,,{\c&H28DEFF&}a{\c&HFFFFFF&} sala da minha tia
+Dialogue: 1,0:00:15.42,0:00:15.73,K,,0,0,0,,a {\c&H28DEFF&}sala{\c&HFFFFFF&} da minha tia
+Dialogue: 1,0:00:15.73,0:00:15.88,K,,0,0,0,,a sala {\c&H28DEFF&}da{\c&HFFFFFF&} minha tia
+Dialogue: 1,0:00:15.88,0:00:16.16,K,,0,0,0,,a sala da {\c&H28DEFF&}minha{\c&HFFFFFF&} tia
+Dialogue: 1,0:00:16.16,0:00:16.55,K,,0,0,0,,a sala da minha {\c&H28DEFF&}tia{\c&HFFFFFF&}
+Dialogue: 1,0:00:16.55,0:00:17.07,K,,0,0,0,,{\c&H28DEFF&}parece{\c&HFFFFFF&} estádio.
+Dialogue: 1,0:00:17.07,0:00:18.12,K,,0,0,0,,parece {\c&H28DEFF&}estádio.{\c&HFFFFFF&}
+Dialogue: 1,0:00:18.62,0:00:18.72,K,,0,0,0,,{\c&H28DEFF&}As{\c&HFFFFFF&} lojas de um e
+Dialogue: 1,0:00:18.72,0:00:19.17,K,,0,0,0,,As {\c&H28DEFF&}lojas{\c&HFFFFFF&} de um e
+Dialogue: 1,0:00:19.17,0:00:19.31,K,,0,0,0,,As lojas {\c&H28DEFF&}de{\c&HFFFFFF&} um e
+Dialogue: 1,0:00:19.31,0:00:19.40,K,,0,0,0,,As lojas de {\c&H28DEFF&}um{\c&HFFFFFF&} e
+Dialogue: 1,0:00:19.40,0:00:19.47,K,,0,0,0,,As lojas de um {\c&H28DEFF&}e{\c&HFFFFFF&}
+Dialogue: 1,0:00:19.47,0:00:19.90,K,,0,0,0,,{\c&H28DEFF&}noventa{\c&HFFFFFF&} e nove fecham em
+Dialogue: 1,0:00:19.90,0:00:20.00,K,,0,0,0,,noventa {\c&H28DEFF&}e{\c&HFFFFFF&} nove fecham em
+Dialogue: 1,0:00:20.00,0:00:20.29,K,,0,0,0,,noventa e {\c&H28DEFF&}nove{\c&HFFFFFF&} fecham em
+Dialogue: 1,0:00:20.29,0:00:20.85,K,,0,0,0,,noventa e nove {\c&H28DEFF&}fecham{\c&HFFFFFF&} em
+Dialogue: 1,0:00:20.85,0:00:21.02,K,,0,0,0,,noventa e nove fecham {\c&H28DEFF&}em{\c&HFFFFFF&}
+Dialogue: 1,0:00:21.02,0:00:21.94,K,,0,0,0,,{\c&H28DEFF&}dezembro.{\c&HFFFFFF&}
+Dialogue: 1,0:00:22.15,0:00:22.24,K,,0,0,0,,{\c&H28DEFF&}A{\c&HFFFFFF&} firma colocou um juiz
+Dialogue: 1,0:00:22.24,0:00:22.71,K,,0,0,0,,A {\c&H28DEFF&}firma{\c&HFFFFFF&} colocou um juiz
+Dialogue: 1,0:00:22.71,0:00:23.15,K,,0,0,0,,A firma {\c&H28DEFF&}colocou{\c&HFFFFFF&} um juiz
+Dialogue: 1,0:00:23.15,0:00:23.33,K,,0,0,0,,A firma colocou {\c&H28DEFF&}um{\c&HFFFFFF&} juiz
+Dialogue: 1,0:00:23.33,0:00:23.81,K,,0,0,0,,A firma colocou um {\c&H28DEFF&}juiz{\c&HFFFFFF&}
+Dialogue: 1,0:00:23.81,0:00:23.98,K,,0,0,0,,{\c&H28DEFF&}na{\c&HFFFFFF&} confraternização.
+Dialogue: 1,0:00:23.98,0:00:25.48,K,,0,0,0,,na {\c&H28DEFF&}confraternização.{\c&HFFFFFF&}
+Dialogue: 1,0:00:25.91,0:00:26.04,K,,0,0,0,,{\c&H28DEFF&}O{\c&HFFFFFF&} fórum abre plantão no
+Dialogue: 1,0:00:26.04,0:00:26.53,K,,0,0,0,,O {\c&H28DEFF&}fórum{\c&HFFFFFF&} abre plantão no
+Dialogue: 1,0:00:26.53,0:00:26.79,K,,0,0,0,,O fórum {\c&H28DEFF&}abre{\c&HFFFFFF&} plantão no
+Dialogue: 1,0:00:26.79,0:00:27.25,K,,0,0,0,,O fórum abre {\c&H28DEFF&}plantão{\c&HFFFFFF&} no
+Dialogue: 1,0:00:27.25,0:00:27.42,K,,0,0,0,,O fórum abre plantão {\c&H28DEFF&}no{\c&HFFFFFF&}
+Dialogue: 1,0:00:27.42,0:00:27.68,K,,0,0,0,,{\c&H28DEFF&}dia{\c&HFFFFFF&} vinte e quatro.
+Dialogue: 1,0:00:27.68,0:00:28.08,K,,0,0,0,,dia {\c&H28DEFF&}vinte{\c&HFFFFFF&} e quatro.
+Dialogue: 1,0:00:28.08,0:00:28.19,K,,0,0,0,,dia vinte {\c&H28DEFF&}e{\c&HFFFFFF&} quatro.
+Dialogue: 1,0:00:28.19,0:00:29.36,K,,0,0,0,,dia vinte e {\c&H28DEFF&}quatro.{\c&HFFFFFF&}
+Dialogue: 1,0:00:29.74,0:00:29.90,K,,0,0,0,,{\c&H28DEFF&}Até{\c&HFFFFFF&} que esse ano o
+Dialogue: 1,0:00:29.90,0:00:30.14,K,,0,0,0,,Até {\c&H28DEFF&}que{\c&HFFFFFF&} esse ano o
+Dialogue: 1,0:00:30.14,0:00:30.50,K,,0,0,0,,Até que {\c&H28DEFF&}esse{\c&HFFFFFF&} ano o
+Dialogue: 1,0:00:30.50,0:00:30.92,K,,0,0,0,,Até que esse {\c&H28DEFF&}ano{\c&HFFFFFF&} o
+Dialogue: 1,0:00:30.92,0:00:31.11,K,,0,0,0,,Até que esse ano {\c&H28DEFF&}o{\c&HFFFFFF&}
+Dialogue: 1,0:00:31.11,0:00:31.57,K,,0,0,0,,{\c&H28DEFF&}Wesley{\c&HFFFFFF&} me tirou.
+Dialogue: 1,0:00:31.57,0:00:31.74,K,,0,0,0,,Wesley {\c&H28DEFF&}me{\c&HFFFFFF&} tirou.
+Dialogue: 1,0:00:31.74,0:00:32.52,K,,0,0,0,,Wesley me {\c&H28DEFF&}tirou.{\c&HFFFFFF&}
+Dialogue: 1,0:00:33.02,0:00:33.16,K,,0,0,0,,{\c&H28DEFF&}Abri{\c&HFFFFFF&} o presente.
+Dialogue: 1,0:00:33.16,0:00:33.26,K,,0,0,0,,Abri {\c&H28DEFF&}o{\c&HFFFFFF&} presente.
+Dialogue: 1,0:00:33.26,0:00:34.31,K,,0,0,0,,Abri o {\c&H28DEFF&}presente.{\c&HFFFFFF&}
+Dialogue: 1,0:00:34.31,0:00:35.15,K,,0,0,0,,{\c&H28DEFF&}Silêncio{\c&HFFFFFF&} total.
+Dialogue: 1,0:00:35.15,0:00:36.16,K,,0,0,0,,Silêncio {\c&H28DEFF&}total.{\c&HFFFFFF&}
+Dialogue: 1,0:00:36.72,0:00:36.89,K,,0,0,0,,{\c&H28DEFF&}Era{\c&HFFFFFF&} caro de verdade.
+Dialogue: 1,0:00:36.89,0:00:37.23,K,,0,0,0,,Era {\c&H28DEFF&}caro{\c&HFFFFFF&} de verdade.
+Dialogue: 1,0:00:37.23,0:00:37.38,K,,0,0,0,,Era caro {\c&H28DEFF&}de{\c&HFFFFFF&} verdade.
+Dialogue: 1,0:00:37.38,0:00:38.56,K,,0,0,0,,Era caro de {\c&H28DEFF&}verdade.{\c&HFFFFFF&}
+Dialogue: 1,0:00:38.56,0:00:38.95,K,,0,0,0,,{\c&H28DEFF&}Ele{\c&HFFFFFF&} comprou com o Pix
+Dialogue: 1,0:00:38.95,0:00:39.41,K,,0,0,0,,Ele {\c&H28DEFF&}comprou{\c&HFFFFFF&} com o Pix
+Dialogue: 1,0:00:39.41,0:00:39.61,K,,0,0,0,,Ele comprou {\c&H28DEFF&}com{\c&HFFFFFF&} o Pix
+Dialogue: 1,0:00:39.61,0:00:39.79,K,,0,0,0,,Ele comprou com {\c&H28DEFF&}o{\c&HFFFFFF&} Pix
+Dialogue: 1,0:00:39.79,0:00:40.13,K,,0,0,0,,Ele comprou com o {\c&H28DEFF&}Pix{\c&HFFFFFF&}
+Dialogue: 1,0:00:40.13,0:00:40.27,K,,0,0,0,,{\c&H28DEFF&}que{\c&HFFFFFF&} me devia.
+Dialogue: 1,0:00:40.27,0:00:40.39,K,,0,0,0,,que {\c&H28DEFF&}me{\c&HFFFFFF&} devia.
+Dialogue: 1,0:00:40.39,0:00:41.31,K,,0,0,0,,que me {\c&H28DEFF&}devia.{\c&HFFFFFF&}
+Dialogue: 1,0:00:41.63,0:00:41.75,K,,0,0,0,,{\c&H28DEFF&}Pra{\c&HFFFFFF&} ele saiu de graça.
+Dialogue: 1,0:00:41.75,0:00:41.98,K,,0,0,0,,Pra {\c&H28DEFF&}ele{\c&HFFFFFF&} saiu de graça.
+Dialogue: 1,0:00:41.98,0:00:42.27,K,,0,0,0,,Pra ele {\c&H28DEFF&}saiu{\c&HFFFFFF&} de graça.
+Dialogue: 1,0:00:42.27,0:00:42.41,K,,0,0,0,,Pra ele saiu {\c&H28DEFF&}de{\c&HFFFFFF&} graça.
+Dialogue: 1,0:00:42.41,0:00:43.73,K,,0,0,0,,Pra ele saiu de {\c&H28DEFF&}graça.{\c&HFFFFFF&}
+Dialogue: 1,0:00:43.73,0:00:44.13,K,,0,0,0,,{\c&H28DEFF&}Aí{\c&HFFFFFF&} o presente gritou o
+Dialogue: 1,0:00:44.13,0:00:44.24,K,,0,0,0,,Aí {\c&H28DEFF&}o{\c&HFFFFFF&} presente gritou o
+Dialogue: 1,0:00:44.24,0:00:44.87,K,,0,0,0,,Aí o {\c&H28DEFF&}presente{\c&HFFFFFF&} gritou o
+Dialogue: 1,0:00:44.87,0:00:45.33,K,,0,0,0,,Aí o presente {\c&H28DEFF&}gritou{\c&HFFFFFF&} o
+Dialogue: 1,0:00:45.33,0:00:45.43,K,,0,0,0,,Aí o presente gritou {\c&H28DEFF&}o{\c&HFFFFFF&}
+Dialogue: 1,0:00:45.43,0:00:45.70,K,,0,0,0,,{\c&H28DEFF&}meu{\c&HFFFFFF&} nome,
+Dialogue: 1,0:00:45.70,0:00:46.29,K,,0,0,0,,meu {\c&H28DEFF&}nome,{\c&HFFFFFF&}
+Dialogue: 1,0:00:46.29,0:00:46.49,K,,0,0,0,,{\c&H28DEFF&}pra{\c&HFFFFFF&} família inteira.
+Dialogue: 1,0:00:46.49,0:00:47.03,K,,0,0,0,,pra {\c&H28DEFF&}família{\c&HFFFFFF&} inteira.
+Dialogue: 1,0:00:47.03,0:00:48.25,K,,0,0,0,,pra família {\c&H28DEFF&}inteira.{\c&HFFFFFF&}
+Dialogue: 1,0:00:48.53,0:00:48.63,K,,0,0,0,,{\c&H28DEFF&}E{\c&HFFFFFF&} no seu amigo secreto,
+Dialogue: 1,0:00:48.63,0:00:48.79,K,,0,0,0,,E {\c&H28DEFF&}no{\c&HFFFFFF&} seu amigo secreto,
+Dialogue: 1,0:00:48.79,0:00:49.03,K,,0,0,0,,E no {\c&H28DEFF&}seu{\c&HFFFFFF&} amigo secreto,
+Dialogue: 1,0:00:49.03,0:00:49.36,K,,0,0,0,,E no seu {\c&H28DEFF&}amigo{\c&HFFFFFF&} secreto,
+Dialogue: 1,0:00:49.36,0:00:50.38,K,,0,0,0,,E no seu amigo {\c&H28DEFF&}secreto,{\c&HFFFFFF&}
+Dialogue: 1,0:00:50.38,0:00:50.65,K,,0,0,0,,{\c&H28DEFF&}qual{\c&HFFFFFF&} presente ia gritar mais
+Dialogue: 1,0:00:50.65,0:00:51.27,K,,0,0,0,,qual {\c&H28DEFF&}presente{\c&HFFFFFF&} ia gritar mais
+Dialogue: 1,0:00:51.27,0:00:51.44,K,,0,0,0,,qual presente {\c&H28DEFF&}ia{\c&HFFFFFF&} gritar mais
+Dialogue: 1,0:00:51.44,0:00:51.93,K,,0,0,0,,qual presente ia {\c&H28DEFF&}gritar{\c&HFFFFFF&} mais
+Dialogue: 1,0:00:51.93,0:00:52.33,K,,0,0,0,,qual presente ia gritar {\c&H28DEFF&}mais{\c&HFFFFFF&}
+Dialogue: 1,0:00:52.33,0:00:52.89,K,,0,0,0,,{\c&H28DEFF&}alto?{\c&HFFFFFF&} Comenta aí.
+Dialogue: 1,0:00:52.89,0:00:53.73,K,,0,0,0,,alto? {\c&H28DEFF&}Comenta{\c&HFFFFFF&} aí.
+Dialogue: 1,0:00:53.73,0:00:54.00,K,,0,0,0,,alto? Comenta {\c&H28DEFF&}aí.{\c&HFFFFFF&}

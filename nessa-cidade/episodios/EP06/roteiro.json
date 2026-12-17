@@ -1,0 +1,69 @@
+{
+ "id": "EP06",
+ "titulo": "Na volta a gente conversa",
+ "regra": "Nessa cidade, quando a mãe fala \"na volta a gente conversa\", o caminho de casa estica.",
+ "disparador": "Mãe do Caio",
+ "frases": [
+  [
+   "gancho",
+   "mysterious",
+   "Nessa cidade, quando a mãe fala \"na volta a gente conversa\", o caminho de casa estica."
+  ],
+  [
+   "apresentacao",
+   "nervous",
+   "Eu sou o Caio, e a minha mãe falou isso no mercado."
+  ],
+  [
+   "apresentacao",
+   "sighs",
+   "Cinco minutos de caminho. Durou três dias."
+  ],
+  [
+   "escalada",
+   "sarcastic",
+   "Abriram pousada na avenida só pra filho que fez arte."
+  ],
+  [
+   "escalada",
+   "flatly",
+   "A prefeitura colocou placa: próxima saída em quatrocentos quilômetros."
+  ],
+  [
+   "escalada",
+   "whispers",
+   "Meu primo fez arte no aniversário e chegou de barba."
+  ],
+  [
+   "virada",
+   "suspenseful",
+   "Até que um dia eu quebrei o vaso preferido dela."
+  ],
+  [
+   "virada",
+   "nervous",
+   "Esperei a frase. Ela não veio."
+  ],
+  [
+   "virada",
+   "tense",
+   "O vizinho fechou a janela devagarinho."
+  ],
+  [
+   "climax",
+   "dramatic",
+   "Ela só olhou pra mim e falou: \"tá bom\"."
+  ],
+  [
+   "desfecho",
+   "laughs",
+   "Eu tô gravando isso do quilômetro nove mil."
+  ],
+  [
+   "cta",
+   "friendly",
+   "Na sua casa, qual frase de mãe dá mais medo? Comenta aí."
+  ]
+ ],
+ "palavras": 115
+}

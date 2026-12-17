@@ -1,0 +1,495 @@
+{
+ "audio": "voz.mp3",
+ "dur_audio": 34.351,
+ "fps": 30,
+ "cortes": [
+  0.0,
+  2.566666666666667,
+  9.033333333333333,
+  14.166666666666666,
+  19.333333333333332,
+  25.133333333333333,
+  27.766666666666666
+ ],
+ "fim": 35.166666666666664,
+ "duracoes": [
+  2.566667,
+  6.466667,
+  5.133333,
+  5.166667,
+  5.8,
+  2.633333,
+  7.4
+ ],
+ "palavras_reconhecidas": "81/82",
+ "falas": [
+  {
+   "n": 1,
+   "texto": "O escorpião entra por aqui.",
+   "ini": 0.0,
+   "fim": 2.24,
+   "palavras": [
+    {
+     "palavra": "O",
+     "ini": 0.0,
+     "fim": 0.07,
+     "estimada": true
+    },
+    {
+     "palavra": "escorpião",
+     "ini": 0.15,
+     "fim": 0.96
+    },
+    {
+     "palavra": "entra",
+     "ini": 1.35,
+     "fim": 1.75
+    },
+    {
+     "palavra": "por",
+     "ini": 1.75,
+     "fim": 1.99
+    },
+    {
+     "palavra": "aqui.",
+     "ini": 1.99,
+     "fim": 2.24
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "texto": "Ralo de banheiro, cozinha e área: tampa que fecha ou tela fina. À noite, fechado.",
+   "ini": 2.66,
+   "fim": 8.74,
+   "palavras": [
+    {
+     "palavra": "Ralo",
+     "ini": 2.66,
+     "fim": 3.06
+    },
+    {
+     "palavra": "de",
+     "ini": 3.06,
+     "fim": 3.22
+    },
+    {
+     "palavra": "banheiro,",
+     "ini": 3.22,
+     "fim": 3.78
+    },
+    {
+     "palavra": "cozinha",
+     "ini": 3.78,
+     "fim": 4.26
+    },
+    {
+     "palavra": "e",
+     "ini": 4.26,
+     "fim": 4.42
+    },
+    {
+     "palavra": "área:",
+     "ini": 4.42,
+     "fim": 4.8
+    },
+    {
+     "palavra": "tampa",
+     "ini": 5.21,
+     "fim": 5.53
+    },
+    {
+     "palavra": "que",
+     "ini": 5.53,
+     "fim": 5.69
+    },
+    {
+     "palavra": "fecha",
+     "ini": 5.69,
+     "fim": 6.09
+    },
+    {
+     "palavra": "ou",
+     "ini": 6.09,
+     "fim": 6.33
+    },
+    {
+     "palavra": "tela",
+     "ini": 6.33,
+     "fim": 6.65
+    },
+    {
+     "palavra": "fina.",
+     "ini": 6.65,
+     "fim": 7.04
+    },
+    {
+     "palavra": "À",
+     "ini": 7.37,
+     "fim": 7.69
+    },
+    {
+     "palavra": "noite,",
+     "ini": 7.69,
+     "fim": 8.09
+    },
+    {
+     "palavra": "fechado.",
+     "ini": 8.09,
+     "fim": 8.74
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "texto": "O vão embaixo da porta é a segunda entrada. Um veda-porta de borracha resolve.",
+   "ini": 9.13,
+   "fim": 13.95,
+   "palavras": [
+    {
+     "palavra": "O",
+     "ini": 9.13,
+     "fim": 9.29
+    },
+    {
+     "palavra": "vão",
+     "ini": 9.29,
+     "fim": 9.61
+    },
+    {
+     "palavra": "embaixo",
+     "ini": 9.61,
+     "fim": 10.01
+    },
+    {
+     "palavra": "da",
+     "ini": 10.01,
+     "fim": 10.09
+    },
+    {
+     "palavra": "porta",
+     "ini": 10.09,
+     "fim": 10.41
+    },
+    {
+     "palavra": "é",
+     "ini": 10.41,
+     "fim": 10.65
+    },
+    {
+     "palavra": "a",
+     "ini": 10.65,
+     "fim": 10.73
+    },
+    {
+     "palavra": "segunda",
+     "ini": 10.73,
+     "fim": 11.21
+    },
+    {
+     "palavra": "entrada.",
+     "ini": 11.21,
+     "fim": 11.85
+    },
+    {
+     "palavra": "Um",
+     "ini": 11.85,
+     "fim": 12.09
+    },
+    {
+     "palavra": "veda-porta",
+     "ini": 12.09,
+     "fim": 12.73
+    },
+    {
+     "palavra": "de",
+     "ini": 12.73,
+     "fim": 12.89
+    },
+    {
+     "palavra": "borracha",
+     "ini": 12.89,
+     "fim": 13.45
+    },
+    {
+     "palavra": "resolve.",
+     "ini": 13.45,
+     "fim": 13.95
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "texto": "Frestas na parede, no rodapé e no batente: veda com massa ou silicone.",
+   "ini": 14.28,
+   "fim": 19.04,
+   "palavras": [
+    {
+     "palavra": "Frestas",
+     "ini": 14.28,
+     "fim": 14.84
+    },
+    {
+     "palavra": "na",
+     "ini": 14.84,
+     "fim": 15.0
+    },
+    {
+     "palavra": "parede,",
+     "ini": 15.0,
+     "fim": 15.4
+    },
+    {
+     "palavra": "no",
+     "ini": 15.4,
+     "fim": 15.64
+    },
+    {
+     "palavra": "rodapé",
+     "ini": 15.64,
+     "fim": 16.2
+    },
+    {
+     "palavra": "e",
+     "ini": 16.2,
+     "fim": 16.28
+    },
+    {
+     "palavra": "no",
+     "ini": 16.28,
+     "fim": 16.44
+    },
+    {
+     "palavra": "batente:",
+     "ini": 16.44,
+     "fim": 17.16
+    },
+    {
+     "palavra": "veda",
+     "ini": 17.16,
+     "fim": 17.64
+    },
+    {
+     "palavra": "com",
+     "ini": 17.64,
+     "fim": 17.88
+    },
+    {
+     "palavra": "massa",
+     "ini": 17.88,
+     "fim": 18.2
+    },
+    {
+     "palavra": "ou",
+     "ini": 18.2,
+     "fim": 18.36
+    },
+    {
+     "palavra": "silicone.",
+     "ini": 18.36,
+     "fim": 19.04
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "texto": "Escorpião come barata. Lixo fechado e quintal sem entulho tiram a comida dele.",
+   "ini": 19.45,
+   "fim": 25.13,
+   "palavras": [
+    {
+     "palavra": "Escorpião",
+     "ini": 19.45,
+     "fim": 20.17
+    },
+    {
+     "palavra": "come",
+     "ini": 20.17,
+     "fim": 20.65
+    },
+    {
+     "palavra": "barata.",
+     "ini": 20.65,
+     "fim": 21.29
+    },
+    {
+     "palavra": "Lixo",
+     "ini": 21.29,
+     "fim": 21.85
+    },
+    {
+     "palavra": "fechado",
+     "ini": 21.85,
+     "fim": 22.17
+    },
+    {
+     "palavra": "e",
+     "ini": 22.17,
+     "fim": 22.41
+    },
+    {
+     "palavra": "quintal",
+     "ini": 22.41,
+     "fim": 22.97
+    },
+    {
+     "palavra": "sem",
+     "ini": 22.97,
+     "fim": 23.21
+    },
+    {
+     "palavra": "entulho",
+     "ini": 23.21,
+     "fim": 23.85
+    },
+    {
+     "palavra": "tiram",
+     "ini": 23.85,
+     "fim": 24.17
+    },
+    {
+     "palavra": "a",
+     "ini": 24.17,
+     "fim": 24.25
+    },
+    {
+     "palavra": "comida",
+     "ini": 24.25,
+     "fim": 24.65
+    },
+    {
+     "palavra": "dele.",
+     "ini": 24.65,
+     "fim": 25.13
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "texto": "E sacode o sapato antes de calçar.",
+   "ini": 25.13,
+   "fim": 27.77,
+   "palavras": [
+    {
+     "palavra": "E",
+     "ini": 25.13,
+     "fim": 25.29
+    },
+    {
+     "palavra": "sacode",
+     "ini": 25.29,
+     "fim": 26.01
+    },
+    {
+     "palavra": "o",
+     "ini": 26.01,
+     "fim": 26.09
+    },
+    {
+     "palavra": "sapato",
+     "ini": 26.09,
+     "fim": 26.57
+    },
+    {
+     "palavra": "antes",
+     "ini": 26.57,
+     "fim": 26.81
+    },
+    {
+     "palavra": "de",
+     "ini": 26.81,
+     "fim": 27.05
+    },
+    {
+     "palavra": "calçar.",
+     "ini": 27.05,
+     "fim": 27.77
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "texto": "Picada, principalmente em criança, é direto pro pronto atendimento. Salva e manda pra quem precisa.",
+   "ini": 27.77,
+   "fim": 34.35,
+   "palavras": [
+    {
+     "palavra": "Picada,",
+     "ini": 27.77,
+     "fim": 28.57
+    },
+    {
+     "palavra": "principalmente",
+     "ini": 28.57,
+     "fim": 29.21
+    },
+    {
+     "palavra": "em",
+     "ini": 29.21,
+     "fim": 29.37
+    },
+    {
+     "palavra": "criança,",
+     "ini": 29.37,
+     "fim": 30.01
+    },
+    {
+     "palavra": "é",
+     "ini": 30.01,
+     "fim": 30.17
+    },
+    {
+     "palavra": "direto",
+     "ini": 30.17,
+     "fim": 30.65
+    },
+    {
+     "palavra": "pro",
+     "ini": 30.65,
+     "fim": 30.89
+    },
+    {
+     "palavra": "pronto",
+     "ini": 30.89,
+     "fim": 31.34
+    },
+    {
+     "palavra": "atendimento.",
+     "ini": 31.34,
+     "fim": 32.17
+    },
+    {
+     "palavra": "Salva",
+     "ini": 32.17,
+     "fim": 32.73
+    },
+    {
+     "palavra": "e",
+     "ini": 32.73,
+     "fim": 32.97
+    },
+    {
+     "palavra": "manda",
+     "ini": 32.97,
+     "fim": 33.29
+    },
+    {
+     "palavra": "pra",
+     "ini": 33.29,
+     "fim": 33.53
+    },
+    {
+     "palavra": "quem",
+     "ini": 33.53,
+     "fim": 33.77
+    },
+    {
+     "palavra": "precisa.",
+     "ini": 33.77,
+     "fim": 34.35
+    }
+   ]
+  }
+ ],
+ "nota": "medido da voz gravada pela Lulu; transcrição grátis (kit-livre). Não gasta crédito."
+}

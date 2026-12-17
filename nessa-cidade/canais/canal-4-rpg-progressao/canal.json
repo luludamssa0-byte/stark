@@ -1,0 +1,80 @@
+{
+  "id": "c4",
+  "numero": 4,
+  "slug": "canal-4-rpg-progressao",
+  "nome": "RPG de progressão",
+  "situacao": "rascunho",
+  "apelidos": [
+    "c4",
+    "4",
+    "canal4",
+    "canal-4",
+    "rpg",
+    "rpg-progressao",
+    "progressao"
+  ],
+  "descricao": "YouTube: história de progressão estilo anime ([FALTA: o resto da frase veio cortado: 'em stic…']). Bíblia da série (níveis, poderes, personagens) para nenhum episódio contradizer o anterior.",
+  "fonte": "board Miro 'Orquestra dos Canais', frame '2. Os 4 canais' (trecho da busca, cortado); biblia-do-canal.md: o próximo canal previsto é o 4",
+  "formato": {
+    "tipo": "[FALTA: definir com a Lulu; o board 'Orquestra dos Canais' não foi lido inteiro]",
+    "resolucao": "[FALTA: definir com a Lulu; o board 'Orquestra dos Canais' não foi lido inteiro]",
+    "plataformas": [
+      "youtube"
+    ],
+    "idioma": "[FALTA: definir com a Lulu; o board 'Orquestra dos Canais' não foi lido inteiro]",
+    "cadencia": "[FALTA: definir com a Lulu; o board 'Orquestra dos Canais' não foi lido inteiro]"
+  },
+  "caminhos": {
+    "biblia": "canais/canal-4-rpg-progressao/biblia.md",
+    "episodios": "canais/canal-4-rpg-progressao/episodios",
+    "quadro": "canais/canal-4-rpg-progressao/quadro.json",
+    "mural": "canais/canal-4-rpg-progressao/mural.md",
+    "memoria_papel": "canais/canal-4-rpg-progressao/memoria/{papel}.md",
+    "regras_papel": "canais/canal-4-rpg-progressao/agentes/{papel}.md",
+    "skill_roteiro": null,
+    "serie": "canais/canal-4-rpg-progressao/serie.json"
+  },
+  "regua": {
+    "palavras_por_s": null,
+    "gancho_max_palavras": null,
+    "total_min": null,
+    "total_max": null,
+    "total_teto": null,
+    "falas_max": null,
+    "media_pal_fala": null,
+    "fala_longa": null,
+    "segunda_fala_max": null,
+    "abertura": null,
+    "loop": false,
+    "cta_falado_proibido": false,
+    "cta_tela_obrigatorio": false,
+    "exige_texto_tela": false,
+    "muletas": {},
+    "reacoes": [],
+    "desfecho_proibido_inicio": [],
+    "tags_molde": null,
+    "ganchos_candidatos_min": 5,
+    "exige_referencias": true,
+    "exige_fatos_com_fonte": false,
+    "exige_continuidade": true,
+    "fonte": "só 'continuidade com a bíblia da série' veio do board; o resto [FALTA]"
+  },
+  "voz": {
+    "provedor": "[FALTA: definir com a Lulu; o board 'Orquestra dos Canais' não foi lido inteiro]",
+    "nome": "[FALTA: definir com a Lulu; o board 'Orquestra dos Canais' não foi lido inteiro]",
+    "voice_id": null,
+    "modelo": null,
+    "creditos_por_caractere": null,
+    "pedir_antes": true
+  },
+  "producao": {
+    "imagem": "3D low poly no Blender, o mesmo motor de todos os canais (scripts/motor_ep.py --canal c4); cena de cada episódio em episodios/EPxx/cenas/cena_EPxx.py",
+    "montagem": "scripts/montar_sem_voz.py --canal c4 (texto na tela, legenda, trilha por código); com voz, decidir com a Lulu",
+    "fonte": "Lulu, 16/12/2026: \"é 3D low poly, como todos os outros; o que muda é o roteiro\""
+  },
+  "referencias": {
+    "nicho_min": 3,
+    "fora_min": 2,
+    "buscas": []
+  }
+}

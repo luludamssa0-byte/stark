@@ -1,0 +1,807 @@
+{
+ "episodio": "EP09",
+ "servico": "ElevenLabs",
+ "voz": "Fabio Oliveira - Deep Portuguese",
+ "voice_id": "Dps47AVoFamqqkDShRDS",
+ "modelo": "eleven_v3",
+ "flow_id": "GRPUpkBpqRtSgFF2RZXR",
+ "generation_id": "Ei4B00qEN2eD6cklxsTb",
+ "historyItemId": "ZrG2LS8ZhhlQMHLspqDI",
+ "duracao_s": 54,
+ "creditos": 756,
+ "gerado_em": "2026-12-14 17:41-17:43 UTC",
+ "words": [
+  {
+   "text": "[mysterious]",
+   "type": "word",
+   "start": 0,
+   "end": 0.133
+  },
+  {
+   "text": "Nessa",
+   "type": "word",
+   "start": 0.147,
+   "end": 0.32
+  },
+  {
+   "text": "cidade,",
+   "type": "word",
+   "start": 0.4,
+   "end": 1.28
+  },
+  {
+   "text": "presente",
+   "type": "word",
+   "start": 1.342,
+   "end": 1.84
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 1.867,
+   "end": 1.92
+  },
+  {
+   "text": "amigo",
+   "type": "word",
+   "start": 1.973,
+   "end": 2.24
+  },
+  {
+   "text": "secreto",
+   "type": "word",
+   "start": 2.307,
+   "end": 2.88
+  },
+  {
+   "text": "mais",
+   "type": "word",
+   "start": 2.96,
+   "end": 3.28
+  },
+  {
+   "text": "barato",
+   "type": "word",
+   "start": 3.34,
+   "end": 3.84
+  },
+  {
+   "text": "que",
+   "type": "word",
+   "start": 3.86,
+   "end": 3.92
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 3.96,
+   "end": 4
+  },
+  {
+   "text": "combinado",
+   "type": "word",
+   "start": 4.057,
+   "end": 4.72
+  },
+  {
+   "text": "grita",
+   "type": "word",
+   "start": 4.896,
+   "end": 5.68
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 5.72,
+   "end": 5.76
+  },
+  {
+   "text": "nome",
+   "type": "word",
+   "start": 5.84,
+   "end": 6.16
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 6.213,
+   "end": 6.32
+  },
+  {
+   "text": "quem",
+   "type": "word",
+   "start": 6.384,
+   "end": 6.64
+  },
+  {
+   "text": "comprou.",
+   "type": "word",
+   "start": 6.704,
+   "end": 7.28
+  },
+  {
+   "text": "[sighs]",
+   "type": "word",
+   "start": 7.72,
+   "end": 8.288
+  },
+  {
+   "text": "Eu",
+   "type": "word",
+   "start": 8.299,
+   "end": 8.32
+  },
+  {
+   "text": "sou",
+   "type": "word",
+   "start": 8.38,
+   "end": 8.559
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 8.56,
+   "end": 8.561
+  },
+  {
+   "text": "Caio,",
+   "type": "word",
+   "start": 8.667,
+   "end": 9.04
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 9.28,
+   "end": 9.52
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 9.56,
+   "end": 9.6
+  },
+  {
+   "text": "meu",
+   "type": "word",
+   "start": 9.66,
+   "end": 9.84
+  },
+  {
+   "text": "primo",
+   "type": "word",
+   "start": 9.88,
+   "end": 10.08
+  },
+  {
+   "text": "Wesley",
+   "type": "word",
+   "start": 10.183,
+   "end": 10.8
+  },
+  {
+   "text": "compra",
+   "type": "word",
+   "start": 10.846,
+   "end": 11.12
+  },
+  {
+   "text": "presente",
+   "type": "word",
+   "start": 11.191,
+   "end": 11.76
+  },
+  {
+   "text": "na",
+   "type": "word",
+   "start": 11.813,
+   "end": 11.92
+  },
+  {
+   "text": "banca",
+   "type": "word",
+   "start": 11.98,
+   "end": 12.32
+  },
+  {
+   "text": "da",
+   "type": "word",
+   "start": 12.373,
+   "end": 12.48
+  },
+  {
+   "text": "rodoviária.",
+   "type": "word",
+   "start": 12.52,
+   "end": 13.72
+  },
+  {
+   "text": "[dramatic]",
+   "type": "word",
+   "start": 13.98,
+   "end": 14.432
+  },
+  {
+   "text": "Todo",
+   "type": "word",
+   "start": 14.442,
+   "end": 14.48
+  },
+  {
+   "text": "Natal,",
+   "type": "word",
+   "start": 14.56,
+   "end": 15.28
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 15.32,
+   "end": 15.36
+  },
+  {
+   "text": "sala",
+   "type": "word",
+   "start": 15.424,
+   "end": 15.68
+  },
+  {
+   "text": "da",
+   "type": "word",
+   "start": 15.733,
+   "end": 15.84
+  },
+  {
+   "text": "minha",
+   "type": "word",
+   "start": 15.88,
+   "end": 16.08
+  },
+  {
+   "text": "tia",
+   "type": "word",
+   "start": 16.16,
+   "end": 16.48
+  },
+  {
+   "text": "parece",
+   "type": "word",
+   "start": 16.549,
+   "end": 16.96
+  },
+  {
+   "text": "estádio.",
+   "type": "word",
+   "start": 17.072,
+   "end": 17.761
+  },
+  {
+   "text": "[sarcastic]",
+   "type": "word",
+   "start": 18.12,
+   "end": 18.608
+  },
+  {
+   "text": "As",
+   "type": "word",
+   "start": 18.619,
+   "end": 18.64
+  },
+  {
+   "text": "lojas",
+   "type": "word",
+   "start": 18.72,
+   "end": 19.12
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 19.173,
+   "end": 19.28
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 19.307,
+   "end": 19.36
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 19.4,
+   "end": 19.44
+  },
+  {
+   "text": "noventa",
+   "type": "word",
+   "start": 19.467,
+   "end": 19.84
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 19.9,
+   "end": 19.96
+  },
+  {
+   "text": "nove",
+   "type": "word",
+   "start": 20,
+   "end": 20.16
+  },
+  {
+   "text": "fecham",
+   "type": "word",
+   "start": 20.293,
+   "end": 20.8
+  },
+  {
+   "text": "em",
+   "type": "word",
+   "start": 20.853,
+   "end": 20.96
+  },
+  {
+   "text": "dezembro.",
+   "type": "word",
+   "start": 21.02,
+   "end": 21.8
+  },
+  {
+   "text": "[flatly]",
+   "type": "word",
+   "start": 21.94,
+   "end": 22.14
+  },
+  {
+   "text": "A",
+   "type": "word",
+   "start": 22.15,
+   "end": 22.16
+  },
+  {
+   "text": "firma",
+   "type": "word",
+   "start": 22.24,
+   "end": 22.64
+  },
+  {
+   "text": "colocou",
+   "type": "word",
+   "start": 22.707,
+   "end": 23.12
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 23.147,
+   "end": 23.2
+  },
+  {
+   "text": "juiz",
+   "type": "word",
+   "start": 23.333,
+   "end": 23.76
+  },
+  {
+   "text": "na",
+   "type": "word",
+   "start": 23.813,
+   "end": 23.92
+  },
+  {
+   "text": "confraternização.",
+   "type": "word",
+   "start": 23.98,
+   "end": 25.12
+  },
+  {
+   "text": "[whispers]",
+   "type": "word",
+   "start": 25.48,
+   "end": 25.9
+  },
+  {
+   "text": "O",
+   "type": "word",
+   "start": 25.91,
+   "end": 25.92
+  },
+  {
+   "text": "fórum",
+   "type": "word",
+   "start": 26.04,
+   "end": 26.48
+  },
+  {
+   "text": "abre",
+   "type": "word",
+   "start": 26.528,
+   "end": 26.72
+  },
+  {
+   "text": "plantão",
+   "type": "word",
+   "start": 26.787,
+   "end": 27.2
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 27.253,
+   "end": 27.36
+  },
+  {
+   "text": "dia",
+   "type": "word",
+   "start": 27.42,
+   "end": 27.6
+  },
+  {
+   "text": "vinte",
+   "type": "word",
+   "start": 27.68,
+   "end": 28
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 28.08,
+   "end": 28.16
+  },
+  {
+   "text": "quatro.",
+   "type": "word",
+   "start": 28.187,
+   "end": 29.12
+  },
+  {
+   "text": "[suspenseful]",
+   "type": "word",
+   "start": 29.36,
+   "end": 29.733
+  },
+  {
+   "text": "Até",
+   "type": "word",
+   "start": 29.742,
+   "end": 29.84
+  },
+  {
+   "text": "que",
+   "type": "word",
+   "start": 29.9,
+   "end": 30.08
+  },
+  {
+   "text": "esse",
+   "type": "word",
+   "start": 30.144,
+   "end": 30.4
+  },
+  {
+   "text": "ano",
+   "type": "word",
+   "start": 30.5,
+   "end": 30.8
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 30.92,
+   "end": 31.04
+  },
+  {
+   "text": "Wesley",
+   "type": "word",
+   "start": 31.109,
+   "end": 31.52
+  },
+  {
+   "text": "me",
+   "type": "word",
+   "start": 31.573,
+   "end": 31.68
+  },
+  {
+   "text": "tirou.",
+   "type": "word",
+   "start": 31.74,
+   "end": 32.16
+  },
+  {
+   "text": "[nervous]",
+   "type": "word",
+   "start": 32.52,
+   "end": 33.008
+  },
+  {
+   "text": "Abri",
+   "type": "word",
+   "start": 33.019,
+   "end": 33.12
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 33.16,
+   "end": 33.2
+  },
+  {
+   "text": "presente.",
+   "type": "word",
+   "start": 33.262,
+   "end": 34.2
+  },
+  {
+   "text": "Silêncio",
+   "type": "word",
+   "start": 34.31,
+   "end": 35.04
+  },
+  {
+   "text": "total.",
+   "type": "word",
+   "start": 35.147,
+   "end": 35.76
+  },
+  {
+   "text": "[surprised]",
+   "type": "word",
+   "start": 36.16,
+   "end": 36.687
+  },
+  {
+   "text": "Era",
+   "type": "word",
+   "start": 36.717,
+   "end": 36.807
+  },
+  {
+   "text": "caro",
+   "type": "word",
+   "start": 36.887,
+   "end": 37.207
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 37.234,
+   "end": 37.287
+  },
+  {
+   "text": "verdade.",
+   "type": "word",
+   "start": 37.377,
+   "end": 38.447
+  },
+  {
+   "text": "Ele",
+   "type": "word",
+   "start": 38.557,
+   "end": 38.887
+  },
+  {
+   "text": "comprou",
+   "type": "word",
+   "start": 38.951,
+   "end": 39.367
+  },
+  {
+   "text": "com",
+   "type": "word",
+   "start": 39.407,
+   "end": 39.527
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 39.607,
+   "end": 39.687
+  },
+  {
+   "text": "Pix",
+   "type": "word",
+   "start": 39.787,
+   "end": 40.087
+  },
+  {
+   "text": "que",
+   "type": "word",
+   "start": 40.127,
+   "end": 40.247
+  },
+  {
+   "text": "me",
+   "type": "word",
+   "start": 40.274,
+   "end": 40.327
+  },
+  {
+   "text": "devia.",
+   "type": "word",
+   "start": 40.387,
+   "end": 41.167
+  },
+  {
+   "text": "[laughs]",
+   "type": "word",
+   "start": 41.307,
+   "end": 41.607
+  },
+  {
+   "text": "Pra",
+   "type": "word",
+   "start": 41.627,
+   "end": 41.687
+  },
+  {
+   "text": "ele",
+   "type": "word",
+   "start": 41.747,
+   "end": 41.927
+  },
+  {
+   "text": "saiu",
+   "type": "word",
+   "start": 41.98,
+   "end": 42.247
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 42.274,
+   "end": 42.327
+  },
+  {
+   "text": "graça.",
+   "type": "word",
+   "start": 42.407,
+   "end": 43.447
+  },
+  {
+   "text": "Aí",
+   "type": "word",
+   "start": 43.727,
+   "end": 44.087
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 44.127,
+   "end": 44.167
+  },
+  {
+   "text": "presente",
+   "type": "word",
+   "start": 44.238,
+   "end": 44.807
+  },
+  {
+   "text": "gritou",
+   "type": "word",
+   "start": 44.871,
+   "end": 45.287
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 45.327,
+   "end": 45.367
+  },
+  {
+   "text": "meu",
+   "type": "word",
+   "start": 45.427,
+   "end": 45.607
+  },
+  {
+   "text": "nome,",
+   "type": "word",
+   "start": 45.703,
+   "end": 46.247
+  },
+  {
+   "text": "pra",
+   "type": "word",
+   "start": 46.287,
+   "end": 46.407
+  },
+  {
+   "text": "família",
+   "type": "word",
+   "start": 46.487,
+   "end": 46.967
+  },
+  {
+   "text": "inteira.",
+   "type": "word",
+   "start": 47.031,
+   "end": 48.007
+  },
+  {
+   "text": "[friendly]",
+   "type": "word",
+   "start": 48.247,
+   "end": 48.495
+  },
+  {
+   "text": "E",
+   "type": "word",
+   "start": 48.534,
+   "end": 48.574
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 48.627,
+   "end": 48.734
+  },
+  {
+   "text": "seu",
+   "type": "word",
+   "start": 48.794,
+   "end": 48.974
+  },
+  {
+   "text": "amigo",
+   "type": "word",
+   "start": 49.027,
+   "end": 49.294
+  },
+  {
+   "text": "secreto,",
+   "type": "word",
+   "start": 49.361,
+   "end": 50.334
+  },
+  {
+   "text": "qual",
+   "type": "word",
+   "start": 50.382,
+   "end": 50.574
+  },
+  {
+   "text": "presente",
+   "type": "word",
+   "start": 50.645,
+   "end": 51.214
+  },
+  {
+   "text": "ia",
+   "type": "word",
+   "start": 51.267,
+   "end": 51.374
+  },
+  {
+   "text": "gritar",
+   "type": "word",
+   "start": 51.438,
+   "end": 51.854
+  },
+  {
+   "text": "mais",
+   "type": "word",
+   "start": 51.934,
+   "end": 52.254
+  },
+  {
+   "text": "alto?",
+   "type": "word",
+   "start": 52.334,
+   "end": 52.734
+  },
+  {
+   "text": "Comenta",
+   "type": "word",
+   "start": 52.894,
+   "end": 53.694
+  },
+  {
+   "text": "aí.",
+   "type": "word",
+   "start": 53.734,
+   "end": 54.014
+  }
+ ]
+}
