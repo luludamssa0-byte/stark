@@ -1,10 +1,10 @@
 {
  "cena": 3,
  "frase": "O vão embaixo da porta é a segunda entrada. Um veda-porta de borracha resolve.",
- "dur_s": 10.0,
- "quadros": 300,
+ "dur_s": 5.133333,
+ "quadros": 154,
  "fps_render": 30,
  "rascunho": false,
- "seg_por_quadro": 4.27,
+ "seg_por_quadro": 4.57,
  "arquivo": "canais/canal-2-a-definir/episodios/EP01/cenas/c03.mp4"
 }

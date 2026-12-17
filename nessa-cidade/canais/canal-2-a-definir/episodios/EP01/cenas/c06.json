@@ -1,10 +1,10 @@
 {
  "cena": 6,
- "frase": "E sacode o sapato antes de calçar. Só até outubro de 2025, Ribeirão teve mais de 1.500 casos.",
- "dur_s": 8.0,
- "quadros": 240,
+ "frase": "E sacode o sapato antes de calçar.",
+ "dur_s": 2.633333,
+ "quadros": 79,
  "fps_render": 30,
  "rascunho": false,
- "seg_por_quadro": 5.18,
+ "seg_por_quadro": 4.5,
  "arquivo": "canais/canal-2-a-definir/episodios/EP01/cenas/c06.mp4"
 }
