@@ -530,6 +530,110 @@ def ponto(numero="47"):
 EPISODIOS = "episodios"  # pasta de episódios do canal; --canal troca (padrão: Canal 3, pastas de sempre)
 
 
+# ---------------------------------------------------------------- acabamento e física (qualquer canal, opcional)
+def cromado(cor=(205, 210, 218), rough=0.22, nome=None):
+    """Metal escovado/cromado de verdade (metálico 1): ralo, torneira, panela."""
+    k = nome or f"cromo_{cor}_{rough}"
+    if k in bpy.data.materials:
+        return bpy.data.materials[k]
+    m = bpy.data.materials.new(k); m.use_nodes = True
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = tuple((c / 255) ** 2.2 for c in cor) + (1,)
+    b.inputs["Metallic"].default_value = 1.0
+    b.inputs["Roughness"].default_value = rough
+    return m
+
+
+def texturizar(forca=0.07, escala=6.0, relevo=0.12, rough=0.08):
+    """Textura em todos os materiais da cena: variação leve de cor e de brilho e um relevo fino (ruído procedural,
+    grátis, sem imagem). Tira o aspecto de plástico liso. Rodar no fim do montar da cena."""
+    for m in list(bpy.data.materials):
+        if not m.use_nodes or m.get("textura"):
+            continue
+        nt = m.node_tree; b = nt.nodes.get("Principled BSDF")
+        if b is None or b.inputs["Emission Strength"].default_value > 0 or b.inputs["Metallic"].default_value > 0.5:
+            continue
+        co = nt.nodes.new("ShaderNodeTexCoord")
+        nz = nt.nodes.new("ShaderNodeTexNoise"); nz.inputs["Scale"].default_value = escala
+        nz.inputs["Detail"].default_value = 4.0; nz.inputs["Roughness"].default_value = 0.55
+        nt.links.new(co.outputs["Object"], nz.inputs["Vector"])
+        mr = nt.nodes.new("ShaderNodeMapRange")
+        mr.inputs["From Min"].default_value = 0.3; mr.inputs["From Max"].default_value = 0.7
+        mr.inputs["To Min"].default_value = 1 - forca; mr.inputs["To Max"].default_value = 1 + forca * 0.6
+        nt.links.new(nz.outputs["Fac"], mr.inputs["Value"])
+        cor = tuple(b.inputs["Base Color"].default_value)
+        mix = nt.nodes.new("ShaderNodeMix"); mix.data_type = "RGBA"; mix.blend_type = "MULTIPLY"
+        mix.inputs["Factor"].default_value = 1.0
+        mix.inputs[6].default_value = cor
+        cc = nt.nodes.new("ShaderNodeCombineColor")
+        for i in range(3):
+            nt.links.new(mr.outputs["Result"], cc.inputs[i])
+        nt.links.new(cc.outputs["Color"], mix.inputs[7])
+        nt.links.new(mix.outputs[2], b.inputs["Base Color"])
+        r0 = b.inputs["Roughness"].default_value
+        rr = nt.nodes.new("ShaderNodeMapRange")
+        rr.inputs["To Min"].default_value = max(0.0, r0 - rough); rr.inputs["To Max"].default_value = min(1.0, r0 + rough)
+        nt.links.new(nz.outputs["Fac"], rr.inputs["Value"]); nt.links.new(rr.outputs["Result"], b.inputs["Roughness"])
+        bp = nt.nodes.new("ShaderNodeBump"); bp.inputs["Strength"].default_value = relevo
+        bp.inputs["Distance"].default_value = 0.02
+        nt.links.new(nz.outputs["Fac"], bp.inputs["Height"]); nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+        m["textura"] = 1
+
+
+class Queda:
+    """Tampa com dobradiça caindo por gravidade: acelera, bate, quica cada vez menos e assenta (física de verdade,
+    não curva de animação). ang0 = graus a partir de fechada; queda = segundos da queda livre até bater."""
+
+    def __init__(self, ang0=86.0, queda=0.55, e=0.32, passo=1 / 1200):
+        self.passo, self.e, self.ang0 = passo, e, ang0
+        lo, hi = 1.0, 400.0                      # acha a gravidade (k) que dá esse tempo de queda
+        for _ in range(40):
+            k = (lo + hi) / 2
+            lo, hi = (k, hi) if self._tempo_ate_bater(k) > queda else (lo, k)
+        self.k = (lo + hi) / 2
+        self.tab = self._simular(3.0)
+
+    def _tempo_ate_bater(self, k):
+        f, v, t = math.radians(self.ang0), 0.0, 0.0
+        while f > 0 and t < 5:
+            v -= k * math.cos(f) * self.passo; f += v * self.passo; t += self.passo
+        return t
+
+    def _simular(self, dur):
+        f, v, out = math.radians(self.ang0), 0.0, []
+        for i in range(int(dur / self.passo) + 1):
+            out.append(f)
+            v -= self.k * math.cos(f) * self.passo; f += v * self.passo
+            if f <= 0 and v < 0:
+                f = 0.0; v = -v * self.e
+                if v < 0.15:
+                    v = 0.0
+        return out
+
+    def __call__(self, t):
+        """Ângulo (graus a partir de fechada) t segundos depois de soltar (t < 0: ainda parada aberta)."""
+        if t <= 0:
+            return self.ang0
+        i = min(len(self.tab) - 1, int(t / self.passo))
+        return math.degrees(self.tab[i])
+
+
+def vida(b, t, forca=1.0):
+    """Corpo vivo parado: respira, transfere o peso de um pé para o outro e gira um pouco (nada de boneco estátua)."""
+    respira(b, t)
+    b.raiz.rotation_euler.y = math.radians(1.6 * forca) * math.sin(t * 1.25)
+    b.raiz.rotation_euler.z = b.giro + math.radians(2.0 * forca) * math.sin(t * 0.7 + 1.1)
+    b.raiz.location.x = b.base.x + 0.025 * forca * math.sin(t * 1.25)
+
+
+def camera_mao(ctx, t, forca=1.0):
+    """Câmera na mão, bem de leve (deriva lenta, sem tremer): a imagem respira junto com a cena."""
+    c = ctx["cam"]
+    c.location.x += 0.035 * forca * math.sin(t * 0.83 + 0.4)
+    c.location.z += 0.025 * forca * math.sin(t * 0.61 + 2.0)
+    c.rotation_euler.z += math.radians(0.35 * forca) * math.sin(t * 0.52 + 1.3)
+
+
 # ---------------------------------------------------------------- tempo da voz (qualquer canal)
 def tempos_da_voz(pasta_ep):
     """audio/tempos_voz.json do episódio (scripts/tempos_voz.py: medido da voz gravada) ou None se ainda não há voz."""

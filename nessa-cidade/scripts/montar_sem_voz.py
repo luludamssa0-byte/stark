@@ -196,10 +196,12 @@ def main():
         # voz por cima; a trilha abaixa quando ela fala (sidechain) e os efeitos ficam discretos
         cmd += ["-i", os.path.join(base, "audio", voz["audio"])]
         iv = 2 + len(marcas)
-        filtros = [f.replace("volume=0.8", "volume=0.35") for f in filtros]
+        # efeitos bem baixos e abafados (sem chiado agudo): só marcam o corte, não brigam com a voz (Lulu, 17/12)
+        filtros = [f.replace("volume=0.8", "lowpass=f=2200,volume=0.10") for f in filtros]
         filtros.append(f"[{iv}:a]aresample=48000,apad,atrim=0:{total:.2f},volume=1.0,asplit=2[vz][vk]")
-        filtros.append(f"[1:a]atrim=0:{total:.2f},volume=0.35[tr0]")
-        filtros.append("[tr0][vk]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[tr]")
+        # trilha macia: sem grave embolado nem agudo áspero, mais baixa, e abaixa mais quando a voz fala
+        filtros.append(f"[1:a]atrim=0:{total:.2f},highpass=f=90,lowpass=f=4200,volume=0.22[tr0]")
+        filtros.append("[tr0][vk]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=400[tr]")
         filtros.append("[vz][tr]" + "".join(f"[f{k}]" for k in range(len(marcas)))
                        + f"amix=inputs={2 + len(marcas)}:normalize=0[pre]")
     else:

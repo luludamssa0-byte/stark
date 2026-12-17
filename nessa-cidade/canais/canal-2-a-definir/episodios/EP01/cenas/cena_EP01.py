@@ -129,9 +129,9 @@ def pose_escorpiao(g, t, pontos):
 # ---------------------------------------------------------------- cenários e objetos deste episódio
 def banheiro():
     comodo(parede=AZULEJO, piso=(200, 210, 215), rodape=(170, 185, 195), janela=True, porta=False, luz=300)
-    for i in range(-6, 7):  # rejunte do piso
-        cx(f"rj{i}", (i * 1.1 + 0.55, 0, 0.003), (0.03, 16, 0.006), (160, 170, 175), bisel=0)
-        cx(f"rk{i}", (0, i * 1.1 + 0.55, 0.003), (16, 0.03, 0.006), (160, 170, 175), bisel=0)
+    for i in range(-3, 4):  # rejunte do piso: porcelanato grande, o ralo ocupa só o meio de uma peça
+        cx(f"rj{i}", (i * 3.2 + 1.6, 0, 0.003), (0.035, 16, 0.006), (150, 160, 166), bisel=0)
+        cx(f"rk{i}", (0, i * 3.2 + 1.6, 0.003), (16, 0.035, 0.006), (150, 160, 166), bisel=0)
     cx("box", (4.5, 3.6, 2.5), (0.08, 2.6, 5.0), (190, 225, 240), rough=0.05)
 
 
@@ -139,7 +139,8 @@ def ralo(c=(0, 0, 0), r=1.0):
     """Ralo aberto DE VERDADE: furo no piso (e no rejunte e no aro) e um cano escuro embaixo. O bicho sobe de dentro
     do cano inteiro, sem peça boiando em cima de um disco pintado."""
     x, y, z = c
-    aro = cilindro("ralo_aro", (x, y, z + 0.006), r + 0.15, 0.012, (200, 200, 205), rough=0.25)
+    aro = cx("ralo_aro", (x, y, z + 0.006), (2 * r + 0.5, 2 * r + 0.5, 0.012), (200, 200, 205), bisel=0.004)
+    aro.data.materials[0] = cromado(rough=0.34)
     bpy.ops.mesh.primitive_cylinder_add(radius=r, depth=1.6, location=(x, y, z - 0.8), vertices=32, end_fill_type="NOTHING")
     cano = bpy.context.active_object; cano.name = "ralo_cano"
     cano.data.materials.append(M.B.mat((22, 22, 26), 0.9))
@@ -157,12 +158,18 @@ def ralo(c=(0, 0, 0), r=1.0):
 
 
 def tampa_ralo(c=(0, 0, 0)):
-    """Tampa redonda com dobradiça atrás (y+); gira no X (negativo abre). Encosta no aro sem entrar nele."""
+    """Grelha de ralo de banheiro: placa quadrada cromada com fendas e dobradiça atrás (y+); gira no X (negativo
+    abre). Fechada, deita em cima da moldura sem entrar nela."""
     x, y, z = c
-    g = grupo("tampa", (x, y + 1.2, z + 0.02))
-    filho(cilindro("tampa_d", (x, y, z + 0.062), 1.2, 0.08, (170, 185, 200), rough=0.3), g)
-    pega = cx("tampa_pega", (x, y - 0.85, z + 0.128), (0.4, 0.16, 0.05), (150, 160, 175))
-    filho(pega, g)
+    L, e = 2.3, 0.05
+    g = grupo("tampa", (x, y + L / 2, z + 0.017 + e / 2))
+    pl = filho(cx("tampa_d", (x, y, z + 0.017 + e / 2), (L, L, e), (205, 210, 218), bisel=0.012), g)
+    pl.data.materials[0] = cromado(rough=0.34)
+    for i in range(7):   # fendas da grelha (a água passa; o bicho não): aparecem dos dois lados, a grelha é vazada
+        for lado, zz in (("c", z + 0.017 + e + 0.002), ("b", z + 0.017 - 0.002)):
+            filho(cx(f"tampa_f{lado}{i}", (x - 0.81 + i * 0.27, y, zz), (0.1, 1.55, 0.005), (25, 27, 30),
+                     bisel=0, rough=0.9), g)
+    filho(cx("tampa_dob", (x, y + L / 2 - 0.05, z + 0.017 + e / 2 + 0.01), (0.9, 0.1, e), (180, 185, 192), bisel=0.01), g)
     return g
 
 
@@ -243,7 +250,7 @@ def c2():  # ralo: tampa que fecha; à noite, fechado
     ctx = base(ceu=(0.5, 0.6, 0.75), forca=0.9); banheiro()
     ralo((0, 0, 0))
     ctx["tampa"] = tampa_ralo((0, 0, 0))
-    ctx["tampa"].rotation_euler.x = rad(-100)
+    ctx["tampa"].rotation_euler.x = rad(-86)
     ctx["eq"] = boneco("equipe", (1.8, 1.5, 0.06), giro=-30)
     ctx["jan"] = bpy.data.objects["jan"]
     return ctx
@@ -251,19 +258,19 @@ def c2():  # ralo: tampa que fecha; à noite, fechado
 
 def p2(ctx, t, u):
     camera(ctx, (1.4, -7.1, 3.8), (1.1, -6.3, 3.3), (0.7, 0.4, 1.05), u, lente=30)
-    # 0,9–2,3 s a tampa fecha e assenta; 4,0–5,4 s anoitece; à noite ela treme (o bicho embaixo) e não abre
-    f = suave(faixa(t, 0.9, 2.1))
-    assenta = 6 * math.sin(faixa(t, 2.1, 2.5) * math.pi) * (1 - faixa(t, 2.1, 2.5))
+    # 1,25 s a grelha cai por gravidade (bate ~1,8 s, quica e assenta); 4,0–5,4 s anoitece; à noite ela treme (o bicho
+    # embaixo) e não abre
+    queda = QUEDA_RALO(t - 1.25)
     treme = 0.0
     # cada batida sobe e desce suave (seno ao quadrado, 6 quadros ou mais por batida): sem quadro parado no meio
     for a, b, k in ((5.9, 6.5, 3), (6.9, 7.3, 2)):
         if a <= t <= b:
             x = (t - a) / (b - a)
             treme = 7.0 * math.sin(x * math.pi * k) ** 2 * math.sin(x * math.pi)
-    ctx["tampa"].rotation_euler.x = rad(-100 * (1 - f) - assenta - treme)
+    ctx["tampa"].rotation_euler.x = rad(-queda - treme)
     aponta = suave(faixa(t, 0.3, 0.9)) * (1 - suave(faixa(t, 2.6, 3.2)))
     braco(ctx["eq"], -12 - 68 * aponta, -35 * aponta)
-    respira(ctx["eq"], t)
+    vida(ctx["eq"], t)
     cabeca(ctx["eq"], 0, 10 * suave(faixa(t, 0.3, 0.9)))
     noite = suave(faixa(t, 4.0, 5.4))
     ctx["mundo"].inputs["Strength"].default_value = 0.9 * 0.55 * (1 - 0.75 * noite)
@@ -393,6 +400,7 @@ def c5():  # escorpião come barata; lixo fechado e quintal sem entulho
         origem(o, p)
         dest = (-1.5 + ((i % 3) - 1) * 0.36, 2.9 + ((i // 3) - 1) * 0.3, Z + 0.25 + (i // 3) * 0.06)
         ctx["tijolos"].append((o, Vector(p), Vector(dest)))
+        ctx.setdefault("tijolos_z", []).append(o.rotation_euler.z)
     ctx["baratas"] = [barata(f"bar{i}", p, giro=gi) for i, (p, gi) in
                       enumerate((((0.65, 0.35, Z), -60), ((0.95, 0.05, Z), 20), ((-0.85, 0.55, Z), 70), ((0.35, 0.7, Z), -20)))]
     ctx["eq"] = boneco("equipe", (0.5, 2.6, Z), giro=0)
@@ -410,15 +418,20 @@ P5 = [(0.0, *E5a, Z5, rumo(E5a, E5b), 0), (0.3, *E5a, Z5, rumo(E5a, E5b), 0), (2
 def p5(ctx, t, u):
     camera(ctx, (0.3, -5.9, 2.4), (0.2, -5.3, 2.2), (0.05, 0.9, 1.0), u, lente=30)
     pose_escorpiao(ctx["esc"], t, P5)
-    ctx["tampa"].rotation_euler.x = rad(-75 * (1 - suave(faixa(t, 2.6, 3.5))))
+    ctx["tampa"].rotation_euler.x = rad(-QUEDA_LIXO(t - 2.55))   # a mão empurra (2,4–2,9 s) e ela cai sozinha
     braco(ctx["eq"], -15 - 40 * suave(faixa(t, 2.4, 2.9)) + 40 * suave(faixa(t, 3.6, 4.1))
           - 60 * suave(faixa(t, 4.0, 4.4)) + 60 * suave(faixa(t, 6.0, 6.5)))
-    respira(ctx["eq"], t)
+    vida(ctx["eq"], t)
     for i, (o, a, b) in enumerate(ctx["tijolos"]):
-        k = faixa(t, 4.2 + i * 0.18, 4.75 + i * 0.18)
-        p = a.lerp(b, k); p.z += 1.6 * math.sin(k * math.pi)
+        t0 = 4.2 + i * 0.18
+        k = faixa(t, t0, t0 + 0.55)
+        p = a.lerp(b, k); p.z += 1.6 * 4 * k * (1 - k)          # parábola: sobe e cai como coisa jogada
+        tl = t - (t0 + 0.55)                                    # depois de cair no saco: quica e assenta
+        if 0 < tl < 0.5:
+            p.z += 0.12 * math.exp(-7 * tl) * abs(math.sin(tl * 18))
         o.location = p
-        o.rotation_euler = (k * 2 * math.pi, 0, 0)
+        giro = (1, -1, 1)[i % 3]
+        o.rotation_euler = (k * 2 * math.pi * giro, k * math.pi * 0.5 * (i % 2 * 2 - 1), ctx["tijolos_z"][i])
     sai = suave(faixa(t, 5.7, 7.0))
     for i, b in enumerate(ctx["baratas"]):
         ang = rad((-60, 20, 70, -20)[i])
@@ -461,7 +474,7 @@ def p6(ctx, t, u):
     camera(ctx, (1.2, -5.8, 2.6), (0.9, -5.1, 2.3), (0.3, 0.2, 1.6), u, lente=30)
     env = suave(faixa(t, 0.6, 0.9)) * (1 - suave(faixa(t, 1.9, 2.2)))
     braco(ctx["eq"], -70 + 22 * math.sin((t - 0.7) * 16) * env)
-    respira(ctx["eq"], t)
+    vida(ctx["eq"], t)
     esc = ctx["esc"]
     if t < T_SOLTA:
         mostrar(esc, False)
@@ -517,7 +530,11 @@ def p7(ctx, t, u):
     else:
         k = suave(faixa(t, 2.2, 2.6))
         braco(ctx["eq"], -110 + k * (-160 + 20 * math.sin(t * 9) + 110), 10 + k * (15 * math.sin(t * 9) - 10))
-    respira(ctx["eq"], t)
+    vida(ctx["eq"], t)
+
+
+QUEDA_RALO = Queda(ang0=86, queda=0.5, e=0.32)     # grelha do ralo: cai por gravidade, bate, quica e assenta
+QUEDA_LIXO = Queda(ang0=75, queda=0.38, e=0.28)     # tampa da lixeira, empurrada pela mão
 
 
 # Relógio de cada cena com voz: (t na cena, t da animação). A cena dura o tempo da fala (audio/tempos_voz.json) e a
@@ -536,8 +553,24 @@ MARCAS = {
 VOZ = M.tempos_da_voz(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 
+def _com_textura(montar):
+    def m():
+        ctx = montar(); texturizar()
+        return ctx
+    return m
+
+
+def _com_mao(posar):
+    """A câmera na mão anda no relógio da cena (não no da animação encaixada)."""
+    def p(ctx, t, u):
+        posar(ctx, t, u); camera_mao(ctx, t)
+    return p
+
+
 def CENAS():
     fs = [(c1, p1), (c2, p2), (c3, p3), (c4, p4), (c5, p5), (c6, p6), (c7, p7)]
+    # acabamento: textura em todos os materiais e câmera na mão (leve) em todas as cenas
+    fs = [(_com_textura(m), p) for m, p in fs]
     if VOZ:
         durs = VOZ["duracoes"]
         fs = [(m, encaixar(p, MARCAS[i + 1])) for i, (m, p) in enumerate(fs)]
@@ -555,5 +588,5 @@ def CENAS():
             "sai": {"esc": cena(6, 3.05)}, "legenda": (2, 560)},   # o bicho cai da mão e cruza todas as faixas; 560 px passa pelos pés, não pelo rosto nem pelo bicho no chão
         7: {"atores": ["eq"]},
     }
-    return [{"n": i + 1, "frase": F[i], "dur": durs[i], "montar": m, "posar": p, **extra[i + 1]}
+    return [{"n": i + 1, "frase": F[i], "dur": durs[i], "montar": m, "posar": _com_mao(p), **extra[i + 1]}
             for i, (m, p) in enumerate(fs)]
