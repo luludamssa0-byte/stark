@@ -16,3 +16,11 @@
   - movimento longo (bico do silicone no rodapé) em velocidade constante com arranque e freada curtos (`_rampa`), não `suave` em 5 s, que parece parado no começo;
   - tremor e batida com seno ao quadrado (sobe e desce suave), não `abs(sin)`, que trava um quadro a cada batida.
   - deixe espaço em cima para o texto de tela (até 2 linhas, de 240 a 460 px): o `qa_cenas` reprova TEXTO COBRE; se o bicho cruza todas as faixas da legenda, fixe `"legenda": (2, 560)` na cena.
+
+## Lições de 17/12/2026 (Lulu: "o ralo parece tampa de bueiro"; "mais textura e física mais natural"; "efeito sonoro muito alto")
+- Objeto de casa tem de parecer o de verdade na proporção e no material: ralo = moldura quadrada cromada + grelha com fendas vazadas (dos dois lados), num porcelanato grande; disco liso do tamanho de um piso vira bueiro.
+- Metal com `cromado()` (metálico de verdade, escovado ~0,34; espelho puro reflete o buraco como mancha).
+- Toda cena chama `texturizar()` no fim do montar (variação de cor, brilho e relevo fino; tira o plástico liso).
+- Coisa que cai obedece gravidade: `Queda(ang0, queda, e)` para tampa com dobradiça (acelera, bate, quica e assenta); objeto jogado anda em parábola e quica ao pousar. Nada de curva suave para queda.
+- Personagem parado usa `vida()` (respira, transfere o peso, gira de leve) e a câmera ganha `camera_mao()` bem de leve.
+- Com voz: efeitos ~15 dB abaixo da voz e abafados (lowpass), trilha ~14 dB abaixo e abaixando quando a voz fala (montar_sem_voz.py --voz).
