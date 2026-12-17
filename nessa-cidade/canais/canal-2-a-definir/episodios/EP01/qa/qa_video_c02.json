@@ -8,13 +8,11 @@
    "altura": 1920,
    "fps": 30.0,
    "quadros": 194,
-   "repetidos": 1,
-   "repetidos_pct": 0.5,
-   "movimento_mediano": 0.21,
+   "repetidos": 0,
+   "repetidos_pct": 0.0,
+   "movimento_mediano": 0.27,
    "problemas": [],
-   "notas_repetido_isolado_s": [
-    6.23
-   ],
+   "notas_repetido_isolado_s": [],
    "folhas": [
     "folha_c02_01.png",
     "folha_c02_02.png"

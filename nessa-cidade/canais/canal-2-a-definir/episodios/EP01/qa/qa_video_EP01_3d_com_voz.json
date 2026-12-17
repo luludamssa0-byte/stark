@@ -8,13 +8,11 @@
    "altura": 1920,
    "fps": 30.0,
    "quadros": 1055,
-   "repetidos": 1,
-   "repetidos_pct": 0.1,
-   "movimento_mediano": 0.27,
+   "repetidos": 0,
+   "repetidos_pct": 0.0,
+   "movimento_mediano": 0.39,
    "problemas": [],
-   "notas_repetido_isolado_s": [
-    8.8
-   ],
+   "notas_repetido_isolado_s": [],
    "folhas": [
     "folha_EP01_3d_com_voz_01.png",
     "folha_EP01_3d_com_voz_02.png",
